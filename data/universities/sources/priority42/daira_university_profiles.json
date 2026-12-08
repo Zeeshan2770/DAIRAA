@@ -1,0 +1,2270 @@
+{
+  "schema_version": "0.5",
+  "generated": "2026-11-05",
+  "note": "Phase 1 skeleton. Only fields not marked 'Not yet verified' were checked against an official source. Programs are kept out of this file (separate program-level records later). Fields named *_unverified come from news/aggregator sites and must be confirmed on the official site.",
+  "universities": [
+    {
+      "university_id": "daira_uni_001",
+      "name": "King Edward Medical University",
+      "category_primary": "medical_health",
+      "category_client_label": "Medical & Health Sciences",
+      "city_or_campus_base": "Lahore",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://kemu.edu.pk/",
+      "admissions_url": "https://kemu.edu.pk/category/admissions/admission-notices/",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "Official admission-notices page found; MBBS/BDS prospectus 2025-26 and AHS/DPT 2026 notices listed there. Fee structure and program-details pages exist in site menu but exact URLs not yet captured. Public MBBS merit in Punjab runs through centralized admission; confirm role of UHS/KEMU on official sources.",
+      "prospectus_url": "Listed on admission-notices page (MBBS & BDS prospectus 2025-26); direct PDF URL not yet captured",
+      "admitting_body": "UHS Lahore is the admitting university / Chairman Admissions Board for MBBS and BDS in all Punjab public medical institutions (official KEMU undergraduate admissions page)",
+      "contact": {
+        "address": "Nelagumbad, Anarkali, Lahore 54000",
+        "phone": "+92 (42) 99211145-54",
+        "email": "info@kemu.edu.pk",
+        "source": "https://kemu.edu.pk/category/admissions/admission-notices/"
+      },
+      "programs_note": "Site menu lists MBBS, Allied Health Sciences, DPT, Allied Vision Sciences, Post-RN BSN; program directory URL not captured.",
+      "sources": [
+        "https://kemu.edu.pk/category/admissions/admission-notices/"
+      ],
+      "name_change_note": "A Nov 2026 press report (Zameen/Dunya News) says the Punjab government decided in principle to restore historic names of several Lahore institutions, naming King Edward Medical College, Forman Christian College and Kinnaird College for Women among them. These three are NOT among the six institutions in the 23 Oct 2026 notification. Treat as unconfirmed and check official sources before changing names or listing."
+    },
+    {
+      "university_id": "daira_uni_002",
+      "name": "University of Health Sciences Lahore",
+      "category_primary": "medical_health",
+      "category_client_label": "Medical & Health Sciences",
+      "city_or_campus_base": "Lahore",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://uhs.edu.pk/",
+      "admissions_url": "https://www.uhs.edu.pk/downloads/AdmissionsMBBS&BDSPublicSector.pdf",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "prospectus_url": "https://www.uhs.edu.pk/downloads/Prospectus25-26.pdf",
+      "admitting_body": "UHS is the admitting university for public-sector medical and dental colleges of Punjab (official UHS notice/prospectus). Public portals named in the official notice: public-mbbs.uhs.edu.pk and public-bds.uhs.edu.pk",
+      "contact": {
+        "address": "Khayaban-e-Jamia Punjab, Lahore 54600",
+        "phone": "042-99231305-9; UAN 111-33-33-66",
+        "source": "https://www.uhs.edu.pk/downloads/Revisedprivatemcadvertisement16.pdf (2016 notice; confirm current)"
+      },
+      "latest_cycle_unverified": {
+        "note": "2026-27 public MBBS applications reported to begin 16 Oct 2026; BDS 15 Dec 2026",
+        "source": "https://www.eduvision.edu.pk/edu_news/uhs-announces-mbbs-medical-colleges-admission-2026-news-3472",
+        "source_type": "secondary source (news/aggregator), confirm on the official site before publishing"
+      },
+      "sources": [
+        "https://www.uhs.edu.pk/downloads/Prospectus25-26.pdf",
+        "https://www.uhs.edu.pk/downloads/AdmissionsMBBS&BDSPublicSector.pdf"
+      ],
+      "official_pages_seen": [
+        "https://uhs.edu.pk/admissions"
+      ]
+    },
+    {
+      "university_id": "daira_uni_003",
+      "name": "Dow University of Health Sciences",
+      "category_primary": "medical_health",
+      "category_client_label": "Medical & Health Sciences",
+      "city_or_campus_base": "Karachi",
+      "province_or_region": "Sindh",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.duhs.edu.pk/",
+      "admissions_url": "https://www.duhs.edu.pk/admissions-and-programs",
+      "programs_url": "Not yet verified",
+      "fee_url": "PG fee/eligibility PDFs exist under duhs.edu.pk/wp-content/uploads/2026/06/ (postgraduate only); undergraduate fee page not captured",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": [
+        "Ojha Campus"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "Dow is a university; Dow Medical College is one of its constituent colleges (do not list as separate university).",
+      "prospectus_url": "Portal: admissions.duhs.edu.pk (public-sector Sindh MBBS prospectus 2023-24 found there; current-year prospectus not confirmed)",
+      "admitting_body": "Sindh public MBBS/BDS prospectus is hosted on admissions.duhs.edu.pk (2023-24 edition seen); confirm DUHS's current admitting role",
+      "contact": {
+        "address": "Admissions Dept, 3rd Floor Administration Block, Dow Medical College, Baba-e-Urdu Road, Karachi",
+        "email": "admissions@duhs.edu.pk",
+        "source": "https://www.duhs.edu.pk/admissions-and-programs"
+      },
+      "latest_cycle_unverified": {
+        "note": "2026-27 session notices reported; last-date reports conflict (16 Nov 2026 vs 20 Nov 2026)",
+        "source": "https://www.ilmkidunya.com/admissions/admission-open-in-dow-university-of-health-sciecnes-(duhs)-karachi-24523 ; https://gotest.com.pk/admissions/dow-university-admission-apply-online-last-date/",
+        "source_type": "secondary source (news/aggregator), confirm on the official site before publishing"
+      },
+      "sources": [
+        "https://www.duhs.edu.pk/admissions-and-programs"
+      ]
+    },
+    {
+      "university_id": "daira_uni_004",
+      "name": "Aga Khan University",
+      "category_primary": "medical_health",
+      "category_client_label": "Medical & Health Sciences",
+      "city_or_campus_base": "Karachi",
+      "province_or_region": "Sindh",
+      "ownership_client_provided": "Private",
+      "official_website": "https://www.aku.edu/",
+      "admissions_url": "https://aku.edu/admissions/mbbs/Pages/home.aspx",
+      "programs_url": "Not yet verified",
+      "fee_url": "https://www.aku.edu/admissions/Documents/fee-structure-MBBS.pdf (URL seen on a secondary page; not opened)",
+      "scholarships_url": "www.aku.edu/admissions/fees-and-funding (path named on a secondary page; not opened)",
+      "hec_recognised_campuses": [
+        "Institute for the Study of Muslim Civilisations, London"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "HEC campuses page lists only ISMC London as a recognised campus; AKU's Pakistan campuses/hospitals not covered by that page.",
+      "admitting_body": "AKU runs its own admission test and interview (secondary sources); does not appear to use the provincial MDCAT route, confirm on aku.edu",
+      "contact": {
+        "address": "Stadium Road, Karachi 74800",
+        "email": "mbbs.query@aku.edu",
+        "source": "https://aku.edu/admissions/mbbs/Pages/home.aspx"
+      },
+      "latest_cycle_unverified": {
+        "note": "2026 intake reported: applications 8 Mar-13 May 2026, test 5 Jul 2026; next cycle not found",
+        "source": "https://paperjobsads.com/?p=2619 ; https://mdcatmentor.org/mbbs-admissio",
+        "source_type": "secondary source (news/aggregator), confirm on the official site before publishing"
+      },
+      "sources": [
+        "https://aku.edu/admissions/mbbs/Pages/home.aspx"
+      ]
+    },
+    {
+      "university_id": "daira_uni_005",
+      "name": "Rawalpindi Medical University",
+      "category_primary": "medical_health",
+      "category_client_label": "Medical & Health Sciences",
+      "city_or_campus_base": "Rawalpindi",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://rmur.edu.pk/",
+      "admissions_url": "https://rmur.edu.pk/admission/",
+      "programs_url": "https://rmur.edu.pk/programs-courses/",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "prospectus_url": "https://rmur.edu.pk/wp-content/uploads/2025/12/RMU-Prospectus-2025-26.pdf",
+      "admitting_body": "Public MBBS/BDS admission appears to run through UHS (secondary source only); RMU runs its own Institute of Allied Health Sciences admissions",
+      "contact": {
+        "phone": "051-9290360",
+        "email": "info@rmur.edu.pk",
+        "source": "https://old.rmur.edu.pk/wp-content/uploads/2022/09/Add-PhD-Biochemistry.doc (older notice; confirm current)"
+      },
+      "sources": [
+        "https://rmur.edu.pk/admission/",
+        "https://rmur.edu.pk/wp-content/uploads/2025/12/RMU-Prospectus-2025-26.pdf"
+      ]
+    },
+    {
+      "university_id": "daira_uni_006",
+      "name": "Khyber Medical University",
+      "category_primary": "medical_health",
+      "category_client_label": "Medical & Health Sciences",
+      "city_or_campus_base": "Peshawar",
+      "province_or_region": "Khyber Pakhtunkhwa",
+      "ownership_client_provided": "Public",
+      "official_website": "https://kmu.edu.pk/",
+      "admissions_url": "https://cas.kmu.edu.pk",
+      "programs_url": "https://bsadmissions.kmu.edu.pk/ (undergraduate BS programs); https://pgadmissions.kmu.edu.pk/programs.php (postgraduate)",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "admitting_body": "KMU is the admitting university for public-sector MBBS/BDS in Khyber Pakhtunkhwa (official cas.kmu.edu.pk). Entry test for BS health programs: KMU-CAT",
+      "contact": {
+        "address": "KMU Main Road / PDA Building, Phase 5, Hayatabad, Peshawar",
+        "phone": "091-9217703, 091-9217696-97",
+        "email": "helpdesk@kmu.edu.pk (cas portal)",
+        "source": "https://cas.kmu.edu.pk"
+      },
+      "latest_cycle": {
+        "note": "2026 public MBBS/BDS: form availability 01-10-2026, last date 21-10-2026; MBBS needs min 55% MDCAT (2024/25/26), BDS 50%; KP/NMD domicile",
+        "source": "https://cas.kmu.edu.pk",
+        "source_type": "official"
+      },
+      "latest_cycle_unverified": {
+        "note": "Placement rounds reported from 16 Nov 2026",
+        "source": "https://www.eduvision.edu.pk/edu_news/kmu-announces-mbbs-bds-admissions-2026-27-news-4543",
+        "source_type": "secondary source (news/aggregator), confirm on the official site before publishing"
+      },
+      "sources": [
+        "https://cas.kmu.edu.pk",
+        "https://bsadmissions.kmu.edu.pk/"
+      ]
+    },
+    {
+      "university_id": "daira_uni_007",
+      "name": "Nishtar Medical University",
+      "category_primary": "medical_health",
+      "category_client_label": "Medical & Health Sciences",
+      "city_or_campus_base": "Multan",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://nmu.edu.pk/",
+      "admissions_url": "Not yet captured (admission notices are referenced on nmu.edu.pk; exact page not found)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "contact": {
+        "address": "Nishtar Rd, Gillani Colony, Multan 66000",
+        "phone": "(061) 9200231",
+        "email": "info@nmu.edu.pk",
+        "source": "https://nmu.edu.pk/bds"
+      },
+      "admitting_body": "Public MBBS/BDS admission appears to run through UHS (confirm)",
+      "sources": [
+        "https://nmu.edu.pk/bds"
+      ]
+    },
+    {
+      "university_id": "daira_uni_008",
+      "name": "Fatima Jinnah Medical University",
+      "category_primary": "medical_health",
+      "category_client_label": "Medical & Health Sciences",
+      "city_or_campus_base": "Lahore",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://fjmu.edu.pk/",
+      "admissions_url": "https://admissions.fjmu.edu.pk/",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "contact": {
+        "address": "Queen's Road, Lahore (Registrar)",
+        "phone": "+92-42-111-000-322 (from a 2026 admission advertisement; confirm)",
+        "source": "https://www.fjmu.edu.pk/admissions.fjmu.edu.pk"
+      },
+      "admitting_body": "Public MBBS/BDS admission appears to run through UHS (confirm)",
+      "programs_note": "Official FJMU page states it is the only medical university offering an MBBS programme exclusively for women; MBBS gender policy confirmed. BDS offering and BS programmes to verify.",
+      "sources": [
+        "https://www.fjmu.edu.pk/admissions.fjmu.edu.pk"
+      ]
+    },
+    {
+      "university_id": "daira_uni_009",
+      "name": "Liaquat University of Medical & Health Sciences",
+      "category_primary": "medical_health",
+      "category_client_label": "Medical & Health Sciences",
+      "city_or_campus_base": "Jamshoro",
+      "province_or_region": "Sindh",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.lumhs.edu.pk/",
+      "admissions_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+      "programs_url": "https://admission.lumhs.edu.pk/ (BS/allied); https://admission.lumhs.edu.pk/pg/ (postgraduate)",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Appears in a search snippet of the official HEC recognised-universities page (https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-Recognized-Universities.aspx); the full page could not be fetched, so confirm there",
+      "data_status": "partially_researched",
+      "notes": "",
+      "prospectus_url": "https://lumhs.edu.pk/admissions/ug/Prospectus2023-24.pdf (older edition; 2025-26 prospectus is said to be on the site)",
+      "admitting_body": "Sindh public MBBS/BDS route listed in the DUHS-hosted Sindh prospectus; confirm current arrangement",
+      "contact": {
+        "phone": "(92-22) 921-3305",
+        "email": "registrar@lumhs.edu.pk",
+        "address": "Jamshoro, Sindh",
+        "source": "https://www.lumhs.edu.pk/pg/docs2025/ADVERTISEMENET 2026.pdf"
+      },
+      "sources": [
+        "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+        "https://admission.lumhs.edu.pk/"
+      ]
+    },
+    {
+      "university_id": "daira_uni_010",
+      "name": "Bolan University of Medical & Health Sciences",
+      "category_primary": "medical_health",
+      "category_client_label": "Medical & Health Sciences",
+      "city_or_campus_base": "Quetta",
+      "province_or_region": "Balochistan",
+      "ownership_client_provided": "Public",
+      "official_website": "https://bumhs.edu.pk/",
+      "admissions_url": "Not yet captured (apply-online via bumhs.edu.pk per notices; exact page not found)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "admitting_body": "BUMHS appears to run MDCAT/admission for Balochistan (secondary source only; confirm)",
+      "contact": {
+        "address": "Brewery Road (87300), Quetta",
+        "phone": "+92-81-9213070",
+        "email": "registrar@bumhs.edu.pk",
+        "source": "https://www.hec.gov.pk//english/universities/Pages/Balochistan/BUMHS.aspx"
+      },
+      "sources": [
+        "https://www.hec.gov.pk//english/universities/Pages/Balochistan/BUMHS.aspx"
+      ]
+    },
+    {
+      "university_id": "daira_uni_011",
+      "name": "Shaheed Mohtarma Benazir Bhutto Medical University",
+      "category_primary": "medical_health",
+      "category_client_label": "Medical & Health Sciences",
+      "city_or_campus_base": "Larkana",
+      "province_or_region": "Sindh",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.smbbmu.edu.pk/",
+      "admissions_url": "admissions.smbbmu.edu.pk (named on a secondary page; not opened)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "contact": {
+        "phone": "+92-74-9410909, +92-74-9410929",
+        "address": "Larkana, Sindh",
+        "source": "https://www.smbbmu.edu.pk/beta/index.php/news/downloadFile/Adverisement_17104166800.pdf"
+      },
+      "programs_note": "Constituent institutions reported on an affiliated college's site: Chandka Medical College Larkana, Ghulam Muhammad Mahar Medical College Sukkur, Bibi Aseefa Dental College, Benazir College of Nursing. Confirm on smbbmu.edu.pk.",
+      "sources": [
+        "https://smbbmu.edu.pk/beta/announcements/all/13"
+      ],
+      "admitting_body": "SMBBMU's portal (admissions.smbbmu.edu.pk) hosted the Sindh Health Department MBBS/BDS 2025-26 applications for a list of public and private Sindh colleges (e.g. Ziauddin, Liaquat College of Medicine and Dentistry, Muhammad Dental College); application last date 10 Dec 2025 (official ad text reproduced by an aggregator). This is stronger than the earlier 'confirm' note."
+    },
+    {
+      "university_id": "daira_uni_012",
+      "name": "National University of Medical Sciences",
+      "category_primary": "medical_health",
+      "category_client_label": "Medical & Health Sciences",
+      "city_or_campus_base": "Rawalpindi",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://numspak.edu.pk/",
+      "admissions_url": "https://numspak.edu.pk/news",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "Federal public university in Rawalpindi. Army Medical College is a CONSTITUENT college of NUMS, not an independent university; NUMS also runs the entry test for affiliated/attached military medical and dental colleges. Admission test: NUMS entry test (see numspak.edu.pk). Previously listed brief named Army Medical College; this record covers it as a constituent.",
+      "admitting_body": "NUMS is the admitting university for its constituent, affiliated and armed-forces-administered medical/dental colleges (numspak.edu.pk news page)",
+      "sources": [
+        "https://numspak.edu.pk/news"
+      ]
+    },
+    {
+      "university_id": "daira_uni_013",
+      "name": "National University of Sciences & Technology",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Computing, Engineering & Technology",
+      "city_or_campus_base": "Islamabad",
+      "province_or_region": "Islamabad Capital Territory",
+      "ownership_client_provided": "Public",
+      "official_website": "https://nust.edu.pk/",
+      "admissions_url": "https://ugadmissions.nust.edu.pk (application portal)",
+      "programs_url": "https://nust.edu.pk/admissions/undergraduates/eligibility-criteria-for-ug-programmes/ (eligibility by programme)",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "https://nust.edu.pk/admissions/scholarships",
+      "hec_recognised_campuses": [
+        "Quetta (BE Civil subject to PEC approval; BS Computer Science)"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "url_confidence": "URL named in an official admission advertisement reproduced by an aggregator; page not opened",
+      "entry_test": "NUST Entry Test (NET), run in series (Series 1-4 for Fall 2026); SAT route also referenced",
+      "contact": {
+        "address": "Admissions Directorate, NUST Campus, Sector H-12, Islamabad",
+        "email": "ugadmissions@nust.edu.pk",
+        "phone": "UAN 111-116-878",
+        "source": "admission advertisement reproduced at ilmkidunya.com (confirm on nust.edu.pk)"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026 NET Series-4 registration ran 26 Apr-8 Jun 2026 (closed). An ad also refers to Aerospace and Avionics (CAE) classes in Oct 2027, so a Fall 2027 notice appears to exist; dates not captured.",
+        "source": "https://www.ilmkidunya.com/admissions/admission-open-in-national-university-of-sciences-and-technology-nust-islamabad-24444",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "Ads describe 170+ fields across 22-23 schools; count differs by ad. HEC campus list shows NUST Quetta (BS Computer Science; BE Civil subject to PEC approval).",
+      "ict_directory": {
+        "listed_as": "National University of Sciences and Technology",
+        "address": "NUST HQ, Scholars Avenue, Islamabad 44000",
+        "phone": "(051) 111 116 878",
+        "source": "https://ictadministration.gov.pk/education-and-health/"
+      },
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      }
+    },
+    {
+      "university_id": "daira_uni_014",
+      "name": "Lahore University of Management Sciences",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Computing, Business & Social Sciences",
+      "city_or_campus_base": "Lahore",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Private",
+      "official_website": "https://lums.edu.pk/",
+      "admissions_url": "https://admission.lums.edu.pk/undergraduate-programmes",
+      "programs_url": "https://admission.lums.edu.pk/ (Programme Finder in site menu; exact URL not captured)",
+      "fee_url": "Not yet captured",
+      "scholarships_url": "https://financial-aid.lums.edu.pk/",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://admission.lums.edu.pk/undergraduate-programmes",
+        "https://admission.lums.edu.pk/admission-support",
+        "https://financial-aid.lums.edu.pk/",
+        "https://nop.lums.edu.pk/how-to-apply-nop"
+      ],
+      "entry_test": "LUMS admission test is required (official NOP page); accepted alternatives not confirmed",
+      "contact": {
+        "address": "Office of Admissions, Sector U, DHA, Lahore Cantt 54792",
+        "email": "admissions@lums.edu.pk",
+        "phone": "+92-42-3560-8000 ext 2177",
+        "source": "https://admission.lums.edu.pk/undergraduate-programmes"
+      },
+      "latest_cycle": {
+        "note": "National Outreach Programme (need-based, official pipeline 2027-28): summer coaching application deadline 23 Feb 2027; LUMS UG application deadline Jan-Feb 2028. General Fall 2027 UG dates not captured.",
+        "source": "https://nop.lums.edu.pk/how-to-apply-nop",
+        "source_type": "official"
+      },
+      "programs_note": "Schools: Suleman Dawood School of Business; Mushtaq Ahmad Gurmani School of Humanities and Social Sciences; Syed Babar Ali School of Science and Engineering; Shaikh Ahmad Hassan School of Law (official site menu)."
+    },
+    {
+      "university_id": "daira_uni_015",
+      "name": "National University of Computer & Emerging Sciences (FAST-NUCES)",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Computing & Engineering",
+      "city_or_campus_base": "Islamabad (multi-campus)",
+      "province_or_region": "Islamabad / multiple provinces",
+      "ownership_client_provided": "Private",
+      "official_website": "https://www.nu.edu.pk/",
+      "admissions_url": "https://admissions.nu.edu.pk (portal; named by secondary sources)",
+      "programs_url": "Not yet verified",
+      "fee_url": "https://www.nu.edu.pk/Admissions/FeeStructure (named on a secondary page; not opened). Fee figures in secondary sources conflict, so none recorded.",
+      "scholarships_url": "Section 'Financial Assistance/Scholarships' in the prospectus above; stand-alone page not captured",
+      "hec_recognised_campuses": [
+        "Lahore",
+        "Karachi",
+        "Peshawar",
+        "Chiniot",
+        "Multan (valid up to 30-06-2028; currently enrolled students)"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "prospectus_url": "https://www.nu.edu.pk/Admissions/ProspectusUpload/Front Pages.pdf (official; contents list includes admission info, fee info, financial assistance)",
+      "official_pages_seen": [
+        "https://www.nu.edu.pk/Admissions/FAQ",
+        "https://www.nu.edu.pk/Admissions/ProspectusUpload/Front Pages.pdf"
+      ],
+      "entry_test": "Own FAST/NU admission test, or SAT / NTS NAT for undergraduate (official FAQ)",
+      "contact": {
+        "email": "admissions@nu.edu.pk; campus: admissions.isb / .lhr / .khi / .pwr / .cfd / .mtn @nu.edu.pk",
+        "source": "https://www.nu.edu.pk/Admissions/FAQ"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026 UG tests reported 7-15 Jul 2026 and Peshawar deadline 26 Jun 2026 (closed). Spring intake also exists; next dates not captured.",
+        "source": "https://gotest.com.pk/P%20A%20F ; https://www.pakadmissions.com/national-university-of-computer-emerging-sciences-peshawar-campus-fall-admission-2026",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "ict_directory": {
+        "listed_as": "National University of Computer and Emerging Sciences",
+        "address": "A.K. Brohi Road, Islamabad",
+        "phone": "(051) 111 128 128",
+        "source": "https://ictadministration.gov.pk/education-and-health/"
+      }
+    },
+    {
+      "university_id": "daira_uni_016",
+      "name": "Ghulam Ishaq Khan Institute",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Engineering & Technology",
+      "city_or_campus_base": "Topi",
+      "province_or_region": "Khyber Pakhtunkhwa",
+      "ownership_client_provided": "Private",
+      "official_website": "https://giki.edu.pk/",
+      "admissions_url": "https://giki.edu.pk/admissions/admissions-undergraduates/",
+      "programs_url": "https://giki.edu.pk/admissions/admissions-undergraduates/eligibility-criteria/ (eligibility); faculty pages on giki.edu.pk",
+      "fee_url": "https://giki.edu.pk/admissions/admissions-undergraduates/ugrad-fees-and-expenses/",
+      "scholarships_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://giki.edu.pk/admissions/admissions-undergraduates/",
+        "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/",
+        "https://giki.edu.pk/admissions/admissions-undergraduates/ugrad-fees-and-expenses/",
+        "https://giki.edu.pk/admissions/admissions-undergraduates/admission-overview/"
+      ],
+      "entry_test": "GIKI admission test (computer-based per secondary source); applications via admissions.giki.edu.pk (official overview page)",
+      "contact": {
+        "address": "GIK Institute, Topi, District Swabi, Khyber Pakhtunkhwa",
+        "phone": "(0938) 281026, 281014, 281017",
+        "email": "ugadmissions@giki.edu.pk",
+        "source": "https://giki.edu.pk/admissions/admissions-undergraduates/"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026 UG applications reported 15 Apr-15 May 2026, test 6-10 Jul 2026 (closed). Graduate (MS/PhD) deadline reported 27 Nov 2026.",
+        "source": "https://www.ilmkidunya.com/admissions/Admission-Open-in-ghulam-ishaq-khan-institute-of-engineering-sciences-and-technology-topi-23165.aspx ; https://www.eduvision.edu.pk/edu_news/giki-announces-graduate-admissions-with-monthly-stipends-of-up-to-rs-158000-news-4572",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      }
+    },
+    {
+      "university_id": "daira_uni_017",
+      "name": "COMSATS University Islamabad",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Computing, Engineering & Sciences",
+      "city_or_campus_base": "Islamabad (multi-campus)",
+      "province_or_region": "Islamabad / multiple provinces",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.comsats.edu.pk/",
+      "admissions_url": "http://admissions.comsats.edu.pk (portal named in ads)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "http://ww2.comsats.edu.pk/scholarships/ (named in an ad)",
+      "hec_recognised_campuses": [
+        "Abbottabad",
+        "Attock",
+        "Lahore",
+        "Wah",
+        "Vehari",
+        "Sahiwal"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "HEC campus page still uses the older name 'COMSATS Institute of Information Technology, Islamabad'. Confirm current official name and campus list.",
+      "url_confidence": "URL named in an official admission advertisement reproduced by an aggregator; page not opened",
+      "entry_test": "NTS NAT (secondary and ad sources); not its own test",
+      "contact": {
+        "address": "Park Road, Tarlai Kalan, Islamabad 45550",
+        "phone": "+92-51-9247000-3",
+        "international": "int.admissions@comsats.edu.pk; internationaladmissions.comsats.edu.pk",
+        "source": "COMSATS letterhead, https://www.lu.ac.ir/documents/4238/ (April 2026)"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026 UG: applications to early Jul 2026, NTS tests Jun-Aug 2026, classes 7 Sep 2026 (closed). Spring/next intake not captured.",
+        "source": "https://www.ilmkidunya.com/admissions/Admission-Open-in-comsats-university-islamabad-campus-23461.aspx",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "HEC campus page still lists the older name COMSATS Institute of Information Technology; confirm current name and campus list (Abbottabad, Attock, Lahore, Wah, Vehari, Sahiwal). COMSATS Virtual Campus (vcomsats.edu.pk) is an official new online campus announcing BS Business Administration, English and Psychology for Spring 2027 subject to an HEC NOC. Seven physical campuses in total (Islamabad, Lahore, Abbottabad, Wah, Attock, Sahiwal, Vehari).",
+      "ict_directory": {
+        "listed_as": "COMSATS Institute of Information Technology (older name)",
+        "address": "Park Road, Islamabad 45550",
+        "phone": "(051) 9247000",
+        "source": "https://ictadministration.gov.pk/education-and-health/"
+      },
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      },
+      "official_pages_seen": [
+        "https://vcomsats.edu.pk/comsats-academics",
+        "https://vcomsats.edu.pk/comsats-admissions.aspx"
+      ]
+    },
+    {
+      "university_id": "daira_uni_018",
+      "name": "Information Technology University",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Computing & Technology",
+      "city_or_campus_base": "Lahore",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://itu.edu.pk/",
+      "admissions_url": "https://admissions.itu.edu.pk/login (portal per official FAQ); also application.itu.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not confirmed: official FAQ page states Rs 8,800 per credit hour for BS but a secondary page states Rs 5,000; official page date unknown. Check current fee page.",
+      "scholarships_url": "'Scholarships' page referenced on https://itu.edu.pk/admissions/faqs/ (exact URL not captured)",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://itu.edu.pk/admissions/faqs/",
+        "https://itu.edu.pk/?p=8463"
+      ],
+      "entry_test": "ITU Admissions Test; for some UG programmes SAT/USAT/NTS/ECAT accepted instead (official FAQ)",
+      "contact": {
+        "email": "admission@itu.edu.pk",
+        "address": "Main campus: 4-km Main Barki Road, Lahore; ASTP campus: Arfa Software Technology Park, Ferozepur Road, Lahore",
+        "phone": "UAN (042) 111-111-488",
+        "source": "https://newitu2.itu.edu.pk/?p=1358 ; ad at ilmkidunya.com"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026 ads ran Jun-Jul 2026 (last date reported 7 Jul 2026, closed). Scholarships named in ad: Chief Minister's Honhaar, PEEF.",
+        "source": "https://www.ilmkidunya.com/admissions/Admission-Open-in-information-technology-university-lahore-23597.aspx",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      }
+    },
+    {
+      "university_id": "daira_uni_019",
+      "name": "University of Engineering & Technology Lahore",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Engineering & Technology",
+      "city_or_campus_base": "Lahore",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.uet.edu.pk/",
+      "admissions_url": "https://admission.uet.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": [
+        "Kala Shah Kaku",
+        "Faisalabad",
+        "Rachna College Gujranwala",
+        "Narowal"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "prospectus_url": "Available on admission.uet.edu.pk under Downloads (official PG notice); direct PDF URL not captured",
+      "official_pages_seen": [
+        "https://apply.uet.edu.pk/faqs",
+        "https://ieer.uet.edu.pk/wp-content/uploads/2025/11/PhD-Admissions2-26-Spring.pdf"
+      ],
+      "entry_test": "ECAT, conducted by UET Lahore (also used by UET Taxila per its FAQ)",
+      "contact": {
+        "address": "Admission Office, UET Main Campus, G.T. Road, Lahore",
+        "phone": "(042) 99029216, 99029452",
+        "email": "admission@uet.edu.pk",
+        "source": "UET undergraduate admissions advertisement at ilmkidunya.com (confirm on uet.edu.pk)"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026: ECAT Phase II result early Jul 2026, last date to apply 15 Jul 2026 (closed).",
+        "source": "https://propakistani.pk/2026/07/02/uet-lahore-announces-ecat-phase-ii-result-for-fall-2026-admissions/",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "UET Lahore, UET Taxila and UET Peshawar are separate universities, not campuses of one institution. HEC-recognised UET Lahore sub-campuses: Kala Shah Kaku, Faisalabad, Rachna College Gujranwala, Narowal.",
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      }
+    },
+    {
+      "university_id": "daira_uni_020",
+      "name": "University of Engineering & Technology Taxila",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Engineering & Technology",
+      "city_or_campus_base": "Taxila",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.uettaxila.edu.pk/",
+      "admissions_url": "https://admissions.uettaxila.edu.pk/",
+      "programs_url": "https://admissions.uettaxila.edu.pk/ProgramsOffered.php",
+      "fee_url": "Fee Structure menu on https://admissions.uettaxila.edu.pk/ ('Fees Engineering Programs', 'Fees For Technology Programs'); exact URLs not captured",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": [
+        "(Chakwal upgraded to independent university 09-01-2020)"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://admissions.uettaxila.edu.pk/FAQS.php",
+        "https://admissions.uettaxila.edu.pk/ProgramsOffered.php",
+        "https://admissions.uettaxila.edu.pk/FinalListPosition.php",
+        "https://web.uettaxila.edu.pk/pgAdmissions"
+      ],
+      "entry_test": "TCAT/ECAT or equivalent test (official FAQ); ECAT is conducted by UET Lahore",
+      "contact": {
+        "phone": "+92-51-9047446-7 (university ad); 051-9047412 (UG admissions, secondary)",
+        "email": "ug.admission@uettaxila.edu.pk (secondary source)",
+        "address": "University of Engineering & Technology Taxila 47050",
+        "source": "https://web.uettaxila.edu.pk/pgAdmissions"
+      },
+      "programs_note": "Official site also has a postgraduate admissions section (MSc/MS/PhD) and a prospectus download.",
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      }
+    },
+    {
+      "university_id": "daira_uni_021",
+      "name": "Pakistan Institute of Engineering & Applied Sciences",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Engineering & Applied Sciences",
+      "city_or_campus_base": "Islamabad",
+      "province_or_region": "Islamabad Capital Territory",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.pieas.edu.pk/",
+      "admissions_url": "https://admissions.pieas.edu.pk/ (BS page: https://admissions.pieas.edu.pk/Admissions/BS.html)",
+      "programs_url": "Not yet verified",
+      "fee_url": "http://admissions.pieas.edu.pk/Academic_Rules/fee_structure.html (named in official leaflet); BS fee 2024 PDF: https://admissions.pieas.edu.pk/Admissions/Contents/BSFeeStructure2024.pdf",
+      "scholarships_url": "Financial support section of the BS leaflet above; ad states need-based support for 25% of students",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "prospectus_url": "https://admissions.pieas.edu.pk/Admissions/Contents/Information%20leaflet%20BS-Programs-Updated_02012026.pdf",
+      "official_pages_seen": [
+        "https://admissions.pieas.edu.pk/Admissions/Contents/Information%20leaflet%20BS-Programs-Updated_02012026.pdf",
+        "https://admissions.pieas.edu.pk/Admissions/Contents/BSFeeStructure2024.pdf",
+        "https://www.pieas.edu.pk/international-students.cshtml"
+      ],
+      "entry_test": "PIEAS written test (60% weight) plus academic record (40%) per official leaflet; SAT II / ACT route also allowed",
+      "contact": {
+        "email": "admissions@pieas.edu.pk",
+        "source": "official leaflet above"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026 BS: ad published Feb 2026; test dates and last dates in aggregator sources conflict (12 Apr 2026 vs July/Aug). Treat dates as unconfirmed; cycle is closed.",
+        "source": "https://paperjobsads.com/?p=1279 ; https://gotest.com.pk/?p=2707",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "2026 ad lists six BS programmes: Chemical Engineering, Computer & Information Sciences, Electrical Engineering, Mechanical Engineering, Metallurgy & Materials Engineering, Physics.",
+      "ict_directory": {
+        "listed_as": "Pakistan Institute of Engineering & Applied Sciences",
+        "address": "Lehtrar Road, Nilore, Islamabad",
+        "phone": "(051) 111 174 327",
+        "source": "https://ictadministration.gov.pk/education-and-health/"
+      }
+    },
+    {
+      "university_id": "daira_uni_022",
+      "name": "Institute of Space Technology",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Space, Engineering & Technology",
+      "city_or_campus_base": "Islamabad",
+      "province_or_region": "Islamabad Capital Territory",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.ist.edu.pk/",
+      "admissions_url": "https://ist.edu.pk/admission ; https://eportal.ist.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "https://www.ist.edu.pk/admission-foreign-applicants (foreign applicants; other scholarships not captured)",
+      "hec_recognised_campuses": [
+        "KICSIT Kahuta",
+        "Karachi"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "url_confidence": "URLs named on secondary or government-notice pages; ist.edu.pk pages not opened",
+      "entry_test": "IST test for engineering; secondary sources say NAT/ECAT/NET etc. accepted and no test for science/computing programmes (confirm)",
+      "contact": {
+        "address": "P.O. Box 2750, Islamabad 44000",
+        "phone": "+92-51-9075406",
+        "email": "info@ist.edu.pk; admissions@ist.edu.pk",
+        "source": "https://www.ilmkidunya.com/colleges/institute-of-space-technology-islamabad.aspx (secondary)"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026 UG last date reported 30 Jun 2026 (closed). KICSIT Kahuta campus has its own site: kicsit.edu.pk.",
+        "source": "https://www.pakadmissions.com/institute-of-space-technology-ist-ug-fall-admissions-2026",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "ict_directory": {
+        "listed_as": "Institute of Space Technology",
+        "address": "Islamabad Highway, Islamabad 44000",
+        "phone": "(051) 9075100",
+        "source": "https://ictadministration.gov.pk/education-and-health/"
+      },
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      },
+      "official_pages_seen": [
+        "https://ist.edu.pk/admission?section=admission-info",
+        "https://eportal.ist.edu.pk/e-portal/login"
+      ]
+    },
+    {
+      "university_id": "daira_uni_023",
+      "name": "Air University",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Computing, Engineering & Management",
+      "city_or_campus_base": "Islamabad (multi-campus)",
+      "province_or_region": "Islamabad / multiple provinces",
+      "ownership_client_provided": "Public",
+      "official_website": "https://au.edu.pk/",
+      "admissions_url": "https://portals.au.edu.pk/admissions (portal named in an ad)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "https://webdata.au.edu.pk/Pages/Admission/Scholarship.aspx",
+      "hec_recognised_campuses": [
+        "Multan",
+        "Kamra",
+        "Kharian",
+        "H-11 Islamabad",
+        "Lahore (NIIT)",
+        "Karachi",
+        "Short Kot"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Appears in a search snippet of the official HEC recognised-universities page (https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-Recognized-Universities.aspx); the full page could not be fetched, so confirm there",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://au.edu.pk/Pages/Admission/FAQS.aspx",
+        "https://webdata.au.edu.pk/Pages/Admission/Scholarship.aspx",
+        "https://portals.au.edu.pk/ico/About",
+        "https://aack.au.edu.pk/Pages/Admission/adm_faq.aspx"
+      ],
+      "entry_test": "AU entry test (or SAT) for undergraduate per official portal; other tests reported by secondary sources",
+      "contact": {
+        "address": "E-9, Islamabad",
+        "phone": "051-9262557-9",
+        "source": "https://webdata.au.edu.pk/Pages/Admission/Scholarship.aspx"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026: entry test around 20 Jul 2026, phase II merit lists Aug 2026; lateral entry last date 10 Sep 2026 (all closed).",
+        "source": "https://gotest.com.pk/?p=23251 ; https://www.result.pk/educom/air-university-lateral-entry-fall-2026-admissions-open-62534.htm",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "Multiple campuses per HEC (Multan, Kamra, Kharian, H-11 Islamabad, Lahore NIIT, Karachi, Short Kot). Air University Multan campus runs its own site (aumc.edu.pk).",
+      "ict_directory": {
+        "listed_as": "Air University",
+        "address": "Service Road E-9 / E-8, Islamabad 44000",
+        "phone": "(051) 9262557",
+        "source": "https://ictadministration.gov.pk/education-and-health/"
+      },
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      }
+    },
+    {
+      "university_id": "daira_uni_024",
+      "name": "Bahria University",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Computing, Business & Social Sciences",
+      "city_or_campus_base": "Islamabad (multi-campus)",
+      "province_or_region": "Islamabad / multiple provinces",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.bahria.edu.pk/",
+      "admissions_url": "https://www.bahria.edu.pk/admissions",
+      "programs_url": "https://archive.bahria.edu.pk/buic-h11/ (campus site menu lists undergraduate, graduate, fee structure); main-site program page not captured",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "https://bahria.edu.pk/scholarships (named in an official Lahore campus ad)",
+      "hec_recognised_campuses": [
+        "Karachi",
+        "Lahore",
+        "BSEAS H-11/4 Islamabad"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Appears in a search snippet of the official HEC recognised-universities page (https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-Recognized-Universities.aspx); the full page could not be fetched, so confirm there",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+        "https://bahria.edu.pk/Home/AcademicRoadmap?programType=UnderGraduate",
+        "https://bahria.edu.pk/page/PageTemplate4?pageContentId=3225&websiteId=5",
+        "https://bahria.edu.pk/page/PageTemplate4?pageContentId=3193&websiteId=2"
+      ],
+      "entry_test": "BU Entrance Test (BUET); SAT/HAT accepted in some cases (secondary)",
+      "contact": {
+        "phone": "+92-51-9260002 (E-8 head office); H-11 campus 051-9259500, 051-9259493; Health Sciences Islamabad +92-51-8855240",
+        "source": "https://bahria.edu.pk/page/PageTemplate4?pageContentId=3225&websiteId=5 ; https://bahria.edu.pk/page/PageTemplate4?pageContentId=5298&WebsiteID=5"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026: Islamabad last date 23 Jul 2026; Lahore last date 3 Sep 2026, BUET from 1 Aug 2026 (both closed). Karachi PIM/Health Sciences campus has separate notices.",
+        "source": "https://propakistani.pk/edunation/?p=3986 ; https://www.ilmkidunya.com/admissions/Admission-Open-in-bahria-university-lahore-23861.aspx",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "Eligibility per official provisional admission form: engineering programmes need 60% in FSc Pre-Engineering or equivalent. Campuses: Islamabad (E-8, H-11), Karachi, Lahore (HEC also lists Bahria Karachi and Lahore). Official Bahria pages (AdmissionRoadmap/AcademicRoadmap, programme overview and eligibility pages) now confirm most undergraduate programmes by campus: E-8, H-11, Health Sciences and Karachi (BS AI, CS, IT, Business Analytics, BS BIT, Psychology). BS Accounting and Finance / Economics / BBA need Intermediate with at least 50% (official).",
+      "ict_directory": {
+        "listed_as": "Bahria University",
+        "address": "Shangrilla Road, Sector E-8, Islamabad",
+        "phone": "(051) 111 111 028",
+        "source": "https://ictadministration.gov.pk/education-and-health/"
+      },
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      }
+    },
+    {
+      "university_id": "daira_uni_025",
+      "name": "Quaid-i-Azam University",
+      "category_primary": "general_business_social",
+      "category_client_label": "General Sciences & Social Sciences",
+      "city_or_campus_base": "Islamabad",
+      "province_or_region": "Islamabad Capital Territory",
+      "ownership_client_provided": "Public",
+      "official_website": "https://qau.edu.pk/",
+      "admissions_url": "https://ugadmissions.qau.edu.pk/oas/app/signin.aspx",
+      "programs_url": "Not yet verified",
+      "fee_url": "'Fee Structure' link exists in the qau.edu.pk menu; direct URL not captured. https://qau.edu.pk/bs/fee.php?list=1 is a fee-voucher notice for selected candidates, not a fee schedule.",
+      "scholarships_url": "'Scholarships' link exists in the qau.edu.pk menu; direct URL not captured",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://qau.edu.pk/bs/fee.php?list=1",
+        "https://qau.edu.pk/?p=6689",
+        "https://qau.edu.pk/innovation-of-biodiesel-in-pakistan/ (site announcements list)"
+      ],
+      "entry_test": "HEC USAT is described as mandatory for BS/Pharm-D, but QAU's own announcements list 'HEC USAT Requirement Waived for BS Admissions' for the Fall 2026 cycle; LLB needs LAT",
+      "contact": {
+        "address": "Quaid-i-Azam University, Islamabad 45320",
+        "phone": "+92-51-9064 0000; admissions: +92-51-90642301, 90642302",
+        "email": "info@qau.edu.pk; admissions@qau.edu.pk",
+        "source": "https://qau.edu.pk/bs/fee.php?list=1"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026 BS/Pharm-D/LLB ads reported last dates 22 and 29 Sep 2026 (closed); Rs 121 million scholarships announced; USAT waived for this cycle",
+        "source": "https://propakistani.pk/2026/07/28/quaid-i-azam-university-waives-hec-usat-requirement-for-bs-admissions/ ; https://propakistani.pk/2026/06/24/qau-opens-fall-2026-admissions-announces-rs-121-million-in-scholarships/",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "ict_directory": {
+        "listed_as": "Quaid-i-Azam University",
+        "address": "Islamabad 45320",
+        "phone": "(051) 9064000",
+        "source": "https://ictadministration.gov.pk/education-and-health/"
+      },
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      }
+    },
+    {
+      "university_id": "daira_uni_026",
+      "name": "University of the Punjab",
+      "category_primary": "general_business_social",
+      "category_client_label": "Multidisciplinary",
+      "city_or_campus_base": "Lahore",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://pu.edu.pk/",
+      "admissions_url": "http://admissiontest.pu.edu.pk (test registration, named on official notice); http://admissions.pu.edu.pk (undergraduate portal, named by a news site)",
+      "programs_url": "Not yet verified",
+      "fee_url": "'Fee Structure' link exists in the pu.edu.pk Admission menu; direct URL not captured",
+      "scholarships_url": "'Scholarships' link exists in the pu.edu.pk menu; direct URL not captured",
+      "hec_recognised_campuses": [
+        "Gujranwala",
+        "Jhelum"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://pu.edu.pk/home/admission_notice/691",
+        "https://pu.edu.pk/home/admission_notice/693",
+        "https://pujc.edu.pk/website/news/admission-notice-2026-2027"
+      ],
+      "entry_test": "PU Admission Test in seven categories (PU-E, PU-M, PU-AHS, PU-CSP, PU-CSS, PU-GS, PU-COM), 25% of merit; test fee Rs 2,500 (official notice). Engineering: ECAT or NUST test also accepted. LLB: LAT plus PU test. Pharm-D: MDCAT or PU test. College of Art & Design: separate drawing/aptitude test.",
+      "contact": {
+        "phone": "+92(42)-99230259 (Pro-VC office); helpline +92(42)-111-001-882",
+        "source": "https://blog.travel-culture.com/2026/03/29/university-of-the-punjab-undergraduate-admission-test-2026-27/ (secondary)"
+      },
+      "latest_cycle_unverified": {
+        "note": "2026-27: first test 14 Jun 2026 (registration to 25 May), second test about 19 Jul 2026; UG applications 2 Jul-4 Aug 2026 (all closed); engineering test weight reported 33%",
+        "source": "https://www.eduvision.edu.pk/edu_news/university-of-the-punjab-announces-undergraduate-admissions-2026-27-apply-online-news-4453",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "HEC recognises PU campuses at Gujranwala and Jhelum. A news source also lists a 'Pothohar Campus', which is not on the HEC campuses page: verify before showing.",
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      }
+    },
+    {
+      "university_id": "daira_uni_027",
+      "name": "Government College University Lahore",
+      "category_primary": "general_business_social",
+      "category_client_label": "Multidisciplinary",
+      "city_or_campus_base": "Lahore",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.gcu.edu.pk/",
+      "admissions_url": "https://www.gcuonline.pk (online admission portal named in official ads)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "url_confidence": "URL named in an official admission advertisement reproduced by an aggregator; page not opened",
+      "entry_test": "Most BS programmes: merit on Intermediate Part-I marks, no test (Fall 2026 ads). BFA and BS Physical Education have their own tests; MS/MPhil use GCU-GAT. Conflict: a Spring 2026 ad listed an entrance test at 40% weight for BS; confirm current policy.",
+      "contact": {
+        "email": "onlineadmission@gcu.edu.pk",
+        "phone": "UAN 042-111-000-010 (ext 210, 340)",
+        "source": "GCU Fall 2026 Phase-III ad reproduced at ilmkidunya.com"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026 ran in phases: Phase I last date 3 Jul, Phase II 19 Aug, Phase III 2 Oct 2026 (closed); 60% tuition scholarship on selected BS programmes; a Spring intake also exists",
+        "source": "https://propakistani.pk/2026/09/28/gcu-lahore-opens-fall-2026-phase-iii-admissions-with-60-scholarships/",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "Campuses: Main (Katchery Road) and New Campus Kala Shah Kaku. Reported 63 BS, 41 MS/MPhil and 16 PhD programmes (Jun 2026 news). Do not confuse with GC University Faisalabad, a separate university. A profile site reports 88 degree programmes including 36 bachelors; Wikipedia says 32 departments in five faculties.",
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      },
+      "former_name": "Government College University Lahore",
+      "current_name_per_notification": "Government College Lahore",
+      "name_change_note": "A Punjab Higher Education Department notification dated 23 Oct 2026 under the Public Sector Universities (Amendment) Act 2026 renames it Government College Lahore. Press reports (Tribune, ProPakistani, EduVision, Pakistan Observer) say degree-awarding/university functions and charter are unchanged and prior degrees stay valid; only the name changes. Sources: https://propakistani.pk/2026/11/02/gc-university-lahore-changes-name/ ; https://tribune.com.pk/story/2638201/govt-college-reverts-to-historic-name ; https://www.eduvision.edu.pk/edu_news/gc-university-lahore-to-return-to-its-historic-name-news-4578"
+    },
+    {
+      "university_id": "daira_uni_028",
+      "name": "University of Karachi",
+      "category_primary": "general_business_social",
+      "category_client_label": "Multidisciplinary",
+      "city_or_campus_base": "Karachi",
+      "province_or_region": "Sindh",
+      "ownership_client_provided": "Public",
+      "official_website": "https://uok.edu.pk/",
+      "admissions_url": "https://www.uokadmission.edu.pk (portal named in the official ad text)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "url_confidence": "URL named in an official admission advertisement reproduced by an aggregator; page not opened",
+      "prospectus_url": "Admission Prospectus-2027 at www.uokadmission.edu.pk (named in ad); not opened",
+      "contact": {
+        "address": "Admission Committee, Room No. 1, Silver Jubilee Gate, University of Karachi",
+        "phone": "021-99261300-7 ext 2479; direct 021-99261376",
+        "email": "admissions@uok.edu.pk",
+        "source": "UoK admission ad reproduced at ilmkidunya.com"
+      },
+      "entry_test": "Open-merit BS (morning) is merit-based without a test; separate test-based admissions are also advertised (Geo, 28 Sep 2026)",
+      "latest_cycle_unverified": {
+        "note": "BS 1st year and 3rd-year intake, morning open merit: forms 12-21 Oct 2026 (closed), fee Rs 5,000 first form / Rs 3,000 second. The ad labels the session 'Admissions 2027' while news calls it 2026",
+        "source": "https://www.ilmkidunya.com/admissions/admission-open-in-university-of-karachi-24381",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      }
+    },
+    {
+      "university_id": "daira_uni_029",
+      "name": "University of Peshawar",
+      "category_primary": "general_business_social",
+      "category_client_label": "Multidisciplinary",
+      "city_or_campus_base": "Peshawar",
+      "province_or_region": "Khyber Pakhtunkhwa",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.uop.edu.pk/",
+      "admissions_url": "https://www.uop.edu.pk/undergraduate-admissions",
+      "programs_url": "Not yet verified",
+      "fee_url": "https://demo.uop.edu.pk/uploads/media/1786448828913-1ty9aa-bs-admission-Fee-ScheduleF26.pdf (file on a demo.uop.edu.pk subdomain, named 'Fee Schedule'; fee content not read)",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "prospectus_url": "BS Brochure 2026 on the admission portal (named by news); not opened",
+      "official_pages_seen": [
+        "https://www.uop.edu.pk/undergraduate-admissions",
+        "https://demo.uop.edu.pk/uploads/media/1786448828913-1ty9aa-bs-admission-Fee-ScheduleF26.pdf"
+      ],
+      "entry_test": "UoP entrance test plus a Hafiz-e-Quran test (official schedule PDF); portal portal.uop.edu.pk (a secondary source gives admissions.uop.edu.pk instead)",
+      "contact": {
+        "phone": "+92 91 9216701 (ext 3001)",
+        "email": "admissions@uop.edu.pk; helpdesk.oas@uop.edu.pk",
+        "source": "https://www.uop.edu.pk/undergraduate-admissions"
+      },
+      "latest_cycle": {
+        "note": "Fall 2026 official schedule: applications 10 Jun-27 Jul 2026, merit lists Aug 2026",
+        "source": "https://demo.uop.edu.pk/uploads/media/1786448828913-1ty9aa-bs-admission-Fee-ScheduleF26.pdf",
+        "source_type": "official"
+      },
+      "latest_cycle_unverified": {
+        "note": "Reopened for limited seats, first-come-first-served, last date 27 Sep 2026 (closed)",
+        "source": "https://propakistani.pk/2026/09/17/university-of-peshawar-opens-fall-2026-admissions-with-limited-seats/",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      }
+    },
+    {
+      "university_id": "daira_uni_030",
+      "name": "Bahauddin Zakariya University",
+      "category_primary": "general_business_social",
+      "category_client_label": "Multidisciplinary",
+      "city_or_campus_base": "Multan",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://bzu.edu.pk/",
+      "admissions_url": "www.bzu.edu.pk (online admission portal named in official ads)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Treasurer Office fee schedule (per a secondary source); URL not captured",
+      "scholarships_url": "Scholarships named in a BZU ad: HEC Need Based, British Council Scottish Scholarship Scheme, Confiz, BISP Undergraduate; plus tuition waivers (details not captured)",
+      "hec_recognised_campuses": [
+        "Vehari",
+        "Lodhran",
+        "(Layyah upgraded to independent university 08-12-2022)"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "url_confidence": "URL named in an official admission advertisement reproduced by an aggregator; page not opened",
+      "contact": {
+        "phone": "UAN 111-22-99-88; 061-9210071-74 (ext 1731, 1108)",
+        "address": "Bahauddin Zakariya University, Multan",
+        "source": "BZU Fall 2026 ad reproduced at ilmkidunya.com"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026: applications to 10 Jul 2026 (closed); campuses Multan, Lodhran, Vehari; BS (4-year) and Associate Degree (2-year), morning and evening. A Spring intake also ran (to 2 Jan 2026)",
+        "source": "https://propakistani.pk/2026/06/29/bzu-multan-opens-fall-2026-admissions-for-undergraduate-programs/",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "HEC notes Layyah campus upgraded to an independent university in 2022; do not list it as a BZU campus."
+    },
+    {
+      "university_id": "daira_uni_031",
+      "name": "The Islamia University of Bahawalpur",
+      "category_primary": "general_business_social",
+      "category_client_label": "Multidisciplinary",
+      "city_or_campus_base": "Bahawalpur",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.iub.edu.pk/",
+      "admissions_url": "https://eportal.iub.edu.pk (named in official IUB press releases)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "https://iub.edu.pk/scholarships",
+      "hec_recognised_campuses": [
+        "Rahim Yar Khan",
+        "Bahawalnagar"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Appears in a search snippet of the official HEC recognised-universities page (https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-Recognized-Universities.aspx); the full page could not be fetched, so confirm there",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://iub.edu.pk/admission-campaign-for-the-spring-emester-2026-started-at-the-islamia-university-of-bahawalpur",
+        "https://iub.edu.pk/the-admission-campaign-for-fall-2026-is-underway-at-the-islamia-university-of-bahawalpur",
+        "https://iub.edu.pk/scholarships"
+      ],
+      "contact": {
+        "phone": "University Information Center numbers as printed in an official release: 03469255555, 0347925555, 0629255580 (second looks short; verify)",
+        "source": "https://iub.edu.pk/admission-campaign-for-the-spring-emester-2026-started-at-the-islamia-university-of-bahawalpur"
+      },
+      "entry_test": "LLB: HEC Law Admission Test (secondary); other programmes not captured",
+      "latest_cycle_unverified": {
+        "note": "Fall 2026 admission campaign underway (central admission cell set up Jun 2026); Spring 2026 UG last dates reported 10 Jan and 23 Jan 2026; LLB last date 12 Aug 2026",
+        "source": "https://www.app.com.pk/?p=1231820 ; https://www.pakadmissions.com/islamia-university-bahawalpur-iub-llb-admissions-2026",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "Secondary sources list campuses at Bahawalpur, Bahawalnagar, Rahim Yar Khan and Liaquatpur. HEC lists Rahim Yar Khan and Bahawalnagar only; Liaquatpur needs verification."
+    },
+    {
+      "university_id": "daira_uni_032",
+      "name": "National University of Modern Languages",
+      "category_primary": "general_business_social",
+      "category_client_label": "Languages, Social Sciences & Management",
+      "city_or_campus_base": "Islamabad (multi-campus)",
+      "province_or_region": "Islamabad / multiple provinces",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.numl.edu.pk/",
+      "admissions_url": "https://www.numl.edu.pk/admission (portal: onlineadmission.numl.edu.pk)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Per-programme fee details sit on programme pages such as https://numl.edu.pk/programs/program/271; a central undergraduate fee schedule was not captured (only a summer-courses fee PDF was found)",
+      "scholarships_url": "https://numl.edu.pk/announcement/1462",
+      "hec_recognised_campuses": [
+        "Lahore",
+        "Faisalabad",
+        "Peshawar",
+        "Multan",
+        "Karachi",
+        "Hyderabad",
+        "Quetta",
+        "Rawalpindi",
+        "Mirpur AJ&K"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://www.numl.edu.pk/admission",
+        "https://numl.edu.pk/announcement/1462",
+        "https://karachi.numl.edu.pk/admission",
+        "https://lahore.numl.edu.pk/admission",
+        "https://bicon.numl.edu.pk/admission",
+        "https://nsb.numl.edu.pk/admission"
+      ],
+      "entry_test": "NUML entrance test and interviews (Fall 2026 tests 15-16 Jul 2026); IBCC-verified QR documents mandatory for BS/BBA (Hons) at interview; MS/MPhil/PhD accept HEC HAT/GAT plus a NUML subjective test",
+      "contact": {
+        "address": "Director Academics, NUML, Sector H-9, Islamabad",
+        "phone": "051-9265118, 051-9265119",
+        "email": "admissions@numl.edu.pk",
+        "source": "https://www.numl.edu.pk/admission"
+      },
+      "latest_cycle": {
+        "note": "Fall 2026: registration opened 8 Jun 2026; tests 15-16 Jul; interviews 27-29 Jul; first merit list 4 Aug; classes from 7 Sep 2026 (closed). Spring 2026 cycle ran Dec 2025-Feb 2026",
+        "source": "https://karachi.numl.edu.pk/admission ; https://www.numl.edu.pk/admission",
+        "source_type": "official"
+      },
+      "scholarships_note": "Official Fall 2026 announcement: 100% tuition waiver for top three HSSC position holders; 50% waiver at regional campuses for 80%+ HSSC; 25% for NUML alumni (MS/MPhil/PhD); 10% afternoon-shift concession; needs-based scholarship (via hostel affairs office, per aggregator ad).",
+      "programs_note": "HEC lists nine NUML sub-campuses (Lahore, Faisalabad, Peshawar, Multan, Karachi, Hyderabad, Quetta, Rawalpindi, Mirpur AJ&K). Campus subdomains bicon. and nsb. were seen; confirm which campuses/schools they are.",
+      "ict_directory": {
+        "listed_as": "National University of Modern Languages, Islamabad Campus",
+        "address": "Sector H-9, Islamabad",
+        "phone": "(051) 9265100",
+        "source": "https://ictadministration.gov.pk/education-and-health/"
+      },
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      }
+    },
+    {
+      "university_id": "daira_uni_033",
+      "name": "Institute of Business Administration Karachi",
+      "category_primary": "general_business_social",
+      "category_client_label": "Business, Economics & Computing",
+      "city_or_campus_base": "Karachi",
+      "province_or_region": "Sindh",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.iba.edu.pk/",
+      "admissions_url": "https://iba.edu.pk (menu: Admissions > Undergraduate Programs, Admissions Schedule, Admissions Policy, Apply Online); exact page URLs not captured",
+      "programs_url": "Not yet verified",
+      "fee_url": "'Fee Structure' page exists in the iba.edu.pk Admissions menu; direct URL not captured",
+      "scholarships_url": "https://iba.edu.pk/scholarships.php",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://iba.edu.pk/faqs.php",
+        "https://iba.edu.pk/scholarships.php"
+      ],
+      "entry_test": "IBA Aptitude Test; applicants with the required SAT/ACT/GRE/GMAT scores are exempt from the test but still pay the processing fee and proceed to group discussion/interview (official FAQ)",
+      "scholarships_note": "Official FAQ: scholarships and loans; no admitted full-time morning applicant is refused admission because of inability to pay. National Talent Hunt Programme (Ihsan Trust, OGDCL) scholarships also reported.",
+      "latest_cycle_unverified": {
+        "note": "NTHP orientation for the Fall 2027 cycle announced (Mar 2026); Fall 2027 UG test dates not captured",
+        "source": "https://www.result.pk/educom/undergraduate-orientation-program-admissions-at-iba-2026-57084.htm",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "Main and City campuses (secondary). IBA is listed as public in your sheet: confirm sector and degree-awarding status on IBA/HEC pages.",
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      }
+    },
+    {
+      "university_id": "daira_uni_034",
+      "name": "Sukkur IBA University",
+      "category_primary": "general_business_social",
+      "category_client_label": "Business, Computing & Sciences",
+      "city_or_campus_base": "Sukkur",
+      "province_or_region": "Sindh",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.iba-suk.edu.pk/",
+      "admissions_url": "https://iba-suk.edu.pk/admissions/announcements ; apply at https://applyadmission.iba-suk.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": [
+        "Kandkot",
+        "Khairpur (valid up to 30-06-2027)"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://iba-suk.edu.pk/admissions/announcements?page=2",
+        "https://iba-suk.edu.pk/admissions/MBAProg",
+        "https://iba-suk.edu.pk/offered-programs/mphil-education",
+        "https://iiet.iba-suk.edu.pk/faq"
+      ],
+      "entry_test": "Sukkur IBA admission test (English, Mathematics, IQ); processing fee Rs 2,500 (from ads)",
+      "scholarships_note": "Official IET FAQ names the Sindh Talent Hunt Program (STHP) and OGDCL National Talent Hunt Program; the VC page mentions scholarships up to 70%",
+      "contact": {
+        "address": "Nisar Ahmed Siddiqui Road, Sukkur",
+        "phone": "071-5644000/05; admissions 071-5644276, 071-5644218",
+        "email": "info@iba-suk.edu.pk; admission@iba-suk.edu.pk",
+        "source": "https://iba-suk.edu.pk/admissions/announcements?page=2 and ads"
+      },
+      "latest_cycle_unverified": {
+        "note": "Foundation Semester 2027 admission notice reported (posted 1 Nov 2026, last date 26 Nov 2026), so this window appears to be OPEN now; venues Sukkur main campus plus Khairpur, Mirpurkhas, Kandhkot, Dadu. Fall 2026 phases (5 May, 29 Jun) are closed.",
+        "source": "https://www.ilmkidunya.com/admissions/admission-open-in-sukkur-institute-of-business-administration-iba-university-24538",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "HEC lists Kandkot and Khairpur campuses (valid to 30-06-2027). Mirpurkhas and Dadu appear in admission ads but not on the HEC campuses page: verify.",
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      }
+    },
+    {
+      "university_id": "daira_uni_035",
+      "name": "University of Management and Technology",
+      "category_primary": "general_business_social",
+      "category_client_label": "Business, Computing & Multidisciplinary",
+      "city_or_campus_base": "Lahore",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Private",
+      "official_website": "https://www.umt.edu.pk/",
+      "admissions_url": "https://admissions.umt.edu.pk/Admissions-Schedule.aspx (portal: https://onlineadmissions.umt.edu.pk)",
+      "programs_url": "Not yet verified",
+      "fee_url": "'Fee Structure' link on the admissions schedule page; direct URL not captured. A sfas.umt.edu.pk page shows a tuition table for one undergraduate programme, programme and year unclear, so no fee is recorded.",
+      "scholarships_url": "'Scholarships (merit & need-based)' link on the admissions schedule page; direct URL not captured",
+      "hec_recognised_campuses": [
+        "Sialkot"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://admissions.umt.edu.pk/Admissions-Schedule.aspx",
+        "https://admissions.umt.edu.pk/Academic/AssociateDegree.aspx",
+        "https://skt.umt.edu.pk/oia/Admission-Schedule.aspx",
+        "https://sfas.umt.edu.pk/ACEND/Undergraduate-Program/Tuition-Other-Fees-Financial-Aid-and-Scholarship.aspx"
+      ],
+      "entry_test": "Academic marks, UGAT/GAT score and panel interview (official page); entry test/interview",
+      "contact": {
+        "address": "C-II Johar Town, Lahore",
+        "phone": "+92 42 35212801-10",
+        "email": "admissions@umt.edu.pk",
+        "source": "https://admissions.umt.edu.pk/Admissions-Schedule.aspx"
+      },
+      "latest_cycle": {
+        "note": "Fall 2026 admissions open per the official schedule page (dates not captured); a Spring intake also runs",
+        "source": "https://admissions.umt.edu.pk/Admissions-Schedule.aspx",
+        "source_type": "official"
+      },
+      "programs_note": "Associate degrees exist alongside BS. HEC lists UMT Sialkot campus; Sialkot has its own admissions page."
+    },
+    {
+      "university_id": "daira_uni_036",
+      "name": "University of Central Punjab",
+      "category_primary": "general_business_social",
+      "category_client_label": "Multidisciplinary",
+      "city_or_campus_base": "Lahore",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Private",
+      "official_website": "https://www.ucp.edu.pk/",
+      "admissions_url": "https://admissions.ucp.edu.pk (named by most secondary sources; one gives online-admissions.ucp.edu.pk)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "url_confidence": "No ucp.edu.pk page was opened or seen in results; every UCP detail here is from secondary sources",
+      "entry_test": "UCP admission test (Fall 2026 tests 11 Jul, 11 Aug, 3 Sep 2026 per a secondary source); accepted alternatives not confirmed",
+      "contact": {
+        "address": "Avenue 1, Khayaban-e-Jinnah Road, Johar Town, Lahore",
+        "phone": "(042) 35880007",
+        "email": "info@ucp.edu.pk; admissions@ucp.edu.pk",
+        "source": "https://gotest.com.pk/admissions/apply-ucp-admission-online (secondary)"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026 ran in phases with final deadline 15 Sep 2026 and classes from 28 Sep 2026 (closed)",
+        "source": "https://www.pakadmissions.com/university-of-central-punjab-ucp-ucp-admission-test-2026",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "Official ucp.edu.pk pages confirm the Fall 2026 offerings for IT/CS and Management Sciences and an older undergraduate list; 9 faculties are listed, including Law, Pharmaceutical Sciences, Engineering and Media. Official ucp.edu.pk pages confirm the Fall 2026 offerings for IT/CS and Management Sciences and an older undergraduate list; 9 faculties are listed, including Law, Pharmaceutical Sciences, Engineering and Media."
+    },
+    {
+      "university_id": "daira_uni_037",
+      "name": "Lahore School of Economics",
+      "category_primary": "general_business_social",
+      "category_client_label": "Economics & Business",
+      "city_or_campus_base": "Lahore",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Private",
+      "official_website": "https://lahoreschoolofeconomics.edu.pk/",
+      "admissions_url": "https://lahoreschoolofeconomics.edu.pk/getProgramsAdmission/1 ; account portal https://admissions.lahoreschool.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "https://economics.lahoreschool.edu.pk/scholarships.php (Department of Economics page: need-based, major and minor merit scholarships)",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://lahoreschoolofeconomics.edu.pk/getProgramsAdmission/1",
+        "https://economics.lahoreschool.edu.pk/scholarships.php",
+        "https://economics.lahoreschool.edu.pk/admission_criteria.php",
+        "https://lahoreschoolofeconomics.edu.pk/assets/uploads/admission/admission application form.pdf"
+      ],
+      "entry_test": "Undergraduate entry details not captured (a secondary source says LSE entrance test or SAT, 50% with Intermediate/A-Level). Graduate: HAT or subject test plus LSE test (official).",
+      "contact": {
+        "address": "Admissions office, 104-C-2, Gulberg III, Lahore (official page); main campus Burki Road (secondary)",
+        "phone": "042-35873629 (secondary)",
+        "source": "https://lahoreschoolofeconomics.edu.pk/getProgramsAdmission/1"
+      },
+      "latest_cycle": {
+        "note": "Official page lists Executive MBA classes starting 21 Aug 2027; undergraduate dates not captured",
+        "source": "https://lahoreschoolofeconomics.edu.pk/getProgramsAdmission/1",
+        "source_type": "official"
+      },
+      "programs_note": "Two official domains are in use: lahoreschoolofeconomics.edu.pk and lahoreschool.edu.pk."
+    },
+    {
+      "university_id": "daira_uni_038",
+      "name": "Forman Christian College (A Chartered University)",
+      "category_primary": "general_business_social",
+      "category_client_label": "Multidisciplinary",
+      "city_or_campus_base": "Lahore",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Private",
+      "official_website": "https://www.fccollege.edu.pk/",
+      "admissions_url": "https://admissions.fccollege.edu.pk (named in a secondary guide); site www.fccollege.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": "Not listed on HEC campuses page or not yet checked",
+      "hec_campuses_source": "",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "Not yet checked against HEC recognised list.",
+      "url_confidence": "No fccollege.edu.pk page was opened; details come from ads and secondary guides",
+      "entry_test": "FEAT (Forman Entrance Admission Test): about 2 hours, computer-based (Accuplacer) on campus; required for undergraduate and Pharm-D (secondary)",
+      "contact": {
+        "email": "admissions@fccollege.edu.pk",
+        "phone": "042-99231581-8 (ext 377, 317, 566)",
+        "source": "FCC ads reproduced at ilmkidunya.com"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026 undergraduate last date reported as 25 Jun and 15 Jul 2026 (sources conflict); Pharm-D 31 Aug 2026 (closed)",
+        "source": "https://gotest.com.pk/?p=9533 ; https://www.pakadmissions.com/forman-christian-college-fcc-bs-admission-2026",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "FCC also runs Intermediate programmes (F.Sc, F.A, ICS, I.Com) on a separate site (intermediate.fccollege.edu.pk), so DAIRA should tag education level per programme. Chartered university. Official FCCU 2023-24 catalog says 27 majors are offered (3 with specializations); only a few major names were seen, so the programme list is partial. Official FCCU 2023-24 catalog says 27 majors are offered (3 with specializations); only a few major names were seen, so the programme list is partial.",
+      "name_change_note": "A Nov 2026 press report (Zameen/Dunya News) says the Punjab government decided in principle to restore historic names of several Lahore institutions, naming King Edward Medical College, Forman Christian College and Kinnaird College for Women among them. These three are NOT among the six institutions in the 23 Oct 2026 notification. Treat as unconfirmed and check official sources before changing names or listing."
+    },
+    {
+      "university_id": "daira_uni_039",
+      "name": "University of Agriculture Faisalabad",
+      "category_primary": "agriculture_veterinary_specialised",
+      "category_client_label": "Agriculture & Sciences",
+      "city_or_campus_base": "Faisalabad",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.uaf.edu.pk/",
+      "admissions_url": "https://admissions.uaf.edu.pk (portal named in the official ad); main site www.uaf.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": [
+        "Toba Tek Singh",
+        "Depalpur",
+        "Burewala"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "url_confidence": "URL named in an official admission advertisement reproduced by an aggregator; page not opened",
+      "official_pages_seen": [
+        "https://web.uaf.edu.pk/News/NewsDetail/2166",
+        "https://web.uaf.edu.pk/News/NewsDetail/1878",
+        "https://web.uaf.edu.pk/News/NewsDetail/1880"
+      ],
+      "entry_test": "UAF undergraduate entry test is compulsory; run in rounds (Fall 2026-27: first test 5 Jul 2026, second 2 Aug, third test registration opened 12 Aug with test 30 Aug 2026). Candidates register for the test and apply for programmes online; merit combines Intermediate marks and test (70/30 per a secondary source).",
+      "contact": {
+        "phone": "041-9200161-70 (ext 5050-5055, 3315)",
+        "source": "https://web.uaf.edu.pk/News/NewsDetail/2166"
+      },
+      "latest_cycle_unverified": {
+        "note": "2026-27 UG session: entry-test rounds ran Jun-Aug 2026 (closed). A news report says 2026-27 undergraduate fees rose sharply (e.g. first-semester B.Sc (Hons) Agriculture reported 35,000 to 54,000); no fee amounts recorded here.",
+        "source": "https://propakistani.pk/2026/09/08/university-of-agriculture-faisalabad-raises-fees-by-over-50/",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "HEC lists UAF sub-campuses at Toba Tek Singh, Depalpur and Burewala. A UAF download document also gives an Okara address (7 km Lahore Road), which is not on the HEC campuses page: verify. UAF also runs an Intermediate (Pre-Agriculture) community college, so tag education level.",
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      }
+    },
+    {
+      "university_id": "daira_uni_040",
+      "name": "PMAS-Arid Agriculture University Rawalpindi",
+      "category_primary": "agriculture_veterinary_specialised",
+      "category_client_label": "Agriculture & Sciences",
+      "city_or_campus_base": "Rawalpindi",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.uaar.edu.pk/",
+      "admissions_url": "https://admissions.uaar.edu.pk (portal named in ads); entry-test registration portal umsportal.uaar.edu.pk (secondary)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": [
+        "Attock (valid up to 30-06-2027; BSc Hons Agriculture, BS Computer Science, BS Human Nutrition & Dietetics)"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "Brief listed 'PMAS Arid Agriculture University' and 'Pir Mehr Ali Shah Arid Agriculture University' separately; HEC lists one institution: Pir Mehr Ali Shah Arid Agriculture University (formerly University of Arid Agriculture). Duplicate resolved.",
+      "url_confidence": "No uaar.edu.pk page was opened; details come from ads and news (APP, Dawn)",
+      "entry_test": "Candidates must pass the PMAS-AAUR entry test first, then apply online to specific programmes. Fall 2026: first test 14 Jun 2026 (APP/Dawn), 4th test 27 Sep 2026 (last date 25 Sep).",
+      "contact": {
+        "phone": "051-9292205; mobile 0309-1551111",
+        "email": "admissions@uaar.edu.pk",
+        "address": "Shamsabad, Murree Road, Rawalpindi",
+        "source": "PMAS-AAUR Fall 2026 ads reproduced at ilmkidunya.com"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026 undergraduate and postgraduate admissions ran through at least a 4th entry test on 27 Sep 2026 (closed)",
+        "source": "https://www.ilmkidunya.com/admissions/admission-open-in-pir-mehr-ali-shah-arid-agirculture-university-rawalpindi-24231",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "Same institution as 'Pir Mehr Ali Shah Arid Agriculture University' in the original brief (HEC lists one). HEC lists the Attock campus (valid to 30-06-2027, named programmes only). A news site also lists a Khushab campus, which is not on the HEC campuses page: verify. Official uaar.edu.pk 'About' page confirms 5 faculties (Agriculture; Sciences; Social Sciences; Veterinary and Animal Sciences; Agricultural Engineering and Technology) and 6 institutes (UIMS, UIIT, Biochemistry and Biotechnology, Geo-Information and Earth Observation, Food and Nutritional Sciences, Soil and Environmental Sciences). Joint-venture Barani Institute of Sciences (Sahiwal and Burewala) awards PMAS-AAUR degrees (per a secondary source citing uaar.edu.pk/joint.php).",
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      },
+      "official_pages_seen": [
+        "https://uaar.edu.pk/",
+        "https://www.uaar.edu.pk/media/departments/manual_entry_test-Fall-25.pdf"
+      ]
+    },
+    {
+      "university_id": "daira_uni_041",
+      "name": "University of Veterinary & Animal Sciences",
+      "category_primary": "agriculture_veterinary_specialised",
+      "category_client_label": "Veterinary & Life Sciences",
+      "city_or_campus_base": "Lahore",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://www.uvas.edu.pk/",
+      "admissions_url": "https://www.uvas.edu.pk/Admissions/undergraduate/",
+      "programs_url": "https://www.uvas.edu.pk/Admissions/undergraduate/ (Admissions Guidelines and Eligibility Criteria linked there); DVM FAQ: https://www.uvas.edu.pk/Admissions/undergraduate/DVM/faq.htm",
+      "fee_url": "'Fees & Dues' linked from the undergraduate admissions page and the online fee-challan page (https://uvas.edu.pk/_checkout.php); no schedule captured",
+      "scholarships_url": "Need-based and merit scholarships stated on the official DVM FAQ page; stand-alone page not captured",
+      "hec_recognised_campuses": [
+        "Patoki",
+        "Jhang",
+        "Narowal"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "official_pages_seen": [
+        "https://www.uvas.edu.pk/Admissions/undergraduate/",
+        "https://www.uvas.edu.pk/Admissions/undergraduate/DVM/faq.htm",
+        "https://uvas.edu.pk/Merit-Lists/2026/Aug/20/dvm.pdf",
+        "https://uvas.edu.pk/Merit-Lists/2026/Aug/20/dvm-e.pdf",
+        "https://soft.uvas.edu.pk/ug2026/"
+      ],
+      "entry_test": "No entry test: official DVM FAQ and two secondary sources agree (merit = SSC 30% + Intermediate Part-I 70%). One reader comment on a secondary page claimed MDCAT; treat as unconfirmed.",
+      "contact": {
+        "address": "Convener, Admission Committee, UVAS, Outfall Road, Lahore 54000",
+        "phone": "042-99213563, 042-99211374 (ext 340/339)",
+        "email": "ugadmissions@uvas.edu.pk (a later ad gives ugadmissions26@uvas.edu.pk)",
+        "source": "UVAS ads reproduced at ilmkidunya.com; official site above"
+      },
+      "fee_note": "Official first merit-list notice (20 Aug 2026) tells selected DVM (Morning, Lahore Campus) candidates to generate a bank challan of Rs 87,360 as non-boarder fee. Scope and session limited to that notice; not a full fee schedule.",
+      "latest_cycle": {
+        "note": "2026 UG applications ran to 24 Jul 2026, later extended to 7 Aug 2026; first merit lists 20 Aug 2026 with fee due 24 Aug 2026 (closed). Diploma/certificate programmes to 1 Sep 2026 (secondary).",
+        "source": "https://www.uvas.edu.pk/Admissions/undergraduate/ ; https://uvas.edu.pk/Merit-Lists/2026/Aug/20/dvm.pdf",
+        "source_type": "official"
+      },
+      "programs_note": "Campuses match HEC: Lahore (city), Ravi Campus Pattoki, Jhang, Narowal. Programmes seen: DVM, Pharm-D, BS Computer Science, Medical Laboratory Technology, Biotechnology, Applied Microbiology, Human Nutrition and Dietetics, Biochemistry, Environmental Sciences; UVAS Business School runs BBA and BS Computer Science."
+    },
+    {
+      "university_id": "daira_uni_042",
+      "name": "National Textile University",
+      "category_primary": "agriculture_veterinary_specialised",
+      "category_client_label": "Textiles, Engineering & Management",
+      "city_or_campus_base": "Faisalabad",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public",
+      "official_website": "https://ntu.edu.pk/",
+      "admissions_url": "https://entrytest.ntu.edu.pk (entry-test portal named by a secondary site); main site www.ntu.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Not yet verified",
+      "scholarships_url": "Not yet verified",
+      "hec_recognised_campuses": [
+        "Karachi"
+      ],
+      "hec_campuses_source": "https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx",
+      "hec_recognition_status": "Not confirmed: the official HEC recognised-universities page could not be fetched in this pass",
+      "data_status": "partially_researched",
+      "notes": "",
+      "url_confidence": "No ntu.edu.pk page was opened; details come from ads and aggregators",
+      "entry_test": "NTU entry test, or NAT/HAT/ETC scores (about 30% merit weight per a secondary source; merit also uses Intermediate marks)",
+      "contact": {
+        "address": "Sheikhupura Road, Manawala, Faisalabad 37610",
+        "phone": "041-9230081-90 (ext 125-127)",
+        "source": "https://www.ilmkidunya.com/admissions/admission-open-in-national-textile-university-ntu-faisalabad-23612.aspx ; https://www.result.pk/colleges/national-textile-university-ntu.html (secondary)"
+      },
+      "latest_cycle_unverified": {
+        "note": "Fall 2026: first undergraduate merit list released July 2026, document verification by 24 Jul 2026 (closed). One page gives 7 Oct 2026 as a last date; programme and level unclear.",
+        "source": "https://www.result.pk/educom/ntu-1st-merit-list-undergraduate-admissions-fall-2026-released-60809.htm ; https://gotest.com.pk/?p=17060",
+        "source_type": "secondary source (news/aggregator); confirm on the official site before publishing"
+      },
+      "programs_note": "HEC lists the Karachi campus. Programmes reported: textile engineering, fashion/apparel, computing.",
+      "hec_other_listing_evidence": {
+        "note": "Named as a public-sector Pakistani university on HEC scholarship-programme pages (not the recognition list itself)",
+        "sources": [
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/OIC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/ARL-FS/CWLDC/Pages/Relevant-Universities.aspx",
+          "https://www.hec.gov.pk/english/scholarshipsgrants/pshecp/aiss/Pages/Participating-Universities.aspx"
+        ]
+      }
+    },
+    {
+      "university_id": "daira_uni_043",
+      "name": "Karakoram International University",
+      "category_primary": "general_business_social",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Gilgit",
+      "province_or_region": "Gilgit-Baltistan",
+      "ownership_client_provided": "Public (from secondary sources; verify)",
+      "official_website": "https://www.kiu.edu.pk",
+      "admissions_url": "https://admissions.kiu.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve regional and category coverage.",
+      "official_pages_seen": [
+        "https://admissions.kiu.edu.pk/announcement/admission-fall-2026-AYSEVX",
+        "https://admissions.kiu.edu.pk/p/introduction-96ZNAR",
+        "https://admissions.kiu.edu.pk/all-degrees?program=1"
+      ],
+      "contact": {
+        "address": "Admission Office, University Road, Gilgit-Baltistan",
+        "phone": "05811-960010-3 (ext 212/213)",
+        "source": "https://admissions.kiu.edu.pk/p/bs-spring-2024-main-campus-5th-semester-NU2YRA"
+      },
+      "programs_note": "Main campus Gilgit plus Hunza and Ghizer campuses (Spring 2026 notices). Only university of Gilgit-Baltistan in the original brief's regional gap. Official degree list on admissions.kiu.edu.pk (about 52 BS programmes). KIU's Skardu campus is now a separate university, the University of Baltistan (uobs.edu.pk); campuses at Hunza, Ghizer and Diamer remain KIU (older secondary list)."
+    },
+    {
+      "university_id": "daira_uni_044",
+      "name": "University of Azad Jammu and Kashmir",
+      "category_primary": "general_business_social",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Muzaffarabad",
+      "province_or_region": "Azad Jammu and Kashmir",
+      "ownership_client_provided": "Public (from secondary sources; verify)",
+      "official_website": "https://www.ajku.edu.pk",
+      "admissions_url": "https://admissions.ajku.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve regional and category coverage.",
+      "official_pages_seen": [
+        "https://ajku.edu.pk/new/wp-content/uploads/2024/08/Admission-Notice-Fall-2024-1.pdf",
+        "https://ajku.edu.pk/category/admissions"
+      ],
+      "contact": {
+        "phone": "DSA office 05822-960440; Jhelum Valley Campus 05822-962606",
+        "email": "dsa@ajku.edu.pk",
+        "source": "https://ajku.edu.pk/new/wp-content/uploads/2024/08/Admission-Notice-Fall-2024-1.pdf"
+      },
+      "programs_note": "Main campus Muzaffarabad (Chattar Klass and City campuses) and Jhelum Valley campus; separate AJK Medical College admissions. The AJK government runs reserved-seat applications for AJK nationals (portal; last date 31 Jul 2026)."
+    },
+    {
+      "university_id": "daira_uni_045",
+      "name": "NED University of Engineering and Technology",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Karachi",
+      "province_or_region": "Sindh",
+      "ownership_client_provided": "Public (from secondary sources; verify)",
+      "official_website": "https://www.neduet.edu.pk",
+      "admissions_url": "Admissions pages on neduet.edu.pk (URL not captured)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve regional and category coverage.",
+      "official_pages_seen": [
+        "https://www.neduet.edu.pk/sites/default/files/Admissions-2026/ADMISSIONS_SCHEDULE_2026.pdf"
+      ],
+      "contact": {
+        "address": "Registrar, University Road, Karachi 75270",
+        "phone": "021-99261261-8",
+        "email": "registrar@neduet.edu.pk",
+        "source": "https://www.neduet.edu.pk/sites/default/files/Admissions-2026/ADMISSIONS_SCHEDULE_2026.pdf"
+      },
+      "programs_note": "Admission capacity reported increased by 140 seats for 2026-27 (secondary). NED Academy runs separate 1-year undergraduate diploma programmes (Fall 2026 deadline 17 Aug 2026). Official NED annual report 2023-24 says 30 teaching departments in five faculties and one constituent college (TIEST), 35 undergraduate programmes; BE Civil (Thar Campus) and TIEST (Mithi) offer Civil and Computer Science; fees quoted by a guide are out of scope."
+    },
+    {
+      "university_id": "daira_uni_046",
+      "name": "International Islamic University Islamabad",
+      "category_primary": "general_business_social",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Islamabad",
+      "province_or_region": "Islamabad Capital Territory",
+      "ownership_client_provided": "Public (from secondary sources; verify)",
+      "official_website": "https://www.iiu.edu.pk",
+      "admissions_url": "https://admissions.iiu.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve regional and category coverage.",
+      "contact": {
+        "phone": "+92 51 901 9011 (guide quoting IIUI)",
+        "email": "admissions@iiu.edu.pk",
+        "source": "https://blog.thinkstudylearn.com/iiui-admission-2026-everything-you-need-to-know/ (secondary; confirm)"
+      },
+      "programs_note": "Separate male and female campuses; official news says 100+ programmes across 9 faculties (earlier cycle). Official admission portal lists dozens of BS programmes across computing, engineering, sciences, Usuluddin/Shariah, social sciences and business; the sample earlier recorded was only part of it. Some programmes run on male-only or female-only campuses.",
+      "official_pages_seen": [
+        "https://admission.iiu.edu.pk/programes",
+        "https://www.iiu.edu.pk/faculties/social-sciences/sub-item-1-2/",
+        "https://www.iiu.edu.pk/test-schedule/"
+      ]
+    },
+    {
+      "university_id": "daira_uni_047",
+      "name": "University of Balochistan",
+      "category_primary": "general_business_social",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Quetta",
+      "province_or_region": "Balochistan",
+      "ownership_client_provided": "Public (from secondary sources; verify)",
+      "official_website": "https://www.uob.edu.pk",
+      "admissions_url": "https://cms.uob.edu.pk/ugso/admission.html",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve regional and category coverage.",
+      "contact": {
+        "phone": "081-9211008 (ext 1402), Mon-Fri 9:00-4:00",
+        "email": "ugso@uob.edu.pk",
+        "source": "https://www.pakadmissions.com/university-of-balochistan-quetta-uob-fall-admissions-2026"
+      },
+      "programs_note": "Main campus Quetta plus sub-campuses at Pishin, Kharan and Qila Saifullah (Spring 2026 notices). Programme list not captured in this pass. Fall 2026 ad lists BS, Pharm-D and DPT programmes at the Main Campus and sub-campuses including Mastung and Pishin; the university reports 6 faculties and 46-56 departments (secondary), so this programme list is partial.",
+      "official_pages_seen": []
+    },
+    {
+      "university_id": "daira_uni_048",
+      "name": "Riphah International University",
+      "category_primary": "medical_health",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Islamabad",
+      "province_or_region": "Islamabad Capital Territory (campuses in Punjab and Khyber Pakhtunkhwa)",
+      "ownership_client_provided": "Private (from secondary sources; verify)",
+      "official_website": "https://www.riphah.edu.pk",
+      "admissions_url": "https://admissions.riphah.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve regional and category coverage.",
+      "official_pages_seen": [
+        "https://riphah.edu.pk/scholarships",
+        "https://riphah.edu.pk/?p=2136",
+        "https://riphah.edu.pk/?p=8203",
+        "https://www.riphah.edu.pk/admission"
+      ],
+      "contact": {
+        "phone": "UAN 033-11-000-111; Lahore 042-111-747-424",
+        "source": "https://riphah.edu.pk/?p=2136"
+      },
+      "programs_note": "Campuses reported: Islamabad (Gulberg Green; I-14), Rawalpindi (Al-Mizan), Lahore, Faisalabad, Peshawar, Sahiwal, Malakand; some programmes offered at Lahore and in both Fall and Spring intakes (official FAQ). Full undergraduate list: riphah.edu.pk/all-under-graduate-programs/ (not opened)."
+    },
+    {
+      "university_id": "daira_uni_049",
+      "name": "SZABIST University",
+      "category_primary": "general_business_social",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Karachi (campuses in Islamabad, Hyderabad, Larkana, Gharo, Dubai)",
+      "province_or_region": "Sindh",
+      "ownership_client_provided": "Private (from secondary sources; verify)",
+      "official_website": "https://szabist.edu.pk",
+      "admissions_url": "Campus admissions portals, e.g. admissions.szabist-isb.edu.pk (Islamabad); hyd.szabist.edu.pk/admission.html (Hyderabad)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve regional and category coverage.",
+      "official_pages_seen": [
+        "https://hyd.szabist.edu.pk/admission.html",
+        "https://hyd.szabist.edu.pk/"
+      ],
+      "programs_note": "Fall is the main intake; Spring runs limited programmes (Hyderabad Spring 2026: form deadline 10 Dec 2025, tests 15-16 Dec 2025, classes 17 Jan 2026; official Hyderabad site shows Spring 2027). Campuses reported: Karachi, Islamabad, Hyderabad, Larkana, Gharo, Dubai."
+    },
+    {
+      "university_id": "daira_uni_050",
+      "name": "Mehran University of Engineering and Technology",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Jamshoro",
+      "province_or_region": "Sindh",
+      "ownership_client_provided": "Public (from secondary sources; verify)",
+      "official_website": "https://www.muet.edu.pk",
+      "admissions_url": "https://ugadmissions.muet.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve regional and category coverage.",
+      "official_pages_seen": [
+        "https://www.muet.edu.pk/admissions"
+      ],
+      "contact": {
+        "address": "Directorate of Admissions, MUET, Jamshoro 76062",
+        "phone": "+92 22 2771704; 022-2772250-73 (ext 7701-7704, 7717)",
+        "email": "ask.admissions@admin.muet.edu.pk (admissions); registrar@muet.edu.pk",
+        "source": "https://www.ilmkidunya.com/admissions/Admission-Open-in-Mehran-University-Of-Engineerign-and-Technology-Jamshoro-23189.aspx"
+      },
+      "programs_note": "Also Shaheed Zulfiqar Ali Bhutto (SZAB) Campus, Khairpur Mir's (2015-16 prospectus; confirm current status). Admission portals: admissions.muet.edu.pk and ugadmissions.muet.edu.pk."
+    },
+    {
+      "university_id": "daira_uni_051",
+      "name": "University of Sindh",
+      "category_primary": "general_business_social",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Jamshoro",
+      "province_or_region": "Sindh",
+      "ownership_client_provided": "Public (from secondary sources; verify)",
+      "official_website": "https://www.usindh.edu.pk",
+      "admissions_url": "https://admission.usindh.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve regional and category coverage.",
+      "official_pages_seen": [
+        "https://admission.usindh.edu.pk/admission/assets/advertisement_2027.pdf",
+        "https://admission.usindh.edu.pk/admission/assets/advertisement_2026.pdf",
+        "https://news.usindh.edu.pk/Web/news_detail?id=1632"
+      ],
+      "contact": {
+        "phone": "022-9213166, 022-9213199",
+        "email": "admission@usindh.edu.pk",
+        "source": "https://admission.usindh.edu.pk/admission/assets/advertisement_2027.pdf"
+      },
+      "programs_note": "Faculties: Social Sciences, Commerce and Business Administration, Natural Sciences, Engineering and Technology, Pharmacy, Education, Law and Islamic Studies; nearly 70 bachelor programmes (official news). The official ad labels the session starting in 2026 as 'Admissions 2027'."
+    },
+    {
+      "university_id": "daira_uni_052",
+      "name": "Balochistan University of Information Technology, Engineering and Management Sciences (BUITEMS)",
+      "category_primary": "engineering_tech",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Quetta",
+      "province_or_region": "Balochistan",
+      "ownership_client_provided": "Public (from secondary sources; verify)",
+      "official_website": "https://www.buitms.edu.pk",
+      "admissions_url": "https://www.buitms.edu.pk/admission",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve regional and category coverage.",
+      "official_pages_seen": [
+        "https://www.buitms.edu.pk/admission",
+        "https://buitms.edu.pk/",
+        "https://www.buitms.edu.pk/faculty/prospectus/fabs.pdf"
+      ],
+      "contact": {
+        "address": "Takatu Campus, Airport Road, Baleli, Quetta",
+        "phone": "081-2880512 (ext 207/203/217); direct 081-2880511; UAN 081-111-717-111",
+        "email": "admissions.faq@buitms.edu.pk",
+        "source": "https://www.buitms.edu.pk/admission"
+      },
+      "programs_note": "Sub-campuses at Muslim Bagh and Zhob. Engineering programmes PEC accredited; BS (Business Administration) NBEAC accredited; BS CS and IT NCEAC accredited (per an older official ad). All new students attend a Foundation Semester (Fall 2025 ad)."
+    },
+    {
+      "university_id": "daira_uni_053",
+      "name": "Allama Iqbal Open University",
+      "category_primary": "general_business_social",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Islamabad (regional campuses nationwide)",
+      "province_or_region": "Islamabad Capital Territory",
+      "ownership_client_provided": "Public (open and distance learning) (from secondary sources; verify)",
+      "official_website": "https://www.aiou.edu.pk",
+      "admissions_url": "https://www.aiou.edu.pk (admission forms and prospectuses); also fmbp.aiou.edu.pk (named by an aggregator)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve regional and category coverage.",
+      "contact": {
+        "address": "Directorate of Admissions, Block 4, IMJ Section, Allama Iqbal Open University, H-8, Islamabad",
+        "phone": "051-111-112-468; 051-9057842",
+        "source": "https://gotest.com.pk/admissions/aiou-spring-admission-matric-inter-fa-i-com-col-mba-apply-online/ (aggregator; confirm)"
+      },
+      "programs_note": "Distance-learning model with two semesters (Spring and Autumn/Fall). Levels run from Matric to PhD, so DAIRA should tag education level per programme. Regional campuses handle forms and financial assistance (e.g. Sukkur, Muzaffarabad)."
+    },
+    {
+      "university_id": "daira_uni_054",
+      "name": "Virtual University of Pakistan",
+      "category_primary": "general_business_social",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Lahore (online; exam centres nationwide)",
+      "province_or_region": "Punjab (federal government university)",
+      "ownership_client_provided": "Public (federal, online) (from secondary sources; verify)",
+      "official_website": "https://www.vu.edu.pk",
+      "admissions_url": "https://www.vu.edu.pk/apply",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve coverage.",
+      "contact": {
+        "phone": "Helpline 1288",
+        "email": "info@vu.edu.pk",
+        "source": "https://leadpakistan.com.pk/news/vu-announces-spring-2026-admissions/"
+      },
+      "programs_note": "Fully online public university; students can apply from anywhere including overseas, AJK and Gilgit-Baltistan. Candidates with 14 years of education (BA/BSc/B.Com/Associate Degree) can enter BS programmes through lateral entry (5th semester)."
+    },
+    {
+      "university_id": "daira_uni_055",
+      "name": "Hamdard University",
+      "category_primary": "medical_health",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Karachi (campuses in Islamabad and Faisalabad)",
+      "province_or_region": "Sindh",
+      "ownership_client_provided": "Private (from secondary sources; verify)",
+      "official_website": "https://www.hamdard.edu.pk",
+      "admissions_url": "https://admission.hamdard.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve coverage.",
+      "official_pages_seen": [
+        "https://admission.hamdard.edu.pk/",
+        "https://isb.hamdard.edu.pk/?p=148358",
+        "https://www.hamdard.edu.pk/faculty-of-law/"
+      ],
+      "contact": {
+        "phone": "Admissions (021) 111-102-030; WhatsApp 0331 1160109; Registrar 021-36440019; Student financial centre 021-36440185",
+        "email": "admissions@hamdard.edu.pk; info@hamdard.edu.pk",
+        "source": "https://isb.hamdard.edu.pk/?p=148358"
+      },
+      "programs_note": "Official Islamabad page lists a 5-year programme needing 60% Pre-Medical in Intermediate with a Spring intake (programme title not shown in the snippet; MBBS likely). Fall and Spring intakes reported."
+    },
+    {
+      "university_id": "daira_uni_056",
+      "name": "Iqra University",
+      "category_primary": "general_business_social",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Karachi (several campuses; Islamabad Chak Shahzad campus)",
+      "province_or_region": "Sindh",
+      "ownership_client_provided": "Private (from secondary sources; verify)",
+      "official_website": "https://iqra.edu.pk",
+      "admissions_url": "https://admissions.iqra.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve coverage.",
+      "official_pages_seen": [
+        "https://iqra.edu.pk/admissions/scholarships",
+        "https://iqra.edu.pk/?p=567",
+        "https://iqra.edu.pk/international-students"
+      ],
+      "contact": {
+        "phone": "021-111-114-772 (Airport and Gulshan campuses); North Campus 021-38771627",
+        "email": "international.office@iqra.edu.pk (international students)",
+        "source": "https://paperjobsads.com/?p=946"
+      },
+      "programs_note": "Portals: admissions.iqra.edu.pk and main.admissions.iqra.edu.pk. Pre-Fall, Fall and Spring intakes seen in ads. Associate Degree (AD) entry needs at least 40% in the last qualification (official scholarships page)."
+    },
+    {
+      "university_id": "daira_uni_057",
+      "name": "The University of Lahore",
+      "category_primary": "general_business_social",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Lahore (Sargodha and other campuses)",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Private (from secondary sources; verify)",
+      "official_website": "https://uol.edu.pk",
+      "admissions_url": "https://uol.edu.pk/admissions/",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve coverage.",
+      "contact": {
+        "address": "1-KM Defence Road, Off Raiwind Road, Lahore (Main Campus); Sargodha Campus 10-KM Lahore Road",
+        "phone": "(042) 111 865 865; 0325 1865 865; Sargodha +92 331 8110112",
+        "email": "admissions@uol.edu.pk",
+        "source": "https://www.ilmkidunya.com/admissions/Admission-Open-in-The-University-of-Lahore-22929.aspx"
+      },
+      "programs_note": "Spring and Fall intakes; programmes accredited by bodies including HEC, PEC, PMDC and PNC (per a guide). Sub-campuses reported at Sargodha and Pak Pattan (Baba Fareed; older listing)."
+    },
+    {
+      "university_id": "daira_uni_058",
+      "name": "Ziauddin University",
+      "category_primary": "medical_health",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Karachi (Clifton, Kemari and other sites)",
+      "province_or_region": "Sindh",
+      "ownership_client_provided": "Private (from secondary sources; verify)",
+      "official_website": "https://www.zu.edu.pk",
+      "admissions_url": "https://admission.zu.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve coverage.",
+      "contact": {
+        "address": "Admissions Secretariat, Registrar's Office, 4/B Shahrah-e-Ghalib, Block-6, Clifton, Karachi",
+        "phone": "021-35862937-9 (ext 2570, 2581); 2157-8-9; 0321-3665913",
+        "email": "admission@zu.edu.pk",
+        "source": "https://www.ilmkidunya.com/admissions/admission-open-in-ziauddin-university-karachi-23654.aspx"
+      },
+      "programs_note": "Private MBBS/BDS admissions in Sindh also appear in an official Sindh Health Department notice (session 2025-26) listing Ziauddin Medical College and Ziauddin Dental College; applications went through admissions.smbbmu.edu.pk (last date 10 Dec 2025)."
+    },
+    {
+      "university_id": "daira_uni_059",
+      "name": "Shifa Tameer-e-Millat University",
+      "category_primary": "medical_health",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Islamabad",
+      "province_or_region": "Islamabad Capital Territory",
+      "ownership_client_provided": "Private (federally chartered) (from secondary sources; verify)",
+      "official_website": "https://stmu.edu.pk",
+      "admissions_url": "https://stmu.edu.pk/admission-process/",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve coverage.",
+      "official_pages_seen": [
+        "https://stmu.edu.pk/",
+        "https://stmu.edu.pk/Demo/?p=8595",
+        "https://stmu.edu.pk/admission-process/",
+        "https://scm-admission.stmu.edu.pk/assets/img/booklet.pdf"
+      ],
+      "contact": {
+        "address": "Gate No.1, Shifa International Hospitals, Pitras Bukhari Road, Sector H-8/4, Islamabad 44000",
+        "phone": "+92-51-884-0600; MBBS +92-51-849-3007; BDS +92-51-848-2084-87 ext 127; Pharm-D +92-51-843-8057; DPT/BS-SLP/BS-AUD +92-51-844-1751; Medical Technology +92-307-0722938; Management Sciences 051-8438061; Nursing +92-51-846-3619",
+        "email": "admissions.scm@stmu.edu.pk (MBBS); admissions.scd@stmu.edu.pk (BDS); admissions.scps@stmu.edu.pk (Pharm-D); admissions.dpt@stmu.edu.pk (DPT/SLP/AUD); admissions.scmt@stmu.edu.pk (Medical Technology); admissions.dms@stmu.edu.pk (BBA/BS/MBA); admissions.ssc@stmu.edu.pk (BSCS); admissions.dcp@stmu.edu.pk (Clinical Psychology)",
+        "source": "https://stmu.edu.pk/Demo/?p=8595"
+      },
+      "programs_note": "Federally chartered, HEC-recognised (official ad). College-specific admissions desks (official contact page). Online admissions technical support +92-51-849-3009, online.admissions@stmu.edu.pk."
+    },
+    {
+      "university_id": "daira_uni_060",
+      "name": "Kinnaird College for Women University",
+      "category_primary": "general_business_social",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Lahore",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public (chartered women's university; sources conflict) (from secondary sources; verify)",
+      "official_website": "https://kinnaird.edu.pk",
+      "admissions_url": "https://admissions.kinnaird.edu.pk",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve coverage.",
+      "official_pages_seen": [
+        "https://kinnaird.edu.pk/admissions/",
+        "https://kinnaird.edu.pk/wp-content/uploads/2025/12/Hostel-Applicants-Spring-2026.pdf",
+        "https://kinnaird.edu.pk/intermediate-2026/"
+      ],
+      "contact": {
+        "address": "93-Jail Road, Lahore",
+        "phone": "042 99203781-4",
+        "email": "info@kinnaird.edu.pk",
+        "source": "https://www.ilmkidunya.com/admissions/admission-open-in-kinnaird-college-for-women-lahore-23596.aspx"
+      },
+      "programs_note": "Women only. Runs an Intermediate programme (admitted once a year after BISE Lahore matric results; official) as well as BS, MPhil and PhD; tag education level. One aggregator labels it 'Public'; confirm sector.",
+      "name_change_note": "A Nov 2026 press report (Zameen/Dunya News) says the Punjab government decided in principle to restore historic names of several Lahore institutions, naming King Edward Medical College, Forman Christian College and Kinnaird College for Women among them. These three are NOT among the six institutions in the 23 Oct 2026 notification. Treat as unconfirmed and check official sources before changing names or listing."
+    },
+    {
+      "university_id": "daira_uni_061",
+      "name": "National College of Arts",
+      "category_primary": "general_business_social",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Lahore (campuses in Rawalpindi; Islamabad camp office)",
+      "province_or_region": "Punjab (federally chartered institute)",
+      "ownership_client_provided": "Public (federal) (from secondary sources; verify)",
+      "official_website": "https://www.nca.edu.pk",
+      "admissions_url": "https://admission2026.nca.edu.pk (2026 admissions portal; confirm the portal for the next session)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve coverage.",
+      "official_pages_seen": [
+        "https://nca.edu.pk/index.php",
+        "https://m.nca.edu.pk/programmes.php",
+        "https://nca.edu.pk/prospectus/bfa-prospectus-27-7-25.pdf",
+        "https://www.nca.edu.pk/fee_structure?name=fee-structure-undergraduate-programmes",
+        "https://www.nca.edu.pk/college?name=faculty-architecture"
+      ],
+      "contact": {
+        "address": "4 Shahrah-e-Quaid-e-Azam, Lahore; Rawalpindi: Liaquat Road near Liaquat Bagh 46000; Islamabad camp office: PMI Building, G-7/1",
+        "phone": "Lahore +92 42 99210544, 99210599, 99210601; Rawalpindi +92 51 9334982, 9334984-6; Islamabad +92 51 9252011",
+        "email": "info@nca.edu.pk; admission2026@nca.edu.pk; administrator.rwp@nca.edu.pk",
+        "source": "https://m.nca.edu.pk/all-news"
+      },
+      "programs_note": "Specialised art, design and architecture institute (UNESCO chair in architecture per a secondary source). Admission test conducted through NTS in 2025 per an aggregator; confirm. Also runs 6-month self-finance certificate courses (official notice Dec 2025). Official site: seven faculties (Fine Arts, Design, Multimedia Art, Architecture, Film and Television, Performing Arts, Humanities), double-major combinations, certificate courses (calligraphy, fresco, miniature, traditional craft, fashion illustration, graphic design) and undergraduate and graduate prospectuses. The homepage heads admissions as 'Academic Session 2027 (open merit)' while the portal earlier used 'admission2026'; these appear to be the same intake. Fee amounts are out of scope."
+    },
+    {
+      "university_id": "daira_uni_062",
+      "name": "Lahore College for Women University",
+      "category_primary": "general_business_social",
+      "category_client_label": "Added in Batch 5 (not in original 42)",
+      "city_or_campus_base": "Lahore (sub-campus at Jhang)",
+      "province_or_region": "Punjab",
+      "ownership_client_provided": "Public (from secondary sources; verify)",
+      "official_website": "https://www.lcwu.edu.pk",
+      "admissions_url": "https://www.lcwu.edu.pk (online admissions; fee page lcwu.edu.pk/fee-structure.html named by an aggregator)",
+      "programs_url": "Not yet verified",
+      "fee_url": "Out of scope",
+      "scholarships_url": "Not yet verified",
+      "hec_recognition_status": "Out of scope by instruction",
+      "data_status": "partially_researched",
+      "notes": "Added in Batch 5 to improve coverage.",
+      "official_pages_seen": [
+        "https://lcwu.edu.pk/news-aug2020/5241-intermediate-admission-notice-2026.html",
+        "https://www.lcwu.edu.pk/component/content/category/234-whatnew.html?Itemid=563"
+      ],
+      "contact": {
+        "address": "Jail Road, Lahore",
+        "phone": "+92-42-99203801-9 (admissions ext 206, 322, 214)",
+        "source": "https://lcwu.edu.pk/news-aug2020/5241-intermediate-admission-notice-2026.html"
+      },
+      "programs_note": "Women only. Runs an Intermediate college (official 2026 notice) as well as BS, BE, BBA, B.Com, BFA, B.Ed, B.Arch, Pharm-D and graduate programmes; tag education level.",
+      "former_name": "Lahore College for Women University",
+      "current_name_per_notification": "Lahore College for Women",
+      "name_change_note": "Included among six institutions renamed by the 23 Oct 2026 Punjab Higher Education Department notification (Public Sector Universities (Amendment) Act 2026); functions unchanged per press. The other four: Government College Faisalabad (formerly GC University Faisalabad), Government College for Women Faisalabad, Government College for Women Sialkot, Government Sadiq College Bahawalpur (formerly Government Sadiq College Women University). Sources: https://propakistani.pk/2026/11/02/gc-university-lahore-changes-name/ ; https://tribune.com.pk/story/2638201/govt-college-reverts-to-historic-name ; https://www.eduvision.edu.pk/edu_news/gc-university-lahore-to-return-to-its-historic-name-news-4578"
+    }
+  ]
+}

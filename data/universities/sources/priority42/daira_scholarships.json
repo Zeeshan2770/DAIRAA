@@ -1,0 +1,975 @@
+{
+  "as_of": "2026-11-12 (items collected 5-12 Nov 2026)",
+  "scholarships": [
+    {
+      "scholarship_id": "sch_001",
+      "university_id": "daira_uni_016",
+      "name": "GIKI undergraduate scholarships and financial assistance",
+      "type": "merit and need-based",
+      "detail": "Official page lists scholarships and financial assistance for undergraduates; scholarships usually cover partial tuition and rarely full tuition, in two categories (official). GIKI's own ad describes fully funded merit-based, full/partial funded scholarships and need-based financial assistance.",
+      "application_note": "Financial assistance (need-based) is NOT offered in the first year (1st and 2nd semester); students can apply starting the second year (official https://giki.edu.pk/scholarship-program/). Continuation depends on academic performance and donor policy.",
+      "source_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/",
+      "source_type": "official + ad"
+    },
+    {
+      "scholarship_id": "sch_002",
+      "university_id": "daira_uni_016",
+      "name": "GIKI donor and alumni scholarships",
+      "type": "need-based / donor",
+      "detail": "Alumni-chapter and external donor scholarships exist (GIKI SDG page); specific scheme names and amounts not captured.",
+      "application_note": "",
+      "source_url": "https://giki.edu.pk/sdgiki/sdg-1-no-poverty/",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_003",
+      "university_id": "daira_uni_021",
+      "name": "PIEAS need-based tuition waiver / Qarz-e-Hasna",
+      "type": "need-based",
+      "detail": "Need-based financial support as tuition fee waiver; Qarz-e-Hasna is an interest-free repayable portion; Educational Support Fund (ESF, since 2018) can add hostel fee or monthly living support. A 2026 ad states need-based scholarships go to 25% of students.",
+      "application_note": "No financial assistance is given at admission: all students pay full fee first and apply for assistance during the first semester (official PDF). Also see https://www.pieas.edu.pk/scholarships/.",
+      "source_url": "https://admissions.pieas.edu.pk/Admissions/Contents/ScholarshipsAvailableAtPIEAS.pdf",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_004",
+      "university_id": "daira_uni_021",
+      "name": "PEEF Centre of Excellence scholarships",
+      "type": "external (PEEF)",
+      "detail": "Listed among PIEAS scholarships; applications through the PEEF website with the form submitted to PIEAS financial aid office.",
+      "application_note": "",
+      "source_url": "https://www.pieas.edu.pk/scholarships/",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_005",
+      "university_id": "daira_uni_021",
+      "name": "Other donor scholarships (e.g. FFC) and international fully-funded scholarships",
+      "type": "donor / international",
+      "detail": "FFC and individual donors listed; international students can get fully funded scholarships (Jabar Bin Hayan scheme).",
+      "application_note": "",
+      "source_url": "https://www.pieas.edu.pk/Jabar_Bin_Hayan_Scholarships.pdf",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_006",
+      "university_id": "daira_uni_032",
+      "name": "NUML merit tuition waivers (Fall 2026 announcement)",
+      "type": "merit / need-based",
+      "detail": "100% tuition waiver for the top three HSSC position holders (main and regional campuses); 50% waiver at regional campuses for 80%+ HSSC; 25% for NUML alumni (MS/MPhil/PhD); 10% afternoon-shift concession; needs-based scholarship also offered.",
+      "application_note": "",
+      "source_url": "https://numl.edu.pk/announcement/1462",
+      "source_type": "official + aggregator ad"
+    },
+    {
+      "scholarship_id": "sch_007",
+      "university_id": "daira_uni_041",
+      "name": "UVAS merit and need-based scholarships",
+      "type": "merit / need-based",
+      "detail": "Official UG admissions page has a 'Scholarship' section and 'Fees and Dues'; ads state merit- and need-based scholarships and financial aid. HEC Need Based Scholarship notices appear on the official news archive (2018 example). Amounts and criteria not captured.",
+      "application_note": "",
+      "source_url": "https://www.uvas.edu.pk/Admissions/undergraduate/",
+      "source_type": "official page (details not read)"
+    },
+    {
+      "scholarship_id": "sch_008",
+      "university_id": "daira_uni_033",
+      "name": "National Talent Hunt Program (NTHP)",
+      "type": "need-based, fully funded talent hunt",
+      "detail": "Run with Ihsan Trust for talented students from across Pakistan. Candidates attend an orientation/training programme, then take the IBA Aptitude Test; a limited number who pass are considered for scholarships (official FAQ). An older official brochure says up to 100% scholarship/arrangements; a 2026 aggregator page lists a Rs 4,000 monthly stipend (unconfirmed).",
+      "application_note": "Apply at talenthunt.iba.edu.pk; contact nthp@iba.edu.pk. Schedule varies each year.",
+      "source_url": "https://nthp.iba.edu.pk/faqs.php",
+      "source_type": "official (FAQ); amounts from older/secondary sources"
+    },
+    {
+      "scholarship_id": "sch_009",
+      "university_id": "daira_uni_033",
+      "name": "Sindh Talent Hunt Program (STHP)",
+      "type": "need-based talent hunt",
+      "detail": "IBA runs a Sindh-focused talent hunt feeding BBA, Computer Science, Accounting & Finance, Economics & Mathematics and Social Sciences & Liberal Arts.",
+      "application_note": "",
+      "source_url": "https://nthp.iba.edu.pk/sthp/about_sthp.php",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_010",
+      "university_id": "daira_uni_033",
+      "name": "IBA scholarships and loans (general)",
+      "type": "need-based",
+      "detail": "Official FAQ: scholarships and loans are available; no admitted full-time morning applicant is refused admission because of inability to pay.",
+      "application_note": "",
+      "source_url": "https://iba.edu.pk/faqs.php",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_011",
+      "university_id": "daira_uni_014",
+      "name": "LUMS need-based tuition waiver and interest-free loan",
+      "type": "need-based",
+      "detail": "Combines tuition fee waiver and LUMS interest-free loan covering partial to full tuition; reassessed each academic year on performance and demonstrated need. Admission is purely on merit, independent of ability to pay. Support covers 140 credit hours (BA/BSc/BS), 145 (Electrical and Chemical Engineering), 175 (BA-LLB).",
+      "application_note": "",
+      "source_url": "https://lums.edu.pk/node/11672",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_012",
+      "university_id": "daira_uni_014",
+      "name": "LUMS undergraduate merit scholarships",
+      "type": "merit",
+      "detail": "Awarded to top-ranked applicants; awards are for one year only and adjusted if combined with need-based aid. An older LUMS flyer said 100 merit scholarships for top-ranked applicants (verify current number).",
+      "application_note": "",
+      "source_url": "https://lums.edu.pk/node/12657",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_013",
+      "university_id": "daira_uni_014",
+      "name": "LUMS National Outreach Programme (NOP)",
+      "type": "need-based, fully funded",
+      "detail": "Launched 2001 for talented, financially disadvantaged students; admitted students get a fully funded scholarship. Summer coaching eligibility in an older official flyer: at least 80% in Matric/O-levels and assessed financial need (verify current criteria). Official 2027-28 pipeline: coaching application deadline 23 Feb 2027.",
+      "application_note": "Apply via the NOP page; LUMS says it supports about 1 in 4 students each year.",
+      "source_url": "https://nop.lums.edu.pk/how-to-apply-nop",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_014",
+      "university_id": "daira_uni_014",
+      "name": "LUMS external and international scholarships",
+      "type": "external / international",
+      "detail": "External scholarships (if available) and an international students scholarship are listed on the official financial-aid page.",
+      "application_note": "",
+      "source_url": "https://lums.edu.pk/node/11672",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_015",
+      "university_id": "daira_uni_023",
+      "name": "Air University need-based grants",
+      "type": "need-based",
+      "detail": "Schemes: Ehsaas Undergraduate Scholarship (if offered by Govt/HEC), HEC Need Based Grant (subject to funding), PEEF, AU Need Based Financial Grant, incentive grant for Multan campus, PAF wards rebate, AU employee/ward discounts. Kamra campus page says need-based discount of 25-50% of tuition. Total awards cannot exceed 100% of tuition.",
+      "application_note": "Fresh entrants can apply for financial grants at the time of applying for admission on the AU portal each Fall (unlike GIKI/PIEAS).",
+      "source_url": "https://webdata.au.edu.pk/Pages/Admission/Scholarship.aspx",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_016",
+      "university_id": "daira_uni_023",
+      "name": "Air University merit scholarships",
+      "type": "merit",
+      "detail": "Merit scholarships for top students by semester results (minimum GPA 3.5/4.0 per official FAQ); 'Advance Merit Scholarship' for new entrants based on the AU entrance test; not awarded for summer semester; disciplinary action disqualifies for a semester.",
+      "application_note": "",
+      "source_url": "https://aack.au.edu.pk/Pages/Admission/Revised Merit Scholarship Fall & Spring 2023.pdf",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_017",
+      "university_id": "daira_uni_035",
+      "name": "UMT merit scholarships",
+      "type": "merit",
+      "detail": "Tuition-fee waivers by Intermediate marks (official 2022 policy page shows 25% for 80-84.99%; a 2025 ad says BISE position holders get 100%) and, for 4-year BS entrants on BA/BSc/ADP, by CGPA (90+ gets 40% in the 2022 policy). Scholarships apply to tuition fee only. Continuation needs a CGPA between 3.00 (10% award) and 3.90 (100% award) per official 2024 rules.",
+      "application_note": "",
+      "source_url": "https://www.umt.edu.pk/org/Scholarship-Financial-Assistance/Scholarship-and-Financial-Aid-Policy-and-Rules-Effective-Fall-2025.aspx",
+      "source_type": "official (older policy pages used for some figures; verify current slabs)"
+    },
+    {
+      "scholarship_id": "sch_018",
+      "university_id": "daira_uni_035",
+      "name": "UMT need-based aid (ILM Scholarship Fund / Qarz-e-Hasna)",
+      "type": "need-based",
+      "detail": "Given to financially distressed students after scrutiny of evidence and a brief interview; non-merit scholarships need CGPA of at least 3.00 to continue.",
+      "application_note": "",
+      "source_url": "https://admissions.umt.edu.pk/scholarship-1.aspx",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_019",
+      "university_id": "daira_uni_035",
+      "name": "UMT special discounts",
+      "type": "discount",
+      "detail": "Handbook lists discounts for children of Shuhada and children of government teachers (up to Scale 16) and a Knowledge School discount (secondary copy of handbook).",
+      "application_note": "",
+      "source_url": "https://www.scribd.com/document/691624460/Umt",
+      "source_type": "secondary (handbook copy)"
+    },
+    {
+      "scholarship_id": "sch_020",
+      "university_id": "daira_uni_037",
+      "name": "LSE need-based scholarship",
+      "type": "need-based",
+      "detail": "A limited number of 50% need-based scholarships (50% of term tuition) for undergraduates, with eligibility criteria and a financial assistance form (official 2025-26 scholarships PDF).",
+      "application_note": "Financial Assistance Office: (92-42) 36560935. Need-based deadline reported by an aggregator as mid-July in earlier years (unconfirmed).",
+      "source_url": "https://lahoreschoolofeconomics.edu.pk/assets/uploads/accessibility/Lahore School Scholarships  2025-2026.pdf",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_021",
+      "university_id": "daira_uni_037",
+      "name": "LSE Major Merit Scholarship (MMS) and MMS II",
+      "type": "merit",
+      "detail": "Merit scholarships for undergraduate major students; MMS II is in addition to the Major Merit and need-based scholarships; continuation depends on CGPA (a secondary source says below 3.5 withdraws it).",
+      "application_note": "",
+      "source_url": "https://economics.lahoreschool.edu.pk/scholarships.php",
+      "source_type": "official (details partly from secondary)"
+    },
+    {
+      "scholarship_id": "sch_022",
+      "university_id": "daira_uni_037",
+      "name": "LSE student TA-ships",
+      "type": "assistantship",
+      "detail": "Students in years 2-4 with a high CGPA (3.75 per the official PDF) can become teaching assistants.",
+      "application_note": "",
+      "source_url": "https://lahoreschoolofeconomics.edu.pk/assets/uploads/accessibility/Lahore School Scholarships  2025-2026.pdf",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_023",
+      "university_id": "daira_uni_020",
+      "name": "UET Taxila merit and need-based financial assistance",
+      "type": "merit / need-based",
+      "detail": "Official 2018 undergraduate prospectus says merit and need-based assistance exists and 18% of students received it that year (old figure). Secondary sources mention a free laptop scheme and HEC need-based/Ehsaas scholarships.",
+      "application_note": "Current scholarship details are in the prospectus: https://admissions.uettaxila.edu.pk/Downloads/Prospectus2020.pdf (2020 edition seen).",
+      "source_url": "https://web.uettaxila.edu.pk/PageContents/UndergraduateProspectus/UGProspectus2018.pdf",
+      "source_type": "official (old) + secondary"
+    },
+    {
+      "scholarship_id": "sch_024",
+      "university_id": "daira_uni_029",
+      "name": "University of Peshawar scholarships (Financial Aid & Development Office)",
+      "type": "merit / need-based / government",
+      "detail": "Official page: internal and external scholarships including need-based grants, merit awards and government-funded programmes (claims 30+ active programmes, 500M+ annual funding, 5000+ beneficiaries).",
+      "application_note": "Helpline +92 91 9216701 (ext 3002); scholarships@uop.edu.pk.",
+      "source_url": "https://www.uop.edu.pk/scholarships",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_025",
+      "university_id": "daira_uni_029",
+      "name": "HEC need-based, Ehsaas and PEEF scholarships at UoP",
+      "type": "government / external",
+      "detail": "Secondary sources list HEC Need-Based, Ehsaas Undergraduate and PEEF scholarships for UoP students; a news item reports an MoU with Pakistan Bait-ul-Mal for need and merit awards.",
+      "application_note": "",
+      "source_url": "https://pmdc.org.pk/?p=7751",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_026",
+      "university_id": "daira_uni_004",
+      "name": "AKU need-based financial assistance (grants and loans)",
+      "type": "need-based",
+      "detail": "Official page: admission to all AKU academic programmes is merit-based and needs-blind. Financial assistance (grants and loans) is available only after admission is offered. An AKU giving brochure (2016) says need-based aid meets 100% of demonstrated need; confirm the current policy.",
+      "application_note": "Student Financial Counselling & Assistance Office: student.fa@aku.edu; +92 21 3486 4469/4488 (from a 2017-18 AKU fee document).",
+      "source_url": "https://www.aku.edu/admissions/fees-and-funding/Pages/home.aspx",
+      "source_type": "official + older brochure"
+    },
+    {
+      "scholarship_id": "sch_027",
+      "university_id": "daira_uni_003",
+      "name": "DUHS Financial Aid Office: scholarships, Qarz-e-Hasna and loans",
+      "type": "need-based / external",
+      "detail": "Official pages: financial assistance, scholarships, Qarz-e-Hasna and loans for undergraduate and graduate students in all disciplines. Listed schemes include HEC Need-Based / Sindh HEC scholarships, Minority scholarship, NEST, Meezan Bank-Ihsan Trust Qarz-e-Hasna and PEF scholarships (a FY 2024-25 PEF notice named MBBS, BDS, Pharm-D and DPT open-merit students).",
+      "application_note": "Financial Aid Office: 021-3877-1000 ext 5117/5118; fao@duhs.edu.pk. Scholarships are notified as donors announce them.",
+      "source_url": "https://www.duhs.edu.pk/departments/financial-aid",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_028",
+      "university_id": "daira_uni_013",
+      "name": "NUST need-based financial assistance",
+      "type": "need-based",
+      "detail": "NUST offers a good number of need-based scholarships to BS and MS students; candidates should apply online at the time of applying for admission (NUST publication). Students facing sudden financial problems after admission can apply for the NUST Need-Based Scholarship.",
+      "application_note": "Application at admission time, unlike GIKI/PIEAS. Deferment of tuition and subsistence allowance page: https://nust.edu.pk/admissions/scholarships/deferment-of-tuition-fee-subsistence-allowance/",
+      "source_url": "https://nust.edu.pk/admissions/scholarships",
+      "source_type": "official publication (issuu) + URLs named in NUST document; pages not opened"
+    },
+    {
+      "scholarship_id": "sch_029",
+      "university_id": "daira_uni_013",
+      "name": "NUST merit-based financial assistance for enrolled undergraduates",
+      "type": "merit",
+      "detail": "Students with at least 3.5/4.0 GPA in each semester are eligible for financial assistance for all UG programmes (NUST text on TopUniversities). An older NUST document also mentions merit assistance up to Rs 18,000 per semester for the top three positions in each section; verify the current amount.",
+      "application_note": "",
+      "source_url": "https://www.topuniversities.com/node/3990608",
+      "source_type": "secondary quoting NUST + older NUST document copy"
+    },
+    {
+      "scholarship_id": "sch_030",
+      "university_id": "daira_uni_013",
+      "name": "External scholarships for NUST students (HEC need-based, PEEF, KP talent scheme)",
+      "type": "external",
+      "detail": "Secondary pages list HEC need-based, PEEF (Punjab domicile, at least 60%, family income below Rs 60,000) and a Khyber Pakhtunkhwa talented-students scheme; confirm on nust.edu.pk.",
+      "application_note": "",
+      "source_url": "https://parhlopakistan.com/?p=7480",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_031",
+      "university_id": "daira_uni_015",
+      "name": "FAST-NUCES scholarships and financial assistance",
+      "type": "merit / need-based",
+      "detail": "Official prospectus has a 'Financial Assistance/Scholarships' section (page 144) that I did not read. Secondary sources list merit scholarships for bachelor students (including top-three board position holders), FAST alumni scholarships, Ihsan Trust assistance, General Rafaqat Memorial scholarships, PEEF/SEEF/BEEF/Honhaar, need-based study loans; HEC scholarships apply only to MS and PhD. A 2025 ad claims Rs 477 million in aid and 3,500+ beneficiaries.",
+      "application_note": "Confirm slabs and application timing in the prospectus.",
+      "source_url": "https://www.nu.edu.pk/Admissions/ProspectusUpload/Front Pages.pdf",
+      "source_type": "official prospectus section (not read) + secondary"
+    },
+    {
+      "scholarship_id": "sch_032",
+      "university_id": "daira_uni_017",
+      "name": "COMSATS scholarships (merit, need-based, kinship, external)",
+      "type": "merit / need-based / external",
+      "detail": "Secondary sources list merit and need-based scholarships (including Ehsaas) and kinship concessions at all campuses, 25 special scholarships for BS Mathematics, and external funding routes: PEEF, NTS need-based, PWWB quota, HEC need-based, Qarz-e-Hasna, Ihsan Trust Qarz-e-Hasna, Federal/Punjab Employees Benevolent Fund and Pakistan Engineering Council scholarships. A COMSATS scholarship portal exists (ww2.comsats.edu.pk/scholarships/, named in an ad).",
+      "application_note": "Slabs and deadlines not captured; apply details on the COMSATS scholarship portal.",
+      "source_url": "https://gotest.com.pk/Alflah%20Scholarship%20Scheem",
+      "source_type": "secondary (official portal not opened)"
+    },
+    {
+      "scholarship_id": "sch_033",
+      "university_id": "daira_uni_019",
+      "name": "UET Lahore Students' Financial Aid & Career Services (FA&CS) scholarships",
+      "type": "merit / need-based / external",
+      "detail": "Official FAQ says financial assistance and scholarships exist for eligible students. Scholarships listed on an official UET page: UET Merit Scholarship, alumni scholarships (e.g. 73-Chemical Alumni), HEC Need-Based (full tuition plus monthly support), PEEF (Punjab, merit and need) and Honhaar. A PEF notice for session 2024 points applicants to the FA&CS office.",
+      "application_note": "FA&CS office: 042-99029218; forms at facs.uet.edu.pk",
+      "source_url": "https://facs.uet.edu.pk/",
+      "source_type": "official (FAQ + department page); amounts not captured"
+    },
+    {
+      "scholarship_id": "sch_034",
+      "university_id": "daira_uni_025",
+      "name": "QAU Office of Scholarship and Financial Assistance (OSFA) schemes",
+      "type": "merit / need-based / external",
+      "detail": "OSFA was set up with HEC to help meritorious and needy students; separate committees interview applicants per scheme. Official departmental list names USAID merit and need-based, MORA, Pakistan Bait-ul-Mal, Minority, Political Agent and District Zakat Committee support, among others. Official figures: Rs 208.4 million awarded 2019-22 (including Ehsaas Undergraduate Rs 129.5 million). A 2026 news report says about Rs 121 million of need-based, merit-cum-need and merit awards in 2025-26.",
+      "application_note": "Contact: scholarship@qau.edu.pk; +92-51-9064-4091 (Main Administration Block).",
+      "source_url": "https://qau.edu.pk/students-financial-assistance",
+      "source_type": "official + secondary news"
+    },
+    {
+      "scholarship_id": "sch_035",
+      "university_id": "daira_uni_025",
+      "name": "QAU Pakistan Bait-ul-Mal scholarship 2026",
+      "type": "need-based",
+      "detail": "BS (1st, 3rd, 5th, 7th semesters) and MPhil students; family income limit Rs 45,000 per month; forms from photocopy shops inside the university; application deadline reported as 24 Sep 2026 (closed).",
+      "application_note": "",
+      "source_url": "https://www.eduvision.edu.pk/scholarships/quaid-i-azam-university-announces-pakistan-bait-ul-mal-scholarship-scholar-54",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_036",
+      "university_id": "daira_uni_026",
+      "name": "University of the Punjab scholarships (official catalogue)",
+      "type": "merit / need-based / external",
+      "detail": "Official PU scholarship page lists categories including Merit, Merit/Needy, Needy, Talent, PEEF (Inter, Bachelor, Master), Pakistan Bait-ul-Mal, Balochistan/FATA, Disable Student, DEO, Gurmani Foundation, JICA, Omer Aftab Trust, Punjab Information Technology Board, National Bank Student Loan Scheme and department-wise schemes. A PU page claims 14,000+ scholarships; example entries show per-student yearly amounts (e.g. Talent scholarship at Law College: Rs 10,000 boarder, Rs 7,000 day scholar).",
+      "application_note": "Check each scheme's page for number of awards and per-student amount.",
+      "source_url": "https://pu.edu.pk/scholar",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_037",
+      "university_id": "daira_uni_018",
+      "name": "ITU Chief Minister's HONHAAR Undergraduate Scholarship Program",
+      "type": "merit / need-based",
+      "detail": "Named in ITU's 2026 admission ad as a merit and need-based scholarship for undergraduates.",
+      "application_note": "",
+      "source_url": "https://www.ilmkidunya.com/admissions/Admission-Open-in-information-technology-university-lahore-23597.aspx",
+      "source_type": "official ad reproduced by aggregator"
+    },
+    {
+      "scholarship_id": "sch_038",
+      "university_id": "daira_uni_018",
+      "name": "ITU 100 PEEF scholarships for needy and deserving students",
+      "type": "need-based",
+      "detail": "ITU's ad reserves 100 PEEF scholarships for needy and deserving students (PEEF is the Punjab Educational Endowment Fund).",
+      "application_note": "",
+      "source_url": "https://www.ilmkidunya.com/admissions/Admission-Open-in-information-technology-university-lahore-23597.aspx",
+      "source_type": "official ad reproduced by aggregator"
+    },
+    {
+      "scholarship_id": "sch_039",
+      "university_id": "daira_uni_018",
+      "name": "ITU scholarship catalogue (Ehsaas, merit, research, HEC and Punjab need-based)",
+      "type": "merit / need-based / external",
+      "detail": "ITU's scholarships page lists Ehsaas Undergraduate Scholarship Program, ITU undergraduate and graduate merit scholarships, Undergraduate Research Opportunity Program, ITU Employee Scholarship, HEC Need-Based, Punjab Need-Based and external scholarships (list as reproduced by a college-guide site; amounts not captured).",
+      "application_note": "Open the Scholarships page on itu.edu.pk for criteria and amounts.",
+      "source_url": "https://itu.edu.pk/?p=1358",
+      "source_type": "official site menu + aggregator list"
+    },
+    {
+      "scholarship_id": "sch_040",
+      "university_id": "daira_uni_027",
+      "name": "GCU Lahore 60% scholarship on selected BS programmes (Fall 2026)",
+      "type": "merit / programme-based",
+      "detail": "GCU offered a 60% scholarship to all students admitted to a list of selected BS programmes in Fall 2026 (listed in the ad; examples include Urdu, Library and Information Science and others). Phase-III last date was 2 Oct 2026 (closed).",
+      "application_note": "",
+      "source_url": "https://propakistani.pk/2026/09/28/gcu-lahore-opens-fall-2026-phase-iii-admissions-with-60-scholarships/",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_041",
+      "university_id": "daira_uni_027",
+      "name": "GCU 100% fee waiver and hostel for top-3 BISE position holders; PWWF quota",
+      "type": "merit / quota",
+      "detail": "Ads for 2025 and 2026 state a 100% fee waiver with hostel accommodation for the top three position holders of each BISE overall, and 100% free education for selected students under the Punjab Workers Welfare Fund (PWWF) quota.",
+      "application_note": "",
+      "source_url": "https://gotest.com.pk/admissions/gcu-lahore-admission-apply-online",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_042",
+      "university_id": "daira_uni_027",
+      "name": "GCU Student Financial Aid Office: need-based and Endowment Fund Trust scholarships",
+      "type": "need-based / external",
+      "detail": "Student Financial Aid Office manages HEC need-based and merit scholarships, PEEF grants and a university financial aid committee; applicants can tick the financial aid box online and upload income documents. Endowment Fund Trust scholarships for FA/FSc/ICom/ICS and BS students: online window 1-15 Sep 2026 (closed).",
+      "application_note": "",
+      "source_url": "https://propakistani.pk/2026/09/01/gc-university-lahore-offers-need-based-scholarships-for-college-and-bs-students/",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_043",
+      "university_id": "daira_uni_028",
+      "name": "University of Karachi Student Financial Aid Office (SFAO) scholarships",
+      "type": "merit / need-based / external",
+      "detail": "Official SFAO page (scholarships.php) and notifications cover the HEC Need-Based Scholarship Programme (morning programmes only; very limited slots after renewals) and merit-cum-need awards decided by the university. A guide site lists: professional merit, need-based, district, HEC-Japanese need-based, HEC meritorious need-based, Pakistan Bait-ul-Mal, MORA, Syeda Mubarik Begum and university merit/need scholarships.",
+      "application_note": "Email sfao@uok.edu.pk; forms on the SFAO page.",
+      "source_url": "http://www.uok.edu.pk/sfao/scholarships.php",
+      "source_type": "official (SFAO notice) + secondary list"
+    },
+    {
+      "scholarship_id": "sch_044",
+      "university_id": "daira_uni_024",
+      "name": "Bahria University scholarship policy (Advance Merit / Merit scholarships)",
+      "type": "merit",
+      "detail": "Official policy page: Advance Merit and Merit scholarships reward high academic achievers; top merit-list position holders per discipline get fee waivers by official criteria. Named: Advance Merit for Board Toppers, Advance Merit (BU Entrance Test based), Advance Merit for outstanding performers in the Cambridge system, and merit scholarships for batch toppers.",
+      "application_note": "Portal: https://scholarships.bahria.edu.pk/ (named on a Bahria campus page).",
+      "source_url": "https://archive.bahria.edu.pk/scholarships/index.php/changes-in-the-policy",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_045",
+      "university_id": "daira_uni_024",
+      "name": "Bahria University need-based schemes (FAS, Qarz-e-Hasna, HEC, Sindh Endowment, FEF KP)",
+      "type": "need-based / external",
+      "detail": "A Bahria guide page lists Financial Assistance Scholarship (FAS), BU Qarz-e-Hasna scheme, HEC Need-Based Scholarship, Sindh Endowment Fund scholarship and Foundation (FEF) scholarship programme for Khyber Pakhtunkhwa; Pakistan Navy personnel wards have special scholarships (secondary).",
+      "application_note": "",
+      "source_url": "https://parhlopakistan.com/?p=1957",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_046",
+      "university_id": "daira_uni_034",
+      "name": "Sindh Talent Hunt Program (STHP) at Sukkur IBA",
+      "type": "merit and need-based, fully funded",
+      "detail": "Students who complete the Foundation Semester with at least 2.2 CGPA are offered scholarships for undergraduate degrees at the Main Campus. A 2027 notice lists BBA and BS Computer Science and says to apply before 29 Oct 2026 (one listing shows a conflicting 9 Jan 2026 deadline field; the earlier-found Foundation Semester 2027 notice said 26 Nov 2026).",
+      "application_note": "Apply at applyadmission.iba-suk.edu.pk. Dates conflict: confirm on iba-suk.edu.pk before showing a deadline.",
+      "source_url": "https://www.eduvision.edu.pk/scholarships/sukkur-iba-university-announces-sindh-talent-hunt-program-scholar-80",
+      "source_type": "secondary (official portal applyadmission.iba-suk.edu.pk)"
+    },
+    {
+      "scholarship_id": "sch_047",
+      "university_id": "daira_uni_034",
+      "name": "OGDCL National Talent Hunt Program at Sukkur IBA",
+      "type": "need-based, fully funded",
+      "detail": "OGDCL-funded scholarship for talented students from OGDCL-identified districts: an entrance test then a six-month Foundation Semester; the 2024 ad says it covers Foundation Semester tuition and transport, with top performers (minimum CGPA 2.2; top 200 of 340 in 2024) moving to a fully funded four-year degree.",
+      "application_note": "Contact nthp24@iba-suk.edu.pk; 071-5644276, 5644218, 5644219 (from the 2024 ad).",
+      "source_url": "https://ogdcl.com/sites/default/files/OGDCL%20NTHP%202024%20Ad%20updated%20%28CMYK%29.pdf",
+      "source_type": "official OGDCL ad (2024)"
+    },
+    {
+      "scholarship_id": "sch_048",
+      "university_id": "daira_uni_034",
+      "name": "Sukkur IBA merit, need-based and donor-funded scholarships",
+      "type": "merit / need-based / donor",
+      "detail": "Sukkur IBA's VC page for the Khairpur campus says scholarships of up to 70% and a mix of merit, need-based and donor-funded financial aid.",
+      "application_note": "",
+      "source_url": "https://iiet.iba-suk.edu.pk/vc",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_049",
+      "university_id": "daira_uni_022",
+      "name": "IST merit scholarships (top six per discipline) and sponsorships",
+      "type": "merit / sponsored",
+      "detail": "An IST admission document (2017) says scholarships go to the top six students in each discipline, excluding sponsored students, based on admission merit and semester results. A 2024 admission ad also names sponsorships by R&D organisations, IST merit scholarships, HEC need-based, Roshan scholarships and PEEF.",
+      "application_note": "Slabs may have changed; confirm on ist.edu.pk.",
+      "source_url": "https://www.slideshare.net/Atiqa_khan/2017-ist-undergraduates-admission-guide-for-fall",
+      "source_type": "older IST document + 2024 ad (secondary)"
+    },
+    {
+      "scholarship_id": "sch_050",
+      "university_id": "daira_uni_022",
+      "name": "IST need-based and external scholarships",
+      "type": "need-based / external",
+      "detail": "IST need-based scholarship, HEC Need-Based Scholarship, Roshan Scholarship and PEEF listed in IST admission material (2017 and 2024).",
+      "application_note": "",
+      "source_url": "https://eduinput.com/?p=35671",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_051",
+      "university_id": "daira_uni_039",
+      "name": "UAF scholarships (merit, government, HEC need-based, USAID, PEEF)",
+      "type": "merit / need-based / external",
+      "detail": "A guide page lists: UAF Merit Scholarship (10% of students), Government internal merit scholarship, HEC Need-Based (monthly family income not more than Rs 35,000), USAID-funded merit and need-based (income not more than Rs 35,000) and PEEF (first division or CGPA 2.5). An old official annual report (2015-16) shows Rs 104.74 million HEC need-based to 1,069 students, Rs 64.07 million UAF awards to 1,576, government Rs 147.58 million to 1,504 and donors Rs 30.05 million to 384 (old data).",
+      "application_note": "Confirm slabs and income limits on uaf.edu.pk.",
+      "source_url": "https://parhlopakistan.com/?p=9319",
+      "source_type": "secondary list + old official report"
+    },
+    {
+      "scholarship_id": "sch_052",
+      "university_id": "daira_uni_039",
+      "name": "Interloop scholarships at UAF",
+      "type": "need-based, donor",
+      "detail": "Official UAF news: Interloop MoU provides 20 purely need-based scholarships for deserving students in BSc Environmental Engineering, Energy Systems Engineering, Textile Technology and Dairy Sciences (MoU date not captured).",
+      "application_note": "",
+      "source_url": "https://web.uaf.edu.pk/News/NewsDetail/530",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_053",
+      "university_id": "daira_uni_040",
+      "name": "PMAS-AAUR scholarships (USAID merit/need, Scotland-Pakistan, sports)",
+      "type": "merit / need-based / external",
+      "detail": "A 2023 guide lists a USAID-funded merit and need-based scholarship for females, the Scotland-Pakistan scholarship for young women and girls, a scholarship programme for talented sports players, merit-based scholarships and a transport facility; a 2026 notice only says merit-based scholarships may be available and points to the official site. Details and slabs not captured.",
+      "application_note": "Confirm current schemes on uaar.edu.pk.",
+      "source_url": "https://gotest.com.pk/admissions/pmas-arid-agriculture-university-admission-fall-3rd-entry-test-date",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_054",
+      "university_id": "daira_uni_042",
+      "name": "NTU scholarships (merit, need-based, HEC, Ehsaas, PEEF, industry)",
+      "type": "merit / need-based / external",
+      "detail": "NTU's prospectus (2021-22 copy) lists HEC Need-Based Scholarship, University Merit Scholarship and Industry Scholarship (on availability). A 2026 guide adds NTU Need-Based Financial Assistance covering partial or full tuition, merit scholarships to top performers each semester, Ehsaas Undergraduate and PEEF.",
+      "application_note": "Confirm slabs and income limits on ntu.edu.pk.",
+      "source_url": "https://pmdc.org.pk/?p=7826",
+      "source_type": "older NTU prospectus copy + secondary guide"
+    },
+    {
+      "scholarship_id": "sch_055",
+      "university_id": "daira_uni_030",
+      "name": "BZU fee waivers and scholarships (Honhaar, PEEF, HEC, BISP, merit waivers)",
+      "type": "merit / need-based / external",
+      "detail": "BZU admission ads state: 100% fee waiver for top Intermediate board position holders (Fall 2026 ad) and 50% tuition waiver for above 94% in O/A-Level (Dec 2025 ad). Scholarships named: CM Punjab Honhaar, PEEF, HEC Need-Based, British Council Scottish Scholarships Scheme, Confiz and BISP Undergraduate Programme. BZU's official site posts Honhaar Phase-III notices (documents deadline extended to 23 Feb 2026).",
+      "application_note": "",
+      "source_url": "https://www.ilmkidunya.com/admissions/admission-open-in-bahauddin-zakariya-university-bzu-multan-23456.aspx",
+      "source_type": "official ad reproduced by aggregator + official site notices"
+    },
+    {
+      "scholarship_id": "sch_056",
+      "university_id": "daira_uni_031",
+      "name": "IUB scholarships (Ehsaas, HEC, PM Fee Reimbursement, PEEF, Honhaar and more)",
+      "type": "merit / need-based / external",
+      "detail": "Official student-support page lists: HEC-Ehsaas Undergraduate, HEC Need-Based, Prime Minister's Fee Reimbursement Scheme (less developed areas), Scottish Scholarship, Diya, Khushi, HEC-USAID Merit and others. An official IUB news item says over Rs 550 million of scholarships a year via Honhaar, PEEF and HEC Need-Based; another lists Balochistan, Pakistan and Punjab Education Endowment Funds and Bait-ul-Mal/MORA.",
+      "application_note": "",
+      "source_url": "https://www.iub.edu.pk/student-support",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_057",
+      "university_id": "daira_uni_032",
+      "name": "NUML Quetta campus scholarships (BEEF, sibling, HEC)",
+      "type": "need-based / concession",
+      "detail": "NUML Quetta campus's Fall 2026 ad lists BEEF (Balochistan Education Endowment Fund), sibling concession and HEC scholarships for its undergraduate programmes (BS Psychology, B.Ed).",
+      "application_note": "",
+      "source_url": "https://www.ilmkidunya.com/admissions/Admission-Open-in-national-university-of-modern-languages-islamabad-23816.aspx",
+      "source_type": "official ad reproduced by aggregator"
+    },
+    {
+      "scholarship_id": "sch_058",
+      "university_id": "daira_uni_036",
+      "name": "UCP scholarships and financial aid (merit, need-based, sports, kinship, PGC alumni)",
+      "type": "merit / need-based / sports / concession",
+      "detail": "Secondary sources report merit scholarships up to 25% for high performers in the first two years, UCP National Scholarship Examination (top 3 per city get a University of Leicester UK degree pathway), need-based aid, sports and talent scholarships, discounts for specially-abled students, Punjab Group of Colleges alumni and kinship concessions, schemes for educators/engineers, Gilgit-Baltistan and media professionals, and students with deceased guardians. A 2025 ad claims scholarships worth Rs 1.3 billion.",
+      "application_note": "Slabs and application rules not captured; confirm on ucp.edu.pk.",
+      "source_url": "https://www.result.pk/educom/ucp-admissions-2025-undergraduate-degree-programs-51074.htm",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_059",
+      "university_id": "daira_uni_038",
+      "name": "FCCU need-based financial aid and merit scholarships",
+      "type": "need-based / merit",
+      "detail": "FCCU offers need-based financial aid (tuition waivers and aid packages after admission) and merit scholarships for high Board, O/A-Level or FEAT scores (including Rector's and Vice Rector's merit scholarships). Dawn reports over 1,000 students supported; a charity partner says over 1,400 on need-based assistance. The Financial Aid and Scholarships Office has run since 2008.",
+      "application_note": "Apply for aid after admission (per a 2026 guide).",
+      "source_url": "https://www.ilmkidunya.com/articles/admission-open-forman-christian-college-university-lahore-3759",
+      "source_type": "secondary + press"
+    },
+    {
+      "scholarship_id": "sch_060",
+      "university_id": "daira_uni_005",
+      "name": "RMU scholarships and student aid (official scholarships page)",
+      "type": "merit / need-based / external",
+      "detail": "Official RMU scholarships page and PDF list schemes including FAMS Scholarships (financial assistance for medical students from a UK donor; 23 recipients listed), a fee remission for the top passing students in each MBBS class (2nd to final year) and the Ehsaas Undergraduate Scholarship (92 students over three phases; about Rs 8.5 million in the table). A student financial-aid society (RIFAO) also exists.",
+      "application_note": "Official PDF: https://rmur.edu.pk/wp-content/uploads/2024/11/scholarships.pdf",
+      "source_url": "https://rmur.edu.pk/scholarships/",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_061",
+      "university_id": "daira_uni_009",
+      "name": "LUMHS HEC Need-Based Scholarship and Student Financial Aid Office",
+      "type": "need-based",
+      "detail": "Official LUMHS circular invites 1st-year students of MBBS, BDS, BS Nursing, BS Biomedical Engineering, DPT, Pharm-D, BS HIMS, BSPA, BSBMTNS and the College of Technology to apply for the HEC Need-Based Scholarship; LUMHS's SDG-1 report says its Students Financial Aid Office manages scholarships and financial aid.",
+      "application_note": "",
+      "source_url": "https://lumhs.edu.pk/d-academics/circulars.php",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_062",
+      "university_id": "daira_uni_008",
+      "name": "FJMU Financial Aid and Scholarship Program (donor-backed)",
+      "type": "need-based / donor",
+      "detail": "A guide page says FJMU's financial aid and scholarship programme is backed by national and international donors; no scheme names, slabs or deadlines were captured.",
+      "application_note": "Check admissions.fjmu.edu.pk and the FJMU financial aid office.",
+      "source_url": "https://parhlopakistan.com/?p=2061",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_063",
+      "university_id": "daira_uni_001",
+      "name": "KEMU HEC Need-Based Scholarship (2026 call)",
+      "type": "need-based",
+      "detail": "KEMU announced the HEC Need-Based Scholarship for 2026 for MBBS, DPT and BSc (Hons) Allied Health Sciences students (a news site reproducing the KEMU notice). HEC need-based awards cover full tuition and a Rs 6,000 monthly stipend for 10 months (HEC FAQ). Earlier KEMU calls ran in 2022 and 2023.",
+      "application_note": "Applications go through KEMU's financial aid office, not HEC directly. Deadline not captured.",
+      "source_url": "https://www.result.pk/educom/kemu-announces-hec-need-based-scholarships-for-mbbs-dpt-ahs-students-2026-60003.htm",
+      "source_type": "secondary reproducing a KEMU notice"
+    },
+    {
+      "scholarship_id": "sch_064",
+      "university_id": "daira_uni_001",
+      "name": "KEMCAANA scholarships (alumni association)",
+      "type": "alumni-funded",
+      "detail": "The King Edward Medical College Alumni Association of North America lists scholarships on its site for KEMU students; page contents not read, so criteria and amounts are not captured.",
+      "application_note": "",
+      "source_url": "https://kemcaana.org/scholarships/",
+      "source_type": "alumni association site (not opened)"
+    },
+    {
+      "scholarship_id": "sch_065",
+      "university_id": "daira_uni_006",
+      "name": "KMU HEC Need-Based Scholarship",
+      "type": "need-based",
+      "detail": "KMU's official page says HEC allocated 14 need-based slots for KMU (older notice). For session 2025-26 the application deadline was reported as 2 Apr 2026 through the Financial Aid Office/ORIC. HEC need-based awards cover tuition and a Rs 6,000 monthly stipend.",
+      "application_note": "Apply through KMU's Financial Aid Office; HEC does not take direct applications.",
+      "source_url": "https://iph.kmu.edu.pk/node/860",
+      "source_type": "official KMU page (older) + secondary 2026 report"
+    },
+    {
+      "scholarship_id": "sch_066",
+      "university_id": "daira_uni_006",
+      "name": "KMU financial assistance and merit awards",
+      "type": "need-based / merit",
+      "detail": "Official KMU PDF: financial assistance to needy students from limited university funds, plus merit awards of Rs 15,000, Rs 10,000 and Rs 5,000 to position holders in annual or semester examinations (amounts from an older document; confirm current).",
+      "application_note": "",
+      "source_url": "https://old.kmu.edu.pk/sites/default/files/Financial_assistance.pdf",
+      "source_type": "official (older)"
+    },
+    {
+      "scholarship_id": "sch_067",
+      "university_id": "daira_uni_006",
+      "name": "Ehsaas and Pak-USAID scholarships at KMU",
+      "type": "government / external",
+      "detail": "KMU news reports scholarship cheques for 37 students under HEC Need-Based and Pak-USAID programmes, and Ehsaas Undergraduate scholarship cheques distributed to KMU undergraduates (years not captured).",
+      "application_note": "",
+      "source_url": "https://iph.kmu.edu.pk/node/6977",
+      "source_type": "official KMU news + press"
+    },
+    {
+      "scholarship_id": "sch_068",
+      "university_id": "daira_uni_002",
+      "name": "UHS HEC Ehsaas and need-based scholarships for UHS and affiliated colleges",
+      "type": "government / need-based",
+      "detail": "Press reports say HEC approved Rs 43.10 million of Ehsaas scholarships for 524 students of UHS and its affiliated institutions (year not captured). UHS also appears among HEC need-based participating universities. Scholarships are notified through UHS's Director Students Affairs office.",
+      "application_note": "",
+      "source_url": "https://academiamag.com/rs-43-10-million-ehsaas-scholarship-approved-for-524-uhs-students/",
+      "source_type": "secondary press"
+    },
+    {
+      "scholarship_id": "sch_069",
+      "university_id": "daira_uni_002",
+      "name": "UHS Scotland-Pakistan BS scholarship (2026 notice)",
+      "type": "external / for women",
+      "detail": "A 2026 UHS notice announced the Scotland-Pakistan scholarship for BS students; eligibility and deadline were not captured.",
+      "application_note": "",
+      "source_url": "https://www.result.pk/educom/uhs-scotland-pakistan-bs-scholarship-notice-2026-released-61608.htm",
+      "source_type": "secondary reproducing a UHS notice"
+    },
+    {
+      "scholarship_id": "sch_070",
+      "university_id": "daira_uni_012",
+      "name": "HEC-NUMS Need-Based Scholarship (Phase VI on the official NUMS page)",
+      "type": "need-based",
+      "detail": "NUMS's Financial Aid Office runs the HEC-NUMS Need-Based Scholarship (Phase VI shown on its official page) for presently enrolled students of NUMS departments, AFPGMI and Army Medical College. Awards follow document scrutiny and interviews by the Institution Scholarship Award Committee. A Phase IV notice (Dec 2021) said support covers tuition fee (excluding exam and admission fees) plus a Rs 6,000 monthly stipend.",
+      "application_note": "Only for already-enrolled students; apply through NUMS Financial Aid Office.",
+      "source_url": "https://numspak.edu.pk/nbsp.php",
+      "source_type": "official (current phase) + secondary (Phase IV terms)"
+    },
+    {
+      "scholarship_id": "sch_071",
+      "university_id": "daira_uni_012",
+      "name": "HEC-NUMS Ehsaas Undergraduate Scholarship Program (EUSP)",
+      "type": "government / need-based",
+      "detail": "NUMS announced Ehsaas Undergraduate Scholarship Batch III in Dec 2021 for MBBS and BDS students enrolled in 2021 at Army Medical College, covering tuition and an annual stipend until degree completion. Whether a newer batch is open was not captured.",
+      "application_note": "",
+      "source_url": "https://campus.pk/news/nums-announces-ehsaas-undergraduate-scho-301",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_072",
+      "university_id": "daira_uni_012",
+      "name": "NUMS merit scholarships and army-ward fee concessions",
+      "type": "merit / concession",
+      "detail": "A university-profile site lists merit-based scholarships, and a 2024 admission article says NUMS offers fee concessions for army wards on merit. No official page or slabs captured.",
+      "application_note": "",
+      "source_url": "https://www.result.pk/educom/nums-mbbs-bds-programs-admissions-open-for-session-2024-25-45584.htm",
+      "source_type": "secondary (unverified)"
+    },
+    {
+      "scholarship_id": "sch_073",
+      "university_id": "daira_uni_007",
+      "name": "Ehsaas Undergraduate Scholarship (NMU listed as participating university)",
+      "type": "government / need-based",
+      "detail": "Nishtar Medical University, Multan, appears on a press list of participating universities for the HEC Ehsaas Undergraduate Scholarship (2019-20 era). The Ehsaas scheme covers tuition and a living stipend; application is through the university Student Financial Aid Office. No NMU-specific notice was found.",
+      "application_note": "Confirm current availability with NMU's financial aid office.",
+      "source_url": "https://propakistani.pk/?p=357489",
+      "source_type": "secondary (older list)"
+    },
+    {
+      "scholarship_id": "sch_074",
+      "university_id": "daira_uni_010",
+      "name": "HEC scholarship for Balochistan and FATA students (medical and dental seats)",
+      "type": "government / need-based",
+      "detail": "An official PMC letter (2021) lists HEC scholarship seats for Balochistan and FATA students at public medical and dental colleges: 20 seats at Bolan Medical College, Quetta and 4 in its dental section (Phase III). Later phases not captured.",
+      "application_note": "Seats are nominated through HEC, not applied for at BUMHS.",
+      "source_url": "https://www.pmc.gov.pk/Documents/Letters/Letter-Merit%20list%20for%20allocation%20of%20Medical%20Seats%20for%20the%20students%20of%20Balochistan%20&%20FATA%20under%20the%20Project-%20HEC%20Scholarship-merged.pdf",
+      "source_type": "official regulator letter (2021)"
+    },
+    {
+      "scholarship_id": "sch_075",
+      "university_id": "daira_uni_010",
+      "name": "BEEF partially funded scholarships (Balochistan Education Endowment Fund)",
+      "type": "merit / need-based",
+      "detail": "BEEF's official page lists partially funded annual scholarships for BS and professional degrees (MBBS, BDS, DPT, LLB and others) for students enrolled in Balochistan-based institutions. BEEF reports 42,893 scholarships awarded in 16 months (press report).",
+      "application_note": "Applications go to BEEF, not BUMHS.",
+      "source_url": "https://beef.org.pk/?p=205",
+      "source_type": "official BEEF page + press"
+    },
+    {
+      "scholarship_id": "sch_076",
+      "university_id": "daira_uni_010",
+      "name": "Ehsaas Undergraduate Scholarship (BUMHS listed as participating university)",
+      "type": "government / need-based",
+      "detail": "BUMHS appears on a press list of universities participating in the HEC Ehsaas Undergraduate Scholarship (2020 era); no BUMHS-specific notice captured.",
+      "application_note": "",
+      "source_url": "https://propakistani.pk/?p=357489",
+      "source_type": "secondary (older list)"
+    },
+    {
+      "scholarship_id": "sch_077",
+      "university_id": "daira_uni_011",
+      "name": "Ehsaas Undergraduate Scholarship (SMBBMU listed as participating university)",
+      "type": "government / need-based",
+      "detail": "SMBBMU Larkana appears on a press list of universities participating in the HEC Ehsaas Undergraduate Scholarship (2020 era). No SMBBMU-specific notice, slabs or contact was found, so this is the only scholarship lead for SMBBMU.",
+      "application_note": "Confirm availability on smbbmu.edu.pk.",
+      "source_url": "https://propakistani.pk/?p=357489",
+      "source_type": "secondary (older list)"
+    },
+    {
+      "scholarship_id": "sch_078",
+      "university_id": "daira_uni_043",
+      "name": "HEC Need-Based Scholarship at KIU (2025-26)",
+      "type": "need-based",
+      "detail": "KIU's Financial Aid Office announced the HEC Need-Based Scholarship 2025-26 for regular undergraduate students of all disciplines at the Main Campus. Applications via scholarships.kiu.edu.pk until 30 Apr 2026 (closed). Office near Gate 3, Mon-Thu 8:00-4:00.",
+      "application_note": "Next call expected next academic year; confirm on the portal.",
+      "source_url": "https://scholarships.kiu.edu.pk",
+      "source_type": "secondary reproducing a KIU notice (official portal named)"
+    },
+    {
+      "scholarship_id": "sch_079",
+      "university_id": "daira_uni_043",
+      "name": "KIU merit and need-based scholarships (Professional Education Foundation partnership)",
+      "type": "merit / need-based",
+      "detail": "A guide page says merit-based and need-based scholarships support BS, MS and PhD students, with partnerships such as the Professional Education Foundation; details not captured.",
+      "application_note": "",
+      "source_url": "https://pmdc.org.pk/karakoram-international-university-gilgit-baltistan-medical-sciences/",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_080",
+      "university_id": "daira_uni_044",
+      "name": "UAJK scholarships (HEC need-based, HBL Foundation, PEEF, Islamic Relief)",
+      "type": "need-based / external",
+      "detail": "The official UAJK Fall 2024 admission notice lists scholarships: HEC Need-Based Scholarships, HBL Foundation Scholarship, Punjab Education Endowment Fund and Islamic Relief Scholarship.",
+      "application_note": "",
+      "source_url": "https://ajku.edu.pk/new/wp-content/uploads/2024/08/Admission-Notice-Fall-2024-1.pdf",
+      "source_type": "official notice (2024; confirm current schemes)"
+    },
+    {
+      "scholarship_id": "sch_081",
+      "university_id": "daira_uni_045",
+      "name": "NED scholarships (20% to 100%, all undergraduates)",
+      "type": "merit / need-based",
+      "detail": "NED announced scholarships from 20% to 100% for current and newly admitted undergraduate students, with Rs 233 million allocated; Karachi Board, A-Level and other-board students are eligible proportionally (2024 Tribune report).",
+      "application_note": "Confirm current scheme on neduet.edu.pk.",
+      "source_url": "https://tribune.com.pk/story/2470492/ned-announces-scholarships-for-all-undergraduate-students",
+      "source_type": "secondary press (2024)"
+    },
+    {
+      "scholarship_id": "sch_082",
+      "university_id": "daira_uni_047",
+      "name": "HEC Need-Based Scholarship and BEEF at the University of Balochistan",
+      "type": "need-based / external",
+      "detail": "University of Balochistan's 2026 admission notice says it provides financial assistance including HEC Need-Based Scholarships for deserving candidates; a guide page also names BEEF (Balochistan Education Endowment Fund) and merit-based scholarships.",
+      "application_note": "BEEF applications go to BEEF (beef.org.pk), not to UoB.",
+      "source_url": "https://www.result.pk/educom/university-of-balochistan-quetta-bs-5th-semester-admissions-2026-57804.htm",
+      "source_type": "secondary reproducing a UoB notice"
+    },
+    {
+      "scholarship_id": "sch_083",
+      "university_id": "daira_uni_048",
+      "name": "Riphah scholarship and financial assistance schemes (official page)",
+      "type": "merit / need-based",
+      "detail": "Official Riphah pages list: Need-Based, Talent Scholarship, Talent Hunt (top five positions in any board; open-merit first-semester admission, excluding MBBS and BDS), Ta'meer, Salam, Musabiqat and Mumtaz scholarships, and Usra Assistantship (need-cum-merit for students who passed at least one university exam). A 2026 ad claims support for 9,375 students; programme pages state need- and merit-based scholarships up to 100%.",
+      "application_note": "Check the official scholarships page for slabs and rules per scheme.",
+      "source_url": "https://riphah.edu.pk/scholarships",
+      "source_type": "official"
+    },
+    {
+      "scholarship_id": "sch_084",
+      "university_id": "daira_uni_049",
+      "name": "SZABIST scholarships (merit, need-based, endowment funds, Pak-USAID)",
+      "type": "merit / need-based / external",
+      "detail": "SZABIST ads list: SZABIST Merit Scholarship (top three students), SZABIST Need-Based Scholarship, Pak-USAID merit and need-based, Sindh Education Endowment Fund (SEEF), Balochistan Education Endowment Fund (BEEF), Khyber Pakhtunkhwa Endowment Fund, Sindh Police Shaheed Scholarship, Orange Tree Foundation Scholarship, a sibling discount and HEC need-based. Amounts not captured.",
+      "application_note": "Confirm schemes and income limits on the campus admissions page.",
+      "source_url": "https://www.result.pk/educom/szabmu-admissions-2025-ug-pg-programs-54009.htm",
+      "source_type": "secondary reproducing SZABIST ads"
+    },
+    {
+      "scholarship_id": "sch_085",
+      "university_id": "daira_uni_050",
+      "name": "MUET Pakistan Educational Foundation scholarships (older prospectus)",
+      "type": "external",
+      "detail": "The 2015-16 MUET prospectus mentions 11 scholarships through the Pakistan Educational Foundation (old document; confirm current schemes). No current MUET scholarship page was found.",
+      "application_note": "Treat as a lead only.",
+      "source_url": "https://icc.muet.edu.pk/prospectus/muetprospectus16.pdf",
+      "source_type": "official (old prospectus)"
+    },
+    {
+      "scholarship_id": "sch_086",
+      "university_id": "daira_uni_052",
+      "name": "BUITEMS 50% merit scholarships on selected programmes (Fall 2026)",
+      "type": "merit",
+      "detail": "BUITEMS awarded 50% tuition scholarships to 20 newly admitted students per programme on merit for the whole four-year degree in Mining Engineering, Geological Engineering, Textile Engineering, Mathematics, Physics, Chemistry, Fine Arts and BS Health and Physical Education (Fall 2026 ad).",
+      "application_note": "",
+      "source_url": "https://www.ilmkidunya.com/admissions/admission-open-in-balochistan-university-of-information-technology-&-management-sciences-(buitems)-quetta-23599.aspx",
+      "source_type": "official ad reproduced by aggregator"
+    },
+    {
+      "scholarship_id": "sch_087",
+      "university_id": "daira_uni_052",
+      "name": "BUITEMS BEEF, PEF, Orange Tree, merit and USAID scholarships; Work and Study programme",
+      "type": "need-based / merit / external",
+      "detail": "Fall 2025 and Fall 2026 ads list BEEF (all programmes), PEF (engineering, CS, IT, business administration), Orange Tree Foundation, merit scholarship from the second semester and merit-based admission scholarships; a 2021 notice shows USAID-funded merit and need-based awards via HEC e-portal, and an older BUITEMS ad mentions a need-based Merit Scholarship Work and Study Program.",
+      "application_note": "Confirm current schemes on buitms.edu.pk.",
+      "source_url": "https://www.ilmkidunya.com/admissions/Admission-Open-in-Balochistant-University-of-Engineering-and-Technology-Khuzdar-21806.aspx",
+      "source_type": "official ads (2025-26) reproduced by aggregator"
+    },
+    {
+      "scholarship_id": "sch_088",
+      "university_id": "daira_uni_053",
+      "name": "AIOU financial assistance via regional campuses",
+      "type": "need-based",
+      "detail": "A Dawn report says AIOU advised students seeking financial assistance to submit applications at their nearest regional campus by 30 January (year not captured; likely a Spring call). No scheme names or slabs captured.",
+      "application_note": "Confirm on aiou.edu.pk and with the regional campus.",
+      "source_url": "https://www.dawn.com/news/amp/1967943",
+      "source_type": "secondary press"
+    },
+    {
+      "scholarship_id": "sch_089",
+      "university_id": "daira_uni_054",
+      "name": "VU scholarships (merit, need-based, PEEF assistance)",
+      "type": "merit / need-based",
+      "detail": "VU ads in Spring 2026 mention more than Rs 65 million of scholarships (one ad) and more than Rs 85 million every year (another ad) for deserving and talented students; the two figures conflict. A guide lists need-based and merit scholarships and PEEF assistance. Scheme names and slabs not captured.",
+      "application_note": "Confirm on vu.edu.pk.",
+      "source_url": "https://www.ilmkidunya.com/admissions/Admission-Open-in-virtual-university-22915.aspx",
+      "source_type": "official ads reproduced by aggregator; figures conflict"
+    },
+    {
+      "scholarship_id": "sch_090",
+      "university_id": "daira_uni_055",
+      "name": "Hamdard Nuskha-e-Taleem merit scholarships for BEMS",
+      "type": "merit",
+      "detail": "Hamdard's BEMS ad offers generous merit-based scholarships for students with a Pre-Medical background, up to 100% tuition waiver per one aggregator, plus free hostel and job placement support.",
+      "application_note": "Confirm slabs on admission.hamdard.edu.pk.",
+      "source_url": "https://www.ilmkidunya.com/admissions/Admission-Open-in-hamdard-university-karachi-23212.aspx",
+      "source_type": "official ad reproduced by aggregator"
+    },
+    {
+      "scholarship_id": "sch_091",
+      "university_id": "daira_uni_055",
+      "name": "Hamdard need-based, merit, Ehsaas and HEC need-based scholarships",
+      "type": "need-based / merit / external",
+      "detail": "A guide page lists the Hamdard Need-Based Program (partial or full tuition), merit scholarships awarded each semester by GPA, Ehsaas Undergraduate and HEC Need-Based scholarships. Amounts not captured.",
+      "application_note": "",
+      "source_url": "https://pmdc.org.pk/hamdard-university-hu-admission-guide/",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_092",
+      "university_id": "daira_uni_056",
+      "name": "Iqra University scholarships (official page): at admission and during the academic journey",
+      "type": "merit / need-based",
+      "detail": "Iqra's official scholarships page lists entry-level scholarships (with an Associate Degree minimum of 40% in the last qualification) and scholarships available during the academic journey. A guide adds the Iqra Need-Based Scholarship, performance scholarships and external Ehsaas and HEC need-based awards. Slabs not captured.",
+      "application_note": "",
+      "source_url": "https://iqra.edu.pk/admissions/scholarships",
+      "source_type": "official (page seen in snippet only) + secondary guide"
+    },
+    {
+      "scholarship_id": "sch_093",
+      "university_id": "daira_uni_057",
+      "name": "UOL merit-based scholarships up to 100% (and need, disability, kinship, alumni)",
+      "type": "merit / need-based / concession",
+      "detail": "UOL's Fall 2026 and Spring 2026 ads advertise up to 100% merit-based scholarships for eligible BS programmes. A guide lists merit, disability, need-based and kinship scholarships, including opportunities for alumni. Slabs not captured.",
+      "application_note": "",
+      "source_url": "https://www.ilmkidunya.com/admissions/admission-open-in-the-university-of-lahore-23382.aspx",
+      "source_type": "official ads reproduced by aggregator + secondary guide"
+    },
+    {
+      "scholarship_id": "sch_094",
+      "university_id": "daira_uni_058",
+      "name": "Ziauddin merit-based and need-based scholarships / need-based financial assistance",
+      "type": "merit / need-based",
+      "detail": "Secondary guides say ZU offers merit and need-based scholarships and a Need-Based Financial Assistance scheme, with limited slots per programme, applied for during admission. No scheme names or slabs were captured.",
+      "application_note": "",
+      "source_url": "https://pmdc.org.pk/ziauddin-university-zu-admission-guide/",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_095",
+      "university_id": "daira_uni_059",
+      "name": "STMU merit-based and need-based scholarships",
+      "type": "merit / need-based",
+      "detail": "A guide says STMU offers merit and need-based scholarships with tuition waivers up to 100% depending on academic record and test scores, plus PhD sponsorships. No official scholarship page or slabs captured.",
+      "application_note": "Check each college's admissions desk (official contacts in the profile).",
+      "source_url": "https://pmdc.org.pk/?p=31323",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_096",
+      "university_id": "daira_uni_060",
+      "name": "Kinnaird need-based and merit scholarships",
+      "type": "merit / need-based",
+      "detail": "Secondary sources say Kinnaird offers need-based and merit-based scholarships under college policy and scholarships for high achievers and needy students; the official page was not read, so no scheme names or slabs are captured.",
+      "application_note": "",
+      "source_url": "https://www.ilmkidunya.com/colleges/kinnaird-college-for-women-lahore-courses.aspx",
+      "source_type": "secondary"
+    },
+    {
+      "scholarship_id": "sch_097",
+      "university_id": "daira_uni_062",
+      "name": "LCWU 100% free education and special merit scholarships for board position holders",
+      "type": "merit",
+      "detail": "LCWU's Fall 2026 Phase II undergraduate ad states 100% free education for board position holders, and other listings mention special merit scholarships for top board-position holders. Other schemes (need-based, HEC) not captured.",
+      "application_note": "Confirm eligibility and slabs on lcwu.edu.pk.",
+      "source_url": "https://www.ilmkidunya.com/admissions/admission-open-in-lahore-college-for-women-university(lcwu)-lahore-24112.aspx",
+      "source_type": "official ad reproduced by aggregator"
+    }
+  ]
+}

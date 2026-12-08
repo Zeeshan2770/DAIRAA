@@ -1,0 +1,63 @@
+university_id,name,program_rows,program_rows_official,scholarship_rows,scholarship_rows_official,deadline_status,deadline_source_official,evidence_level
+daira_uni_001,King Edward Medical University,5,1,2,0,not_announced,False,some official source for programs or scholarships
+daira_uni_002,University of Health Sciences Lahore,17,6,2,0,applications_closed,True,some official source for programs or scholarships
+daira_uni_003,Dow University of Health Sciences,12,9,1,1,open_now,True,programs+scholarships+deadline all have an official source
+daira_uni_004,Aga Khan University,4,3,1,1,not_announced,False,programs and scholarships have official sources; deadline not official
+daira_uni_005,Rawalpindi Medical University,7,1,1,1,not_announced,False,programs and scholarships have official sources; deadline not official
+daira_uni_006,Khyber Medical University,25,24,3,3,applications_closed_placement_upcoming,True,programs+scholarships+deadline all have an official source
+daira_uni_007,Nishtar Medical University,14,3,1,0,not_announced,False,some official source for programs or scholarships
+daira_uni_008,Fatima Jinnah Medical University,4,2,1,0,not_announced,False,some official source for programs or scholarships
+daira_uni_009,Liaquat University of Medical & Health Sciences,9,9,1,1,applications_closed,True,programs+scholarships+deadline all have an official source
+daira_uni_010,Bolan University of Medical & Health Sciences,11,1,3,2,not_announced,False,programs and scholarships have official sources; deadline not official
+daira_uni_011,Shaheed Mohtarma Benazir Bhutto Medical University,5,5,1,0,not_announced,False,some official source for programs or scholarships
+daira_uni_012,National University of Medical Sciences,10,10,3,1,not_announced,True,programs+scholarships+deadline all have an official source
+daira_uni_013,National University of Sciences & Technology,33,31,3,1,open_now,True,programs+scholarships+deadline all have an official source
+daira_uni_014,Lahore University of Management Sciences,21,21,4,4,announced_upcoming,True,programs+scholarships+deadline all have an official source
+daira_uni_015,National University of Computer & Emerging Sciences (FAST-NUCES),12,10,1,1,expected_window,True,programs+scholarships+deadline all have an official source
+daira_uni_016,Ghulam Ishaq Khan Institute,13,0,2,2,expected_window,False,some official source for programs or scholarships
+daira_uni_017,COMSATS University Islamabad,45,3,1,0,open_now,True,some official source for programs or scholarships
+daira_uni_018,Information Technology University,8,8,3,3,not_announced,False,programs and scholarships have official sources; deadline not official
+daira_uni_019,University of Engineering & Technology Lahore,3,0,1,1,not_announced,False,some official source for programs or scholarships
+daira_uni_020,University of Engineering & Technology Taxila,8,6,1,1,not_announced,False,programs and scholarships have official sources; deadline not official
+daira_uni_021,Pakistan Institute of Engineering & Applied Sciences,6,6,3,3,expected_window,True,programs+scholarships+deadline all have an official source
+daira_uni_022,Institute of Space Technology,18,0,2,0,expected_window,True,secondary sources only
+daira_uni_023,Air University,15,0,2,2,not_announced,False,some official source for programs or scholarships
+daira_uni_024,Bahria University,31,31,2,1,announced_upcoming,True,programs+scholarships+deadline all have an official source
+daira_uni_025,Quaid-i-Azam University,6,0,2,1,not_announced,False,some official source for programs or scholarships
+daira_uni_026,University of the Punjab,28,0,1,1,not_announced,False,some official source for programs or scholarships
+daira_uni_027,Government College University Lahore,47,0,3,0,not_announced,False,secondary sources only
+daira_uni_028,University of Karachi,6,0,1,1,applications_closed,True,some official source for programs or scholarships
+daira_uni_029,University of Peshawar,7,0,2,1,not_announced,False,some official source for programs or scholarships
+daira_uni_030,Bahauddin Zakariya University,20,11,1,1,expected_window,True,programs+scholarships+deadline all have an official source
+daira_uni_031,The Islamia University of Bahawalpur,4,4,1,1,not_announced,False,programs and scholarships have official sources; deadline not official
+daira_uni_032,National University of Modern Languages,16,10,2,2,expected_window,True,programs+scholarships+deadline all have an official source
+daira_uni_033,Institute of Business Administration Karachi,9,9,3,3,not_announced,False,programs and scholarships have official sources; deadline not official
+daira_uni_034,Sukkur IBA University,14,7,3,2,open_now,True,programs+scholarships+deadline all have an official source
+daira_uni_035,University of Management and Technology,7,6,3,2,not_announced,False,programs and scholarships have official sources; deadline not official
+daira_uni_036,University of Central Punjab,22,18,1,0,not_announced,False,some official source for programs or scholarships
+daira_uni_037,Lahore School of Economics,14,6,3,3,not_announced,False,programs and scholarships have official sources; deadline not official
+daira_uni_038,Forman Christian College (A Chartered University),13,4,1,0,not_announced,False,some official source for programs or scholarships
+daira_uni_039,University of Agriculture Faisalabad,10,8,2,1,not_announced,False,programs and scholarships have official sources; deadline not official
+daira_uni_040,PMAS-Arid Agriculture University Rawalpindi,43,0,1,0,applications_closed,True,secondary sources only
+daira_uni_041,University of Veterinary & Animal Sciences,10,2,1,1,expected_window,True,programs+scholarships+deadline all have an official source
+daira_uni_042,National Textile University,27,17,1,0,not_announced,False,some official source for programs or scholarships
+daira_uni_043,Karakoram International University,54,48,2,0,expected_window,True,some official source for programs or scholarships
+daira_uni_044,University of Azad Jammu and Kashmir,15,4,1,1,expected_window,False,programs and scholarships have official sources; deadline not official
+daira_uni_045,NED University of Engineering and Technology,29,29,1,0,expected_window,True,some official source for programs or scholarships
+daira_uni_046,International Islamic University Islamabad,40,36,0,0,not_announced,True,some official source for programs or scholarships
+daira_uni_047,University of Balochistan,25,0,1,0,expected_window,False,secondary sources only
+daira_uni_048,Riphah International University,10,3,1,1,expected_window,True,programs+scholarships+deadline all have an official source
+daira_uni_049,SZABIST University,13,1,1,0,expected_window,True,some official source for programs or scholarships
+daira_uni_050,Mehran University of Engineering and Technology,5,0,1,1,expected_window,False,some official source for programs or scholarships
+daira_uni_051,University of Sindh,6,6,0,0,expected_window,True,some official source for programs or scholarships
+daira_uni_052,"Balochistan University of Information Technology, Engineering and Management Sciences (BUITEMS)",15,2,2,2,expected_window,True,programs+scholarships+deadline all have an official source
+daira_uni_053,Allama Iqbal Open University,16,0,1,0,applications_closed,True,secondary sources only
+daira_uni_054,Virtual University of Pakistan,16,0,1,1,expected_window,False,some official source for programs or scholarships
+daira_uni_055,Hamdard University,6,2,2,1,expected_window,True,programs+scholarships+deadline all have an official source
+daira_uni_056,Iqra University,7,1,1,1,open_now,False,programs and scholarships have official sources; deadline not official
+daira_uni_057,The University of Lahore,18,0,1,1,expected_window,False,some official source for programs or scholarships
+daira_uni_058,Ziauddin University,8,0,1,0,expected_window,True,secondary sources only
+daira_uni_059,Shifa Tameer-e-Millat University,11,11,1,0,expected_window,True,some official source for programs or scholarships
+daira_uni_060,Kinnaird College for Women University,5,1,1,0,expected_window,True,some official source for programs or scholarships
+daira_uni_061,National College of Arts,11,11,0,0,expected_window,True,some official source for programs or scholarships
+daira_uni_062,Lahore College for Women University,11,1,1,1,open_now,True,programs+scholarships+deadline all have an official source
