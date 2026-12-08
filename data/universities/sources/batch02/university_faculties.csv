@@ -1,0 +1,32 @@
+﻿faculty_id,institution_id,institution_name,faculty_or_school_name,verification_status
+2c4dbacb-f7e9-50d3-93a8-e2ccfd23a143,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Faculty of Veterinary Science,PARTIALLY_VERIFIED
+06a432e7-5cef-5dc2-bf86-25d5b13231fd,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Faculty of Animal Production & Technology,PARTIALLY_VERIFIED
+293b4f53-ad7e-5349-a271-fdb3cb359b6d,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Faculty of Bio-Sciences,PARTIALLY_VERIFIED
+2c108d33-66ca-55e4-947a-90ac2161e084,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Faculty of Life Sciences Business Management,PARTIALLY_VERIFIED
+a5b723ba-50e8-5427-b2cb-d165449a9c8c,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Faculty of Fisheries & Wildlife,PARTIALLY_VERIFIED
+9803ca02-06a2-5422-9357-59cb8be47246,f7436363-29e2-5d12-ba32-345731adedc5,Lahore College for Women University,Faculty of Science and Technology,PARTIALLY_VERIFIED
+81536098-330f-528a-8cda-9c9365a285ab,f7436363-29e2-5d12-ba32-345731adedc5,Lahore College for Women University,Faculty of Arts & Social Sciences,PARTIALLY_VERIFIED
+2e861798-ae92-5856-b509-b254bed685f1,f7436363-29e2-5d12-ba32-345731adedc5,Lahore College for Women University,Faculty of Islamic & Oriental Learning,PARTIALLY_VERIFIED
+557e70c3-a080-5490-864c-72581048f992,f7436363-29e2-5d12-ba32-345731adedc5,Lahore College for Women University,Faculty of Management & Administrative Sciences,PARTIALLY_VERIFIED
+9e572c9e-d307-56f7-8f41-7aec639b1f67,f7436363-29e2-5d12-ba32-345731adedc5,Lahore College for Women University,Faculty of Engineering & Technology,PARTIALLY_VERIFIED
+ce278eb4-9217-54dd-9c9d-7926b7b100a5,f7436363-29e2-5d12-ba32-345731adedc5,Lahore College for Women University,Faculty of Education,PARTIALLY_VERIFIED
+b35d22f6-31cc-5add-a2ba-23bc68f0e17c,f7436363-29e2-5d12-ba32-345731adedc5,Lahore College for Women University,Faculty of Pharmaceutical & Allied Health Sciences,PARTIALLY_VERIFIED
+05fd45b1-ed35-5005-8163-b725264269d6,0db4444f-384d-5006-8867-fbeba3d5d513,Information Technology University,Faculty of Sciences,PARTIALLY_VERIFIED
+31cbd62d-e766-51c0-9fa2-99bd212a60cf,0db4444f-384d-5006-8867-fbeba3d5d513,Information Technology University,Faculty of Engineering,PARTIALLY_VERIFIED
+ec133d10-2a8f-5ae6-8900-93b98e4a8877,0db4444f-384d-5006-8867-fbeba3d5d513,Information Technology University,Faculty of Business & Management Sciences,PARTIALLY_VERIFIED
+cb4a5b0c-3658-5903-b143-3ba8497f49cd,0db4444f-384d-5006-8867-fbeba3d5d513,Information Technology University,Faculty of Humanities & Social Sciences,PARTIALLY_VERIFIED
+ae97e940-36d4-58a9-a374-4bf4e7e7df40,c37a943b-ec54-578d-8a12-33aea635c947,University of Gujrat,Faculty of Arts,PARTIALLY_VERIFIED
+e6c20588-0894-54b3-8671-19ee4b7b73a6,c37a943b-ec54-578d-8a12-33aea635c947,University of Gujrat,Faculty of Computing and Information Technology,PARTIALLY_VERIFIED
+fbe3a9ab-7c52-5841-9169-a899ebedb800,c37a943b-ec54-578d-8a12-33aea635c947,University of Gujrat,"Faculty of Architecture, Design and Fine Arts",PARTIALLY_VERIFIED
+8f156b77-92ab-5ec5-b7e3-478d242792af,c37a943b-ec54-578d-8a12-33aea635c947,University of Gujrat,Faculty of Engineering and Technology,PARTIALLY_VERIFIED
+8c4c1c25-fa02-544f-adfa-3729d3ce2a5c,c37a943b-ec54-578d-8a12-33aea635c947,University of Gujrat,Faculty of Management & Administrative Sciences,PARTIALLY_VERIFIED
+64957412-1940-543e-8bd2-f4c120300d2a,c37a943b-ec54-578d-8a12-33aea635c947,University of Gujrat,Faculty of Science,PARTIALLY_VERIFIED
+a3488cfe-7147-54e8-bf1b-15e5998a541a,c37a943b-ec54-578d-8a12-33aea635c947,University of Gujrat,Faculty of Social Sciences,PARTIALLY_VERIFIED
+80a60908-a3b7-5419-bd1b-fbaf683039b9,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Faculty of Computing,PARTIALLY_VERIFIED
+a552f40d-ba03-5787-ad0b-54839c8c01e8,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Faculty of Management and Social Sciences,PARTIALLY_VERIFIED
+a2814332-82f3-5455-92a7-97added8e48f,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Faculty of Life Sciences,PARTIALLY_VERIFIED
+4f97a25c-c3ae-5829-9a0f-fc1b0c939574,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Faculty of Sciences,PARTIALLY_VERIFIED
+516cb26f-786c-5800-9663-ec333031c0c4,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Faculty of Education,PARTIALLY_VERIFIED
+b84368a8-5079-5633-be02-6e2f79a1e697,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Faculty of Allied Health Sciences,PARTIALLY_VERIFIED
+dfffa876-5a2f-5210-bd29-db152eba5acf,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Institute of Environmental and Agricultural Sciences,PARTIALLY_VERIFIED
+f094e34f-8c9d-5655-9cab-35d5567dd1c1,b8a26236-ac32-50b7-862c-26f34d4506bb,University of Narowal,Seven faculties (individual titles pending extraction),PARTIALLY_VERIFIED
