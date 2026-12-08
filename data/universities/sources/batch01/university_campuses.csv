@@ -1,0 +1,10 @@
+﻿campus_id,institution_id,institution_name,campus_name,city_or_locality,campus_type,evidence_note,verification_status
+02067ffa-88b5-5cd4-a85f-f6af1e1c184d,7651ed76-0dff-555c-b9a0-6e83060643df,University of the Punjab,Allama Iqbal Campus,Lahore,MAIN/CONSTITUENT CAMPUS,Official introduction page,PARTIALLY_VERIFIED
+d3dddb3a-0546-5f79-98a7-be56b3b9da52,7651ed76-0dff-555c-b9a0-6e83060643df,University of the Punjab,Quaid-e-Azam Campus,Lahore,MAIN/CONSTITUENT CAMPUS,Official introduction page,PARTIALLY_VERIFIED
+4bb06b31-52f0-5747-ba9f-6ce7abb30879,7651ed76-0dff-555c-b9a0-6e83060643df,University of the Punjab,Khanaspur Summer Campus,Khanaspur,SUMMER CAMPUS,Official introduction page,PARTIALLY_VERIFIED
+d39249b2-6498-5f73-b8e3-9b8ec6deaf32,7651ed76-0dff-555c-b9a0-6e83060643df,University of the Punjab,Gujranwala Sub-Campus,Gujranwala,SUB-CAMPUS,Official introduction page,PARTIALLY_VERIFIED
+5253f9f9-bb27-5047-b8c7-27937a84ee2f,7651ed76-0dff-555c-b9a0-6e83060643df,University of the Punjab,Jhelum Sub-Campus,Jhelum,SUB-CAMPUS,Official introduction page,PARTIALLY_VERIFIED
+064a2d07-0ae7-5d71-b5bf-81c71951ea11,58c1ac2c-4e3d-51d4-ae49-6282a8a61737,University of Engineering and Technology Lahore,Narowal Campus,Narowal,CAMPUS,Official campus navigation,PARTIALLY_VERIFIED
+d129bc0d-477d-5b77-9e5e-da20eb999871,58c1ac2c-4e3d-51d4-ae49-6282a8a61737,University of Engineering and Technology Lahore,KSK Campus,KSK,CAMPUS,Official campus navigation,PARTIALLY_VERIFIED
+dac3d464-cdf7-525b-8a62-a6493f9b2339,58c1ac2c-4e3d-51d4-ae49-6282a8a61737,University of Engineering and Technology Lahore,RCET Campus,Gujranwala,CAMPUS,Official campus navigation,PARTIALLY_VERIFIED
+bd3ce3d2-f563-5794-a537-3840f6eb89e3,58c1ac2c-4e3d-51d4-ae49-6282a8a61737,University of Engineering and Technology Lahore,Faisalabad Campus,Faisalabad,CAMPUS,Official campus navigation,PARTIALLY_VERIFIED
