@@ -1,0 +1,64 @@
+﻿department_id,institution_id,institution_name,department_name,verification_status
+6985eefe-b759-5e2e-b021-483dc8b9e0bb,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Computer Science & IT,PARTIALLY_VERIFIED
+d76fc2d5-a16d-50d8-b1a3-6135f3df9745,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Software Engineering,PARTIALLY_VERIFIED
+ea2a322d-df4f-50e0-8194-0740bc4aac84,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Information Technology,PARTIALLY_VERIFIED
+75eb2be3-d04e-518a-8cb5-94bdee97a851,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Data Science,PARTIALLY_VERIFIED
+297845ce-fd0a-5ca5-80c4-22794f8f5904,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Sociology,PARTIALLY_VERIFIED
+3009e08b-3bbe-50f6-acbb-aecc651a8c41,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Media & Communication Studies,PARTIALLY_VERIFIED
+62b5e966-c809-5553-be7f-ee1a2205583a,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,School of Law,PARTIALLY_VERIFIED
+e5014966-f9c1-5917-9595-f8a2674d6032,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Fine Arts,PARTIALLY_VERIFIED
+b05f2606-9746-52a7-8f75-e62d4cffb094,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Commerce,PARTIALLY_VERIFIED
+2199d7bd-8c6c-50a1-bd56-ccd8157c287c,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Economics,PARTIALLY_VERIFIED
+db8809ab-5ba2-5829-af40-98104c654029,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Urdu,PARTIALLY_VERIFIED
+2389ac4a-7b00-530c-935c-c91c980d2413,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Islamic Studies,PARTIALLY_VERIFIED
+960247c8-5450-5220-a059-4202106dab83,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Banking And Finance,PARTIALLY_VERIFIED
+ed9ed78f-7df7-5eda-be76-5d1deac5cbbc,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Political Science,PARTIALLY_VERIFIED
+8155f450-f131-5159-acdf-72d7a9dda123,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of International Relations,PARTIALLY_VERIFIED
+d0cb6466-e1c3-54ec-a20e-0fcf2e0a62ee,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Social Work,PARTIALLY_VERIFIED
+07f44d05-8bac-525d-b891-4375002937a2,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Library and Information Sciences,PARTIALLY_VERIFIED
+0999f9c8-cf4c-56fb-93be-5899008d5e7d,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Management Sciences,PARTIALLY_VERIFIED
+60d9dd3d-0b25-5668-bdd7-51b2b2f8926d,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of English Linguistics,PARTIALLY_VERIFIED
+1f9e20e4-c2eb-563d-993c-e030a80e8e59,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of English,PARTIALLY_VERIFIED
+6e899919-8588-575e-961e-6861dcf6cb41,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Biochemistry,PARTIALLY_VERIFIED
+310a5588-2e35-53f7-adc1-b5efbaa11001,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Biology,PARTIALLY_VERIFIED
+a7ed7123-af10-5b47-a9a3-f08e87fd6feb,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Molecular Biology,PARTIALLY_VERIFIED
+99c9108f-3d0c-58e4-b4d6-6277031670bb,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Zoology,PARTIALLY_VERIFIED
+615e85bb-158a-53d1-b00c-1faa58cc8bb1,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Fisheries and Aquaculture,PARTIALLY_VERIFIED
+5ad8d860-005a-5f1e-b24c-7ab241006e57,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Wildlife and Ecology,PARTIALLY_VERIFIED
+5b09b856-1c87-580b-a4b7-769dc425dcdd,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Genetics,PARTIALLY_VERIFIED
+37aa4fdb-c10c-567f-b8b4-830c50de5156,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Bioinformatics,PARTIALLY_VERIFIED
+c4f53182-c139-54c5-a08f-ebfbc2cb4144,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Biotechnology,PARTIALLY_VERIFIED
+a20ff0a0-84bd-5355-9018-11271d6fe45c,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Microbiology and Molecular Genetics,PARTIALLY_VERIFIED
+8b9415bf-62aa-55c6-b171-a5456ba5691a,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Botany,PARTIALLY_VERIFIED
+951bf687-d79c-57ac-b82f-ffab319e9491,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Chemistry,PARTIALLY_VERIFIED
+c59874ee-df7c-596e-8689-9f4824bbca95,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Physics,PARTIALLY_VERIFIED
+411f9afe-c008-5bee-8fda-5dec21f93ab6,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Mathematics,PARTIALLY_VERIFIED
+05769c3a-3999-5b63-b9ce-c93282d9bb83,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Statistics,PARTIALLY_VERIFIED
+26bcc059-f85d-5a1e-9357-3fb517fea351,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Digital Science Education,PARTIALLY_VERIFIED
+14ff3281-3f3a-53ef-9273-32532bab41ac,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Teacher Education,PARTIALLY_VERIFIED
+3c0c7b11-2554-5871-81c1-823a173f13c2,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Educational Research & Assessment,PARTIALLY_VERIFIED
+9e1735b2-1577-5a8f-b061-79503120a281,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Special Education,PARTIALLY_VERIFIED
+a9114669-f0af-5fe5-bedb-9aea1c806777,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Psychology,PARTIALLY_VERIFIED
+cd1360d7-cdf5-519e-b911-5101073ecf25,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Public Health,PARTIALLY_VERIFIED
+78a3eccf-48ea-5948-b800-2a87b217f3a7,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Sports Sciences and Physical Education,PARTIALLY_VERIFIED
+d5bb19d3-feed-5ca6-b8a1-5509e1b4ddb6,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Pharmacy,PARTIALLY_VERIFIED
+0846880e-b5c9-5e4d-93bd-feb04be70f9d,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Environmental Sciences,PARTIALLY_VERIFIED
+4aaa76c5-3faa-5526-abf7-e26c3fd55bb3,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Agricultural Sciences,PARTIALLY_VERIFIED
+2835b6f6-48a9-55d9-8267-f33179a48969,43153077-09a5-5b81-a552-ee8e166b6f80,University of Okara,Department of Sustainability,PARTIALLY_VERIFIED
+2c2065af-50d7-5a96-a57a-c5904eb0ba14,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Parasitology,PARTIALLY_VERIFIED
+b254f807-9b85-5018-9ae8-1778821802bf,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Pathology,PARTIALLY_VERIFIED
+29671670-fe93-56ba-8917-d8b2e86dff15,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Veterinary Medicine,PARTIALLY_VERIFIED
+87001f57-5cad-53bd-844f-4a48c595f9bb,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Veterinary Surgery,PARTIALLY_VERIFIED
+d1bd0d6f-d1a8-51e4-a5ea-c37ec96be8d6,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Small Animal Clinical Sciences,PARTIALLY_VERIFIED
+8cf1b467-442f-5915-bf2f-065961d8d2b8,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Theriogenology,PARTIALLY_VERIFIED
+1dc5f659-0d10-583a-924f-3b78855c63ed,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Epidemiology & Public Health,PARTIALLY_VERIFIED
+efbe6bad-92f9-5d11-8584-c58567ee7be6,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Livestock Management,PARTIALLY_VERIFIED
+5b2495fe-b54e-5c18-be41-79ef304c9934,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Poultry Production,PARTIALLY_VERIFIED
+aa3b8ec7-6e1f-518a-980b-bb3d6914d01b,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Animal Nutrition,PARTIALLY_VERIFIED
+eb08c216-9408-513c-816b-58d1929d2428,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Animal Breeding and Genetics,PARTIALLY_VERIFIED
+da2e4479-2d75-560c-acad-580d6eba6bfb,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Dairy Technology,PARTIALLY_VERIFIED
+dc2b4843-3793-5ab5-b541-7d57c83f9c0c,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Meat Science and Technology,PARTIALLY_VERIFIED
+aad31a74-bfc0-5a77-8782-1bfc1c4bb78d,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Leather & Fiber Technology,PARTIALLY_VERIFIED
+f5c3b5f0-e490-51f0-9383-d54a4f26651e,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Fisheries & Aquaculture,PARTIALLY_VERIFIED
+ad84ff74-87cc-579e-b7dc-09a0077fa4a2,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Wildlife & Ecology,PARTIALLY_VERIFIED
+75bd513b-ef5e-5ca7-819e-bb3bad267577,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Department of Biological Sciences,PARTIALLY_VERIFIED
