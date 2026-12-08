@@ -1,0 +1,98 @@
+﻿program_id,institution_id,source_list_no,institution_name,program_name,degree_level,duration,admission_cycle,eligibility,source_status
+b3bc0c22-3eb2-54f9-ae17-1e36369ee9f9,d761f76a-81f7-5b27-9992-5bfb63ae88da,33,National Textile University,BS Textile Engineering,UG,,,,official_page_listing_partial
+6ae42dc7-9b2e-5661-ad80-85c6710903cd,d761f76a-81f7-5b27-9992-5bfb63ae88da,33,National Textile University,BS Polymer Engineering,UG,,,,official_page_listing_partial
+2aafc0eb-4394-525c-b7e2-fa19884946b0,d761f76a-81f7-5b27-9992-5bfb63ae88da,33,National Textile University,BS Computer Science,UG,,,,official_page_listing_partial
+e2f4ed50-e254-5b03-a4d0-7ea6dfcc876f,d761f76a-81f7-5b27-9992-5bfb63ae88da,33,National Textile University,BS Software Engineering,UG,,,,official_page_listing_partial
+130fafe1-85a6-5b1d-a4db-e81a469c42ea,d761f76a-81f7-5b27-9992-5bfb63ae88da,33,National Textile University,BS Artificial Intelligence,UG,,,,official_page_listing_partial
+008216ff-5cf7-5b67-8ed4-203a6fc79b30,d761f76a-81f7-5b27-9992-5bfb63ae88da,33,National Textile University,Bachelor of Fashion Design,UG,,,,official_page_listing_partial
+d57c7182-4684-5712-a89e-c91a00f1c78d,d761f76a-81f7-5b27-9992-5bfb63ae88da,33,National Textile University,Bachelor of Textile Design,UG,,,,official_page_listing_partial
+6a67813a-c58b-5edb-8682-4c790fca25f7,d761f76a-81f7-5b27-9992-5bfb63ae88da,33,National Textile University,BBA,UG,,,,official_page_listing_partial
+d39af8d7-e55c-5be3-a640-9cf55b106ab9,d761f76a-81f7-5b27-9992-5bfb63ae88da,33,National Textile University,MS Textile Engineering,MS,,,,official_page_listing_partial
+255a90dd-a69d-52aa-86c3-eb9d4ec403d2,d761f76a-81f7-5b27-9992-5bfb63ae88da,33,National Textile University,PhD Textile Engineering,PhD,,,,official_page_listing_partial
+e721194a-dce8-5711-9bbd-d9ad3faeab60,115329a8-bcba-5cdc-8396-74b7fa872f0d,34,NFC Institute of Engineering and Technology,BSc Electrical Engineering,UG,,,,official_page_listing_partial
+fafdb993-6c51-5521-bbf0-a8970b1da563,115329a8-bcba-5cdc-8396-74b7fa872f0d,34,NFC Institute of Engineering and Technology,BSc Civil Engineering,UG,,,,official_page_listing_partial
+4a960f7a-159d-5f7c-b237-bc2c6881b248,115329a8-bcba-5cdc-8396-74b7fa872f0d,34,NFC Institute of Engineering and Technology,BSc Chemical Engineering,UG,,,,official_page_listing_partial
+a768c162-5d4a-557e-b81f-831614678a46,115329a8-bcba-5cdc-8396-74b7fa872f0d,34,NFC Institute of Engineering and Technology,BSc Mechanical Engineering,UG,,,,official_page_listing_partial
+1a0a2f6f-380e-5a7d-bdf6-60444180c8eb,115329a8-bcba-5cdc-8396-74b7fa872f0d,34,NFC Institute of Engineering and Technology,BSc Petroleum & Gas Engineering,UG,,,,official_page_listing_partial
+b0e06a0b-a6fd-5158-83e7-f2a022431f01,115329a8-bcba-5cdc-8396-74b7fa872f0d,34,NFC Institute of Engineering and Technology,BSc Computer Engineering,UG,,,,official_page_listing_partial
+55d620a7-1731-5570-9601-1c8cdf6921a3,115329a8-bcba-5cdc-8396-74b7fa872f0d,34,NFC Institute of Engineering and Technology,BS Food Science & Technology,UG,,,,official_page_listing_partial
+eed3c45c-55b9-55ac-98f3-ba900a6bbf0d,115329a8-bcba-5cdc-8396-74b7fa872f0d,34,NFC Institute of Engineering and Technology,B.Architecture,UG,,,,official_page_listing_partial
+09c49e78-9187-5388-8a56-35ec32e10799,115329a8-bcba-5cdc-8396-74b7fa872f0d,34,NFC Institute of Engineering and Technology,BS Computer Science,UG,,,,official_page_listing_partial
+63cbf3e3-76c3-558e-9fc7-3c02351749c3,115329a8-bcba-5cdc-8396-74b7fa872f0d,34,NFC Institute of Engineering and Technology,BS Artificial Intelligence,UG,,,,official_page_listing_partial
+ef1a5e73-8a28-52e5-bbc5-2a81118ce987,115329a8-bcba-5cdc-8396-74b7fa872f0d,34,NFC Institute of Engineering and Technology,BBA,UG,,,,official_page_listing_partial
+e86c6201-3efc-5c91-afa9-21ac5d58338e,115329a8-bcba-5cdc-8396-74b7fa872f0d,34,NFC Institute of Engineering and Technology,BS Accounting & Finance,UG,,,,official_page_listing_partial
+a869863b-0d7b-56ff-9a1f-8d0345da7b11,1f344b4c-2431-5895-85e8-005c4bd3ac16,36,Muhammad Nawaz Sharif University of Engineering and Technology,Bachelor of Engineering Technology (Civil),UG,,,,official_page_listing_partial
+ada2f4ed-49c8-5ed2-b45b-2ae48d315157,1f344b4c-2431-5895-85e8-005c4bd3ac16,36,Muhammad Nawaz Sharif University of Engineering and Technology,Bachelor of Engineering Technology (Mechanical),UG,,,,official_page_listing_partial
+803b1915-7533-5b6c-8668-aa42ce236660,1f344b4c-2431-5895-85e8-005c4bd3ac16,36,Muhammad Nawaz Sharif University of Engineering and Technology,BS Computer Science,UG,,,,official_page_listing_partial
+845c5aa5-237f-5e74-97d5-c5c3b1772621,1f344b4c-2431-5895-85e8-005c4bd3ac16,36,Muhammad Nawaz Sharif University of Engineering and Technology,BS Artificial Intelligence,UG,,,,official_page_listing_partial
+9cffa0a0-92b6-5143-a0a5-6a7cdbf4d50d,1f344b4c-2431-5895-85e8-005c4bd3ac16,36,Muhammad Nawaz Sharif University of Engineering and Technology,BS Cyber Security,UG,,,,official_page_listing_partial
+2ed2ffbf-bbf8-5253-a60e-ce6327648f11,1f344b4c-2431-5895-85e8-005c4bd3ac16,36,Muhammad Nawaz Sharif University of Engineering and Technology,BS Data Science,UG,,,,official_page_listing_partial
+9b71eb14-ab61-5bd5-88ab-786f4e8f51f6,1f344b4c-2431-5895-85e8-005c4bd3ac16,36,Muhammad Nawaz Sharif University of Engineering and Technology,BBA (Hons),UG,,,,official_page_listing_partial
+3924ae1c-82f1-5b66-abf3-2f1e649f20f7,1f344b4c-2431-5895-85e8-005c4bd3ac16,36,Muhammad Nawaz Sharif University of Engineering and Technology,BS Chemistry,UG,,,,official_page_listing_partial
+588328f5-5a6b-5694-8112-f43473583134,1f344b4c-2431-5895-85e8-005c4bd3ac16,36,Muhammad Nawaz Sharif University of Engineering and Technology,MS Computer Science,MS,,,,official_page_listing_partial
+c2f22242-8d9e-5bb4-9c45-2ead93033aeb,fb0b8992-da91-54d8-b345-19907002476e,37,Khwaja Fareed University of Engineering and Information Technology,BS Accounting and Finance,UG,,,,official_page_listing_partial
+1e3916f4-bc15-5efd-a56b-6411c14ceca3,fb0b8992-da91-54d8-b345-19907002476e,37,Khwaja Fareed University of Engineering and Information Technology,BS Economics,UG,,,,official_page_listing_partial
+6c870eb2-7f06-5e86-b6fb-fafb0d82077a,fb0b8992-da91-54d8-b345-19907002476e,37,Khwaja Fareed University of Engineering and Information Technology,MS Accounting and Finance,MS,,,,official_page_listing_partial
+4599bd6d-ab8a-59ca-b114-d5c921e35bcc,30b06caa-7041-503b-a06f-8c28ef628722,38,University of Wah,BS Computer Engineering,UG,,,,official_page_listing_partial
+61c6235e-8425-590e-942a-0ee524e45796,30b06caa-7041-503b-a06f-8c28ef628722,38,University of Wah,BS Software Engineering,UG,,,,official_page_listing_partial
+87af5ba0-0e2f-533a-a5e3-eb6110600265,30b06caa-7041-503b-a06f-8c28ef628722,38,University of Wah,BSc Chemical Engineering,UG,,,,official_page_listing_partial
+bd7e4289-e4a6-5e10-a164-ef3f354ff7a4,30b06caa-7041-503b-a06f-8c28ef628722,38,University of Wah,BSc Civil Engineering,UG,,,,official_page_listing_partial
+857a55bb-e0e2-5d44-8738-26cd021118f8,30b06caa-7041-503b-a06f-8c28ef628722,38,University of Wah,BSc Mechanical Engineering,UG,,,,official_page_listing_partial
+e44a532a-822f-560c-b066-a2ce18bd126c,30b06caa-7041-503b-a06f-8c28ef628722,38,University of Wah,MS Chemical Engineering,MS,,,,official_page_listing_partial
+1fb75134-1593-561a-a09d-582f37a13071,c09f87a7-082e-5f44-aa81-f6d522481c83,39,HITEC University,Electrical Engineering,UG,,,,official_page_listing_partial
+48851cd6-3af8-5f35-9117-5e4258391912,c09f87a7-082e-5f44-aa81-f6d522481c83,39,HITEC University,Mechanical Engineering,UG,,,,official_page_listing_partial
+a06f5d66-bba1-5a64-9a87-faf03a2b65e6,c09f87a7-082e-5f44-aa81-f6d522481c83,39,HITEC University,Civil Engineering,UG,,,,official_page_listing_partial
+6fee9671-6848-527c-9bbc-cc941bdc361e,c09f87a7-082e-5f44-aa81-f6d522481c83,39,HITEC University,BS Computer Science,UG,,,,official_page_listing_partial
+f149fd7b-80fc-58df-b8a2-be018db34483,c09f87a7-082e-5f44-aa81-f6d522481c83,39,HITEC University,BS Artificial Intelligence,UG,,,,official_page_listing_partial
+38c060fc-801b-54bb-898c-5ea3a2834d73,c09f87a7-082e-5f44-aa81-f6d522481c83,39,HITEC University,BS Robotics & Automation,UG,,,,official_page_listing_partial
+579a84a0-35bc-541f-b91a-1264f42ba9db,3d26a8bc-9362-5d2f-8a80-c970bffd8c5f,40,University of Central Punjab,BBA (Hons),UG,,,,official_page_listing_partial
+461b17b9-6cbb-5490-aad3-fd265d0c9385,3d26a8bc-9362-5d2f-8a80-c970bffd8c5f,40,University of Central Punjab,BS Accounting & Finance,UG,,,,official_page_listing_partial
+6cc2e32d-5593-5eed-97ee-4e6aa0c4d7d7,3d26a8bc-9362-5d2f-8a80-c970bffd8c5f,40,University of Central Punjab,BS Business Analytics,UG,,,,official_page_listing_partial
+f503d17f-f5fd-597a-bc74-063d7d23efda,3d26a8bc-9362-5d2f-8a80-c970bffd8c5f,40,University of Central Punjab,BS Psychology,UG,,,,official_page_listing_partial
+233ad0a0-d569-5994-b3aa-9c26bb1d9612,3d26a8bc-9362-5d2f-8a80-c970bffd8c5f,40,University of Central Punjab,BS Computer Science,UG,,,,official_page_listing_partial
+165c9d2d-188f-5d03-8e1a-1beef6446afc,3d26a8bc-9362-5d2f-8a80-c970bffd8c5f,40,University of Central Punjab,BS Artificial Intelligence,UG,,,,official_page_listing_partial
+60913b1c-e033-5a6a-ae5d-eaba6db97404,46fce1d8-255b-5179-8167-f8fa63dfe121,41,University of Lahore,MBBS,UG,,,,official_page_listing_partial
+c29836c3-d4ee-50a8-a72f-00f57458376e,46fce1d8-255b-5179-8167-f8fa63dfe121,41,University of Lahore,BDS,UG,,,,official_page_listing_partial
+0f07714c-f8db-5fb8-b07a-f1e1e51fa7f1,46fce1d8-255b-5179-8167-f8fa63dfe121,41,University of Lahore,BS Computer Science & IT,UG,,,,official_page_listing_partial
+9d705977-7178-5fdd-8eb3-cb2cad24198c,46fce1d8-255b-5179-8167-f8fa63dfe121,41,University of Lahore,BS Software Engineering,UG,,,,official_page_listing_partial
+61db5ad8-87f9-53c0-b0ef-0e98fa4290e1,22f2a701-f437-526a-89a2-ca6595eadff5,42,University of Management and Technology,Associate Degree Programmes,ADP,,,,official_page_listing_partial
+284485a0-9ba9-5d3e-b30f-687c97a0aff9,22f2a701-f437-526a-89a2-ca6595eadff5,42,University of Management and Technology,Undergraduate Programmes,UG,,,,official_page_listing_partial
+f00c2560-25e8-5c97-92fc-a0c85b3990d0,22f2a701-f437-526a-89a2-ca6595eadff5,42,University of Management and Technology,Graduate Programmes,Graduate,,,,official_page_listing_partial
+f4bf944c-9e88-5b7d-a8d0-cb2edeb93cc3,22f2a701-f437-526a-89a2-ca6595eadff5,42,University of Management and Technology,PhD Programmes,PhD,,,,official_page_listing_partial
+57e179cb-a1f0-5088-ad5c-9d7626d1b27a,b25c3853-1517-5025-82c2-a65a492c0167,43,Superior University,BBA (Hons),UG,,,,official_page_listing_partial
+57ac645d-9e84-5254-9abe-63c0735fc25d,b25c3853-1517-5025-82c2-a65a492c0167,43,Superior University,BS Aviation Management,UG,,,,official_page_listing_partial
+b3b07014-1aa6-5278-a255-9696b6acd89f,b25c3853-1517-5025-82c2-a65a492c0167,43,Superior University,BS Digital Marketing,UG,,,,official_page_listing_partial
+603a2f0e-88ba-58a2-bc04-c846ef90f62f,b25c3853-1517-5025-82c2-a65a492c0167,43,Superior University,BS Computer Science,UG,,,,official_page_listing_partial
+918f7b1b-bf2b-5757-8d8f-64101c930830,3de3d26d-6e5e-5332-ab5e-130f31d566cb,50,Minhaj University Lahore,ADP Information System & Technology Management,ADP,,,,official_page_listing_partial
+993f49cd-c46f-58a0-aa16-a298df1a4536,3de3d26d-6e5e-5332-ab5e-130f31d566cb,50,Minhaj University Lahore,Associate Degree in Artificial Intelligence,ADP,,,,official_page_listing_partial
+5135991b-118d-536b-bd83-196cb4919e80,3de3d26d-6e5e-5332-ab5e-130f31d566cb,50,Minhaj University Lahore,Associate Degree in Accounting and Finance,ADP,,,,official_page_listing_partial
+bd490201-db91-559d-b28c-1da251fed56b,6fb8340a-7d46-5d8e-af78-ff7a0bb01f26,54,Quaid-i-Azam University,MPhil programmes,MPhil,,,,official_page_listing_partial
+00ae7688-3f25-5ffe-9485-d6dcd2a2da94,6fb8340a-7d46-5d8e-af78-ff7a0bb01f26,54,Quaid-i-Azam University,PhD programmes,PhD,,,,official_page_listing_partial
+725b0e4f-8b19-55b2-a783-532ca3174711,a819bd03-3673-5a70-aea7-3de98bab2677,55,National University of Sciences and Technology,Undergraduate programmes (40+),UG,,,,official_page_listing_partial
+eb510d1a-5e83-570d-ab39-a5f0391f253e,a819bd03-3673-5a70-aea7-3de98bab2677,55,National University of Sciences and Technology,Master's programmes (60+ streams),MS,,,,official_page_listing_partial
+556670e1-fb4f-5830-8e0e-8c0c065450d4,a819bd03-3673-5a70-aea7-3de98bab2677,55,National University of Sciences and Technology,PhD programmes,PhD,,,,official_page_listing_partial
+3e14d668-163d-5a4a-b82d-ffe3d791aeab,a1046ec0-910f-5c31-aa66-4b0a89c00e20,57,Air University,BS Computer Science,UG,,,,official_page_listing_partial
+1997fe89-a544-5170-8d52-8f71bfeb45c7,a1046ec0-910f-5c31-aa66-4b0a89c00e20,57,Air University,BS Artificial Intelligence,UG,,,,official_page_listing_partial
+48f5af6d-e09c-513c-a380-88d274ccd134,a1046ec0-910f-5c31-aa66-4b0a89c00e20,57,Air University,BS Data Science,UG,,,,official_page_listing_partial
+17816e65-7db0-5859-ae24-7b6fe680f409,a1046ec0-910f-5c31-aa66-4b0a89c00e20,57,Air University,BBA,UG,,,,official_page_listing_partial
+6472f5a3-a7aa-5290-b0ee-1707e1c3fe55,812d107a-fee9-5e20-b067-f83c013bac3d,59,International Islamic University Islamabad,BS Computer Science,UG,,,,official_page_listing_partial
+8cccbec5-c4b6-528c-b8ab-087f44e55e92,812d107a-fee9-5e20-b067-f83c013bac3d,59,International Islamic University Islamabad,BS Software Engineering,UG,,,,official_page_listing_partial
+c6f8d7a8-3f7d-5ae9-8edb-135141a5eeac,812d107a-fee9-5e20-b067-f83c013bac3d,59,International Islamic University Islamabad,BS Electrical Engineering,UG,,,,official_page_listing_partial
+6624b0cd-0082-5001-8454-c1bd4bcd4335,2b6a5d09-a5de-51ee-b12f-06c303e08db6,60,Allama Iqbal Open University,Matric / FA / Associate Degree / B.Ed / BS / MS / MPhil / PhD,Multiple,,,,official_page_listing_partial
+09dd2493-cd27-5509-8586-6c7fd0a91899,2121da69-8118-5503-8810-801f15b68344,61,Virtual University of Pakistan,BS programmes,UG,,,,official_page_listing_partial
+eccb9a76-6f24-5777-bedd-ea834f52c6e2,2121da69-8118-5503-8810-801f15b68344,61,Virtual University of Pakistan,MS programmes,MS,,,,official_page_listing_partial
+2cfba7d2-605a-5920-bfb2-79b75431840f,dbf8efdd-be22-50ac-adcf-bf5397d1d662,62,National University of Modern Languages,BS programmes,UG,,,,official_page_listing_partial
+b48475af-fd2d-5740-88de-50dd262c166c,7c7b2ada-2588-5109-ba67-8744ba0e1566,63,Pakistan Institute of Engineering and Applied Sciences,BS Electrical Engineering,UG,,,,official_page_listing_partial
+5004aafd-9795-581a-a62b-d7bc750783fa,7c7b2ada-2588-5109-ba67-8744ba0e1566,63,Pakistan Institute of Engineering and Applied Sciences,BS Computer & Information Sciences,UG,,,,official_page_listing_partial
+5b235859-7b4d-56b4-89b5-57679d896506,73d1e945-1a25-549f-b582-1cba16a4bb0e,64,Institute of Space Technology,BS Aerospace Engineering,UG,,,,official_page_listing_partial
+4192328c-a7aa-5d21-97fc-66462a43c08d,73d1e945-1a25-549f-b582-1cba16a4bb0e,64,Institute of Space Technology,BS Electrical Engineering,UG,,,,official_page_listing_partial
+49133f97-cbc6-5d6e-89f9-bbd3b4f88d69,73d1e945-1a25-549f-b582-1cba16a4bb0e,64,Institute of Space Technology,BS Avionics Engineering,UG,,,,official_page_listing_partial
+60d48915-3154-5aa9-9915-dd32e39b085a,ef979b4e-7a62-5062-9caf-dba07b57225b,66,National University of Medical Sciences,MBBS / BDS,UG,,,,official_page_listing_partial
+1961315d-b97d-54f6-93bc-44fb5ae8c373,ef979b4e-7a62-5062-9caf-dba07b57225b,66,National University of Medical Sciences,BS Nursing,UG,,,,official_page_listing_partial
+29f35555-8798-555f-9d17-fbb124817877,2600c82f-7203-5bb0-a266-7b8dbb03ce9a,67,Pakistan Institute of Development Economics,PhD Economics,PhD,,,,official_page_listing_partial
+57811258-3ba0-574e-b136-0ab9aca9bb90,2600c82f-7203-5bb0-a266-7b8dbb03ce9a,67,Pakistan Institute of Development Economics,MPhil Economics,MPhil,,,,official_page_listing_partial
+d0771431-5b52-5a27-8ff6-90fa1e7465d3,e126fa7d-20e1-5f60-8edd-3c5d31527ae3,68,National Defence University,BS Government and Public Policy,UG,,,,official_page_listing_partial
+95dd63ab-18c6-56e7-9ad9-d246f962f9e3,e126fa7d-20e1-5f60-8edd-3c5d31527ae3,68,National Defence University,MS International Relations,MS,,,,official_page_listing_partial
+6ebd97ea-b7a9-5835-8144-d71deb876baf,d9546bc3-4455-576d-af35-443985f11edb,69,Capital University of Science and Technology,BS Electrical Engineering,UG,,,,official_page_listing_partial
+bf4d6e44-a4a8-57e1-b101-7f8a65480503,d9546bc3-4455-576d-af35-443985f11edb,69,Capital University of Science and Technology,BS Cyber Security,UG,,,,official_page_listing_partial
+305fea7a-9fdb-52d0-aebc-fd8cb857640d,d9546bc3-4455-576d-af35-443985f11edb,69,Capital University of Science and Technology,LLB,UG,,,,official_page_listing_partial
