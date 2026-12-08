@@ -1,0 +1,194 @@
+[
+ {
+  "version": "0001",
+  "name": "0001_core"
+ },
+ {
+  "version": "0002",
+  "name": "0002_live_classes"
+ },
+ {
+  "version": "0003",
+  "name": "0003_chat"
+ },
+ {
+  "version": "0004",
+  "name": "0004_credits"
+ },
+ {
+  "version": "0005",
+  "name": "0005_management"
+ },
+ {
+  "version": "0006",
+  "name": "0006_attendance_import_directory_hardening"
+ },
+ {
+  "version": "0007",
+  "name": "0007_learning_and_events"
+ },
+ {
+  "version": "0008",
+  "name": "0008_mentorship_programmes_volunteers"
+ },
+ {
+  "version": "0009",
+  "name": "0009_lms"
+ },
+ {
+  "version": "0010",
+  "name": "0010_subscriptions"
+ },
+ {
+  "version": "0011",
+  "name": "0011_dfap"
+ },
+ {
+  "version": "0012",
+  "name": "0012_seo"
+ },
+ {
+  "version": "0013",
+  "name": "0013_inbox_blog_analytics"
+ },
+ {
+  "version": "0014",
+  "name": "0014_donations"
+ },
+ {
+  "version": "0015",
+  "name": "0015_assistant"
+ },
+ {
+  "version": "0016",
+  "name": "0016_universities"
+ },
+ {
+  "version": "0017",
+  "name": "0017_public_stats"
+ },
+ {
+  "version": "0018",
+  "name": "0018_public_mentors"
+ },
+ {
+  "version": "0019",
+  "name": "0019_vault_accounts"
+ },
+ {
+  "version": "0020",
+  "name": "0020_content_population"
+ },
+ {
+  "version": "0021",
+  "name": "0021_brand_media"
+ },
+ {
+  "version": "0022",
+  "name": "0022_admin_control"
+ },
+ {
+  "version": "0023",
+  "name": "0023_db_workspace"
+ },
+ {
+  "version": "0024",
+  "name": "0024_programs_resources"
+ },
+ {
+  "version": "0025",
+  "name": "0025_public_universities"
+ },
+ {
+  "version": "0026",
+  "name": "0026_public_scholarships_home"
+ },
+ {
+  "version": "0027",
+  "name": "0027_auth_hardening"
+ },
+ {
+  "version": "0028",
+  "name": "0028_opportunities_import"
+ },
+ {
+  "version": "0029",
+  "name": "0029_seo_complete"
+ },
+ {
+  "version": "0030",
+  "name": "0030_seo_social_profiles"
+ },
+ {
+  "version": "0031",
+  "name": "0031_payment_receipts"
+ },
+ {
+  "version": "0032",
+  "name": "0032_staff_security"
+ },
+ {
+  "version": "0033",
+  "name": "0033_team"
+ },
+ {
+  "version": "0034",
+  "name": "0034_live_meeting_links"
+ },
+ {
+  "version": "0035",
+  "name": "0035_profiles_advanced"
+ },
+ {
+  "version": "0036",
+  "name": "0036_account_registry"
+ },
+ {
+  "version": "0037",
+  "name": "0037_team_account_link"
+ },
+ {
+  "version": "0038",
+  "name": "0038_mentor_directory_photos"
+ },
+ {
+  "version": "0039",
+  "name": "0039_extra_roles"
+ },
+ {
+  "version": "0040",
+  "name": "0040_team_enhancements"
+ },
+ {
+  "version": "0041",
+  "name": "0041_admin_attention"
+ },
+ {
+  "version": "0042",
+  "name": "0042_direct_account_creation"
+ },
+ {
+  "version": "0043",
+  "name": "0043_team_profile_requests"
+ },
+ {
+  "version": "0044",
+  "name": "0044_team_profile_prefill"
+ },
+ {
+  "version": "0045",
+  "name": "0045_team_profile_all_roles"
+ },
+ {
+  "version": "0046",
+  "name": "0046_animation_center"
+ },
+ {
+  "version": "0047",
+  "name": "0047_public_event_registration"
+ },
+ {
+  "version": "0048",
+  "name": "0048_seed_beyond_the_classroom"
+ }
+]

@@ -1,0 +1,278 @@
+{
+  "/": {
+    "title": "DAIRA: universities, scholarships and mentors for students in Pakistan",
+    "description": "Discover universities, find scholarships, meet mentors and explore guidance in one place. DAIRA: Connecting Potential. Creating Possibilities.",
+    "h1": "Your Potential Deserves an Opportunity.",
+    "lead": "From choosing the right university to discovering scholarships, receiving guidance and connecting with mentors, DAIRA brings the opportunities that shape your future into one place.",
+    "sections": [
+      {
+        "h2": "Everything you need to move forward",
+        "bullets": [
+          "Universities: admission links, entry tests, deadlines and programmes for each university.",
+          "Scholarships: funding opportunities with the source and status shown for each.",
+          "University Matcher: turn your interests into a shortlist (free account).",
+          "Financial assistance: explore support if cost is a barrier (free account).",
+          "Mentors: guidance from people reviewed by DAIRA.",
+          "Resources and articles: preparation material, guides and the DAIRA journal."
+        ]
+      },
+      {
+        "h2": "How DAIRA works",
+        "bullets": [
+          "Discover universities, scholarships and resources.",
+          "Understand eligibility, requirements and guidance.",
+          "Connect with mentors.",
+          "Move forward with more informed decisions."
+        ]
+      },
+      {
+        "h2": "Free to start",
+        "body": [
+          "Creating an account is free, and DAIRA Free includes real learning and community access. Paid memberships add higher limits and extra services. They are optional, and financial assistance is available based on need."
+        ]
+      },
+      {
+        "h2": "Built with care for young people",
+        "body": [
+          "Accounts for people under 18 have extra safeguards, there is no private one-to-one chat, and meeting links are shared only with the people who should have them. DAIRA does not guarantee admission, scholarships or outcomes."
+        ]
+      }
+    ]
+  },
+  "/about": {
+    "title": "About DAIRA",
+    "description": "DAIRA is a platform for youth opportunity: scholarships, mentoring, learning and community, with safeguards for young people and open, fair access.",
+    "h1": "About DAIRA",
+    "lead": "DAIRA exists to connect young people with the opportunities, guidance and community that help them move forward.",
+    "sections": [
+      {
+        "h2": "Our approach",
+        "bullets": [
+          "Access should not depend on income, so the free plan is meaningful and financial assistance exists.",
+          "Guidance should be trustworthy, so every mentor is reviewed by DAIRA before they appear.",
+          "People come first: personal information is kept private and is never sold.",
+          "We are honest about what we offer. DAIRA is not a bank, not a tuition fund and does not replace professional counselling."
+        ]
+      },
+      {
+        "h2": "Who runs DAIRA",
+        "body": [
+          "DAIRA is run by its administrators, coordinators and volunteers. Anyone can see the contributors who built the platform in the credits, once they have been added."
+        ]
+      }
+    ]
+  },
+  "/for-students": {
+    "title": "DAIRA for students",
+    "description": "Explore scholarships and programmes, learn with courses, meet mentors and get help with membership costs. Start free on DAIRA.",
+    "h1": "For students",
+    "lead": "Start free, learn at your own pace, and get help when you need it.",
+    "sections": [
+      {
+        "h2": "Learn and prepare",
+        "body": [
+          "Courses combine lessons, quizzes and assignments. When you finish a course you receive a certificate with a number that anyone can check on DAIRA."
+        ]
+      },
+      {
+        "h2": "Find your next step",
+        "body": [
+          "Browse opportunities and save the ones you care about. Your dashboard shows upcoming deadlines, your applications and recommended next steps in one place."
+        ]
+      },
+      {
+        "h2": "Get guidance",
+        "body": [
+          "Book a session with a mentor, set goals and review how it went. Mentors are reviewed by DAIRA first."
+        ]
+      },
+      {
+        "h2": "Help with cost",
+        "body": [
+          "The DAIRA Financial Assistance Program offers need-based discounts or sponsored memberships. A person reviews every application, and you can appeal a decision."
+        ]
+      }
+    ]
+  },
+  "/for-mentors": {
+    "title": "Become a DAIRA mentor",
+    "description": "Share your experience with students. Apply to become a DAIRA mentor, set your availability and offer sessions after a review by the DAIRA team.",
+    "h1": "For mentors",
+    "lead": "Share what you have learned with students who are one step behind you.",
+    "sections": [
+      {
+        "h2": "How it works",
+        "bullets": [
+          "Create an account and apply to become a mentor.",
+          "The DAIRA team reviews your application and credentials.",
+          "Once approved you set your services and availability and students can book you.",
+          "Safeguarding rules protect both mentors and students."
+        ]
+      },
+      {
+        "h2": "Teach a course",
+        "body": [
+          "Approved mentors can also build courses, which are reviewed before they are published."
+        ]
+      }
+    ]
+  },
+  "/privacy": {
+    "title": "Privacy at DAIRA",
+    "description": "How DAIRA handles personal information: what we collect, who can see it, how financial assistance information and minors are protected, what the assistant receives, and your choices.",
+    "h1": "Privacy at DAIRA",
+    "lead": "This is a plain-language draft written from how the platform actually works. It has not been reviewed by a lawyer. Your organisation must have it reviewed, and must settle the points marked in docs/LEGAL_DECISIONS.md, before launch.",
+    "sections": [
+      {
+        "h2": "What we collect",
+        "bullets": [
+          "Details you give when you register and complete your profile.",
+          "Your activity in DAIRA, such as courses, bookings, messages and applications.",
+          "If you apply for financial assistance, the household information and documents you choose to provide.",
+          "Contact and donation forms you submit. To limit spam we keep a one-way scrambled form of your address, not the address itself, for a short time."
+        ]
+      },
+      {
+        "h2": "Who can see it",
+        "bullets": [
+          "Other members see only your name, photo and role in the member directory.",
+          "Financial assistance applications are visible only to you and the small number of staff assigned to review them. Documents are stored privately.",
+          "Meeting links are shown only to people who are entitled to join.",
+          "Messages can be seen by the people in that room or support conversation and by moderators when a report is made.",
+          "Administrative actions, such as role changes, are written to an audit log that cannot be edited."
+        ]
+      },
+      {
+        "h2": "Young people",
+        "body": [
+          "Accounts for people under 18 have extra protections. DAIRA has no private one-to-one chat: conversations happen in group rooms or with DAIRA staff. Under-18 accounts cannot book a mentor directly (a programme coordinator arranges it), and a parent or guardian must be named on financial assistance applications. We keep the least information needed."
+        ]
+      },
+      {
+        "h2": "The assistant",
+        "body": [
+          "When you use the assistant, the text of your conversation is sent to an outside AI provider to produce a reply. Do not type passwords, ID numbers or other sensitive details into it."
+        ]
+      },
+      {
+        "h2": "Who we share it with",
+        "body": [
+          "We do not sell personal information. DAIRA uses hosting and database providers to run the service, an email provider to send account emails, and the AI provider described above. We may share information if the law requires it or to protect someone's safety."
+        ]
+      },
+      {
+        "h2": "Your choices",
+        "body": [
+          "You can edit your profile at any time. To ask what we hold, to correct it, or to ask for your account and information to be closed or deleted, contact the DAIRA team on the Contact page. Deletion is handled by a person, not by a button in the app, and some records, such as the audit log, may need to be kept."
+        ]
+      }
+    ]
+  },
+  "/contact": {
+    "title": "Contact DAIRA",
+    "description": "Send a message to the DAIRA team: questions for students, mentors, partners and press, technical problems and safeguarding concerns.",
+    "h1": "Contact DAIRA",
+    "lead": "Questions, ideas, partnerships or a problem to report? Send us a message and a person on the team will reply by email.",
+    "sections": []
+  },
+  "/support": {
+    "title": "Support DAIRA",
+    "description": "Help young people access scholarships, mentors and learning. Donate to DAIRA's financial assistance fund by bank transfer and receive a receipt.",
+    "h1": "Support DAIRA",
+    "lead": "Your donation helps students who cannot afford a membership. Donations are recorded by hand: you pay through your own bank, tell us the transaction number, and our team confirms the money arrived before issuing a receipt.",
+    "sections": [
+      {
+        "h2": "Where the money goes",
+        "body": [
+          "Donations can be added to DAIRA's financial assistance fund. Only money that has actually arrived and been verified is counted, and the team reports how much of each fund has been used."
+        ]
+      }
+    ]
+  },
+  "/mentors": {
+    "title": "Our mentors — DAIRA",
+    "description": "Meet the mentors who guide DAIRA students on scholarships, university applications, courses and careers.",
+    "h1": "Meet our mentors",
+    "lead": "Every mentor on DAIRA is reviewed before they are listed. Read about their experience, then create a free account to book a session.",
+    "sections": []
+  },
+  "/terms": {
+    "title": "Terms of use",
+    "description": "The rules for using DAIRA: accounts, memberships, mentoring, financial assistance, donations, conduct and how to contact us.",
+    "h1": "Terms of use",
+    "lead": "This is a plain-language draft written from how the platform actually works. It has not been reviewed by a lawyer. Your organisation must have it reviewed, and must settle the points marked in docs/LEGAL_DECISIONS.md, before launch.",
+    "sections": [
+      {
+        "h2": "Using DAIRA",
+        "body": [
+          "DAIRA helps young people find scholarships, learn, meet reviewed mentors and apply for support. By creating an account you agree to these terms and the community conduct policy. If you are under 18, extra safeguards apply to your account, and you should use DAIRA with the knowledge of a parent or guardian."
+        ]
+      },
+      {
+        "h2": "Your account",
+        "bullets": [
+          "Give accurate information and keep your password private.",
+          "One person, one account. Do not share your sign-in.",
+          "You can ask the DAIRA team to close your account using the contact details on the Contact page."
+        ]
+      },
+      {
+        "h2": "Conduct",
+        "body": [
+          "Be respectful. Do not harass, impersonate, spam, or share harmful, unlawful or sexual content. Messages and posts can be reviewed by moderators, and DAIRA staff may remove content or suspend accounts that break these rules. Reports can be made from inside the app."
+        ]
+      },
+      {
+        "h2": "Mentors and guidance",
+        "body": [
+          "Mentors are volunteers or approved members reviewed by the DAIRA team. Mentoring is general guidance, not legal, medical, immigration, financial or counselling advice. Nobody on DAIRA offers clinical counselling. DAIRA does not guarantee any admission, scholarship, job or outcome."
+        ]
+      },
+      {
+        "h2": "University, scholarship and opportunity information",
+        "body": [
+          "We try to show accurate information and link to official sources. Deadlines, fees and requirements change, so always confirm with the university or scholarship provider before you apply or pay anything."
+        ]
+      },
+      {
+        "h2": "The assistant",
+        "body": [
+          "The in-app assistant is an automated tool. It can be wrong and does not replace a mentor or official sources. See the privacy page for what is sent to it."
+        ]
+      },
+      {
+        "h2": "Memberships, payments and refunds",
+        "bullets": [
+          "Creating an account is free. Paid memberships are optional.",
+          "Payments are made through your own bank and are confirmed by a person on the DAIRA team before a membership starts. DAIRA does not store your card or bank details.",
+          "How refunds work for a membership you cancel is a decision for the organisation. Ask the team before you pay if you need to know."
+        ]
+      },
+      {
+        "h2": "Financial assistance and donations",
+        "body": [
+          "Financial assistance is need-based. A person reviews every application, and you can appeal a decision. Providing false information can lead to the application being refused or the assistance withdrawn. Donations are confirmed by hand before a receipt is issued and are used for the purposes the team publishes."
+        ]
+      },
+      {
+        "h2": "Certificates",
+        "body": [
+          "Certificates carry a code that anyone can check on the Verify a certificate page. DAIRA may withdraw a certificate that was issued in error or obtained by cheating."
+        ]
+      },
+      {
+        "h2": "Changes and contact",
+        "body": [
+          "We may update these terms. Significant changes will be shown in the app. Questions can be sent through the Contact page."
+        ]
+      }
+    ]
+  },
+  "/our-team": {
+    "title": "Our team — The people behind DAIRA",
+    "description": "Meet the founders, leaders and volunteers working together to connect students in Pakistan with opportunities.",
+    "h1": "The People Behind DAIRA",
+    "lead": "Every opportunity begins with people who believe in creating possibilities. Meet the individuals working together to make DAIRA's vision a reality.",
+    "sections": []
+  }
+}
