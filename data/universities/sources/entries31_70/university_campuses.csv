@@ -1,0 +1,38 @@
+﻿campus_id,institution_id,source_list_no,institution_name,campus_name,city_or_area,record_type,evidence_status
+20dab05c-0bb8-5281-a442-df2245d2436e,f727e4f5-0d24-5e91-9af9-d6a31fec8ee8,32,Pir Mehr Ali Shah Arid Agriculture University,Main Campus,Rawalpindi,campus,provisional location seed; verify official campus classification
+e2cdbf77-da2c-55a6-8dcd-5653d5d2bb9a,f727e4f5-0d24-5e91-9af9-d6a31fec8ee8,32,Pir Mehr Ali Shah Arid Agriculture University,Attock Sub-Campus,Attock,sub-campus,provisional location seed; verify official campus classification
+c31b1c9c-b1f3-5c38-a9d8-017c025226a2,f727e4f5-0d24-5e91-9af9-d6a31fec8ee8,32,Pir Mehr Ali Shah Arid Agriculture University,Khushab Sub-Campus,Khushab,sub-campus,provisional location seed; verify official campus classification
+d02334a6-bd32-5f0b-86cf-00789a3ad315,fb0b8992-da91-54d8-b345-19907002476e,37,Khwaja Fareed University of Engineering and Information Technology,Main Campus,Rahim Yar Khan,campus,provisional location seed; verify official campus classification
+9fa064ea-e20c-589b-877e-67411de079f6,30b06caa-7041-503b-a06f-8c28ef628722,38,University of Wah,Main Campus,Wah Cantt,campus,provisional location seed; verify official campus classification
+46ddacf4-35fc-5cda-80d3-14f8b01b39e5,c09f87a7-082e-5f44-aa81-f6d522481c83,39,HITEC University,Main Campus,Taxila,campus,provisional location seed; verify official campus classification
+68ed8787-2d68-5902-8e59-75c5a0799b1b,3d26a8bc-9362-5d2f-8a80-c970bffd8c5f,40,University of Central Punjab,Main Campus,Lahore,campus,provisional location seed; verify official campus classification
+ea78e13c-9ab7-5c21-bb05-905e7ec9180c,46fce1d8-255b-5179-8167-f8fa63dfe121,41,University of Lahore,Main Campus,Lahore,campus,provisional location seed; verify official campus classification
+191f8eaa-5902-533b-b92f-e0148210d8c3,22f2a701-f437-526a-89a2-ca6595eadff5,42,University of Management and Technology,Main Campus,Lahore,campus,provisional location seed; verify official campus classification
+004882b0-819e-5016-a5e7-5aec7fa0b9a9,b25c3853-1517-5025-82c2-a65a492c0167,43,Superior University,Main Campus,Lahore,campus,provisional location seed; verify official campus classification
+13f964be-d272-5490-9991-e789bcd7293e,fa1864af-e17b-5b3e-ac13-ae0863e87cd6,44,Forman Christian College,Main Campus,Lahore,campus,provisional location seed; verify official campus classification
+78f23682-a823-5bb7-becb-eb217599e60d,06feabb5-b847-53d6-bd51-22114dd75399,45,Beaconhouse National University,Main Campus,Lahore,campus,provisional location seed; verify official campus classification
+2b749113-8878-52ed-957f-5d852f615a9e,0bcb5468-b6fb-5ab6-9fe5-1532a874ebab,46,GIFT University,Main Campus,Gujranwala,campus,provisional location seed; verify official campus classification
+c653c670-1d5a-554c-b852-a15588c43f81,0359b948-a9ba-50ba-8a5a-619fece14aa0,47,Lahore School of Economics,Main Campus,Lahore,campus,provisional location seed; verify official campus classification
+d7125c42-c8f5-553f-8070-d0e1fc2a2a4f,e709711d-bde5-5e86-97ef-7d2ee7d8759b,48,Kinnaird College for Women,Main Campus,Lahore,campus,provisional location seed; verify official campus classification
+b956f0c3-b3b3-5da1-a2da-013fb532e03a,3fb7a8d5-bd22-5f97-bb1a-d696480e5579,49,Riphah International University,Main Campus,Islamabad / Rawalpindi,campus,provisional location seed; verify official campus classification
+7c0f7fd4-aadc-5b9d-8e93-f0aad293674b,3de3d26d-6e5e-5332-ab5e-130f31d566cb,50,Minhaj University Lahore,Main Campus,Lahore,campus,provisional location seed; verify official campus classification
+55ea07fc-86df-5676-b848-f13447e16207,ce41e570-fc50-523d-a745-4de66c6d7853,51,Qarshi University,Main Campus,Lahore,campus,provisional location seed; verify official campus classification
+45047b8d-850e-551d-aa0c-c2b1e8ba473a,ede18f28-211e-5e46-b782-02f502ebe434,52,Namal University,Main Campus,Mianwali,campus,provisional location seed; verify official campus classification
+85dc41cc-0855-5b5e-acd6-1fce8c4d8640,a0a99c29-c327-5b40-8638-1413b374dbd1,53,Ghulam Ishaq Khan Institute,Main Campus,Topi,campus,provisional location seed; verify official campus classification
+16a1f010-5ee8-5cb7-a5f8-3a13199d0fb1,6fb8340a-7d46-5d8e-af78-ff7a0bb01f26,54,Quaid-i-Azam University,Main Campus,Islamabad,campus,provisional location seed; verify official campus classification
+8305c1a5-f0d8-5bb9-a354-9d92f6353b8e,a819bd03-3673-5a70-aea7-3de98bab2677,55,National University of Sciences and Technology,Islamabad Campus,Islamabad,campus,provisional location seed; verify official campus classification
+6d40533f-0a24-5c5c-8e4f-b25a284d42ae,e4123351-6f5f-5736-92c8-69ed5f5860c3,56,COMSATS University Islamabad,Islamabad Campus,Islamabad,campus,provisional location seed; verify official campus classification
+a3fb8073-3502-5154-b1b9-694afdda9b9b,a1046ec0-910f-5c31-aa66-4b0a89c00e20,57,Air University,Main Campus,Islamabad,campus,provisional location seed; verify official campus classification
+e0d660a3-9456-567e-8a3c-6e128616a5d4,565bd3ed-ae87-5515-ab05-3c24c0a95e13,58,Bahria University,Islamabad Campus,Islamabad,campus,provisional location seed; verify official campus classification
+4bfd5d7d-2d1c-5488-b919-48498af29ad3,812d107a-fee9-5e20-b067-f83c013bac3d,59,International Islamic University Islamabad,Main Campus,Islamabad,campus,provisional location seed; verify official campus classification
+3322b0b8-01cf-5af2-8f7f-d425c04b8492,2b6a5d09-a5de-51ee-b12f-06c303e08db6,60,Allama Iqbal Open University,Main Campus,Islamabad,campus,provisional location seed; verify official campus classification
+dd51a9b4-6349-54c4-b9df-3ff0c23887de,2121da69-8118-5503-8810-801f15b68344,61,Virtual University of Pakistan,Main Campus,Islamabad,campus,provisional location seed; verify official campus classification
+c7b0e755-09da-54c3-ac2d-0c995ff8dfaa,dbf8efdd-be22-50ac-adcf-bf5397d1d662,62,National University of Modern Languages,Islamabad Campus,Islamabad,campus,provisional location seed; verify official campus classification
+bace8c03-fc7d-5118-a13d-77648274070f,7c7b2ada-2588-5109-ba67-8744ba0e1566,63,Pakistan Institute of Engineering and Applied Sciences,Main Campus,Islamabad,campus,provisional location seed; verify official campus classification
+a6330310-1026-52c4-a657-f9eb050ee96f,73d1e945-1a25-549f-b582-1cba16a4bb0e,64,Institute of Space Technology,Main Campus,Islamabad,campus,provisional location seed; verify official campus classification
+a226cee0-ffcf-5804-af39-d6f317712046,612c1ce5-2297-5164-b643-ccfb753d8bac,65,National University of Technology,Main Campus,Islamabad,campus,provisional location seed; verify official campus classification
+6519ca61-c824-563a-b2df-8d3742b28dc0,ef979b4e-7a62-5062-9caf-dba07b57225b,66,National University of Medical Sciences,Main Campus,Rawalpindi,campus,provisional location seed; verify official campus classification
+9f06bbe9-f164-5ee7-aa1b-94855bbff51c,2600c82f-7203-5bb0-a266-7b8dbb03ce9a,67,Pakistan Institute of Development Economics,Main Campus,Islamabad,campus,provisional location seed; verify official campus classification
+c78457b2-64eb-5677-a80c-e6d128b1f4bd,e126fa7d-20e1-5f60-8edd-3c5d31527ae3,68,National Defence University,Main Campus,Islamabad,campus,provisional location seed; verify official campus classification
+982c15b4-1ef3-5676-9c7e-df2707528410,d9546bc3-4455-576d-af35-443985f11edb,69,Capital University of Science and Technology,Main Campus,Islamabad,campus,provisional location seed; verify official campus classification
+7b7462d9-0af8-5dcf-b822-428973734e50,591d095c-7adb-5bb3-aa1a-7f6dda86c386,70,Foundation University,Main Campus,Islamabad / Rawalpindi,campus,provisional location seed; verify official campus classification
