@@ -1,0 +1,12 @@
+﻿campus_id,institution_id,institution_name,campus_name,city_or_locality,campus_type,verification_status
+aeb64a86-b653-5828-a0b5-2d196ca72c01,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Ravi Campus,Pattoki,CAMPUS,PARTIALLY_VERIFIED
+1c0b753a-48a6-59f4-9148-d8f1a6cff0ba,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Jhang Campus,Jhang,CAMPUS,PARTIALLY_VERIFIED
+d3fb21f1-f4eb-5aa1-a926-131ab2e1422f,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Narowal Campus,Narowal,CAMPUS,PARTIALLY_VERIFIED
+80e4c031-9c20-55b2-b6fd-554fa6a3fc14,4425f076-4bb5-573a-8d8b-0bea5774c2fb,University of Veterinary & Animal Sciences,Layyah Campus,Layyah,CAMPUS,PARTIALLY_VERIFIED
+80b4fe17-7195-5a02-a60d-4cc042884b6b,242015c0-c6c5-5f28-a718-7334b431fc56,National College of Arts,Lahore Campus,Lahore,CAMPUS,PARTIALLY_VERIFIED
+78bee1bf-374d-5001-87b3-d46e71ca7e93,242015c0-c6c5-5f28-a718-7334b431fc56,National College of Arts,Rawalpindi Campus,Rawalpindi,CAMPUS,PARTIALLY_VERIFIED
+a1345b1d-393d-5c44-ab9d-17ee6fb24c49,242015c0-c6c5-5f28-a718-7334b431fc56,National College of Arts,Gilgit Campus,Gilgit,CAMPUS,PARTIALLY_VERIFIED
+cc517034-148d-59ca-bb4a-ed081570b632,242015c0-c6c5-5f28-a718-7334b431fc56,National College of Arts,Islamabad Camp Office,Islamabad,CAMP OFFICE — NOT CAMPUS,PARTIALLY_VERIFIED
+4f0c685f-f518-5506-8d69-924dca578b83,242015c0-c6c5-5f28-a718-7334b431fc56,National College of Arts,Tollinton Block,Lahore,FACILITY/BLOCK — NOT CAMPUS,PARTIALLY_VERIFIED
+5b34593b-021f-5ab0-8779-628979acfddc,c51360fd-f94c-5830-a27b-0dbbd556d0f2,University of Education,Nine constituent campuses (individual names not yet extracted),Punjab,CAMPUS GROUP — DETAILS PENDING,PARTIALLY_VERIFIED
+6ad4cc49-7542-5a1d-abf1-14b410897863,c37a943b-ec54-578d-8a12-33aea635c947,University of Gujrat,Mandi Bahauddin Sub-Campus,Mandi Bahauddin,SUB-CAMPUS,PARTIALLY_VERIFIED
