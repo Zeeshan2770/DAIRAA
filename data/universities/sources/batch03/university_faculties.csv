@@ -1,0 +1,30 @@
+﻿faculty_id,institution_id,institution_name,faculty_name,source_status
+feaad67a-c77b-5311-9afd-4beb99ae8830,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Faculty of Computing and Information Technology,official_site_listed
+c25c74ce-356b-5ab0-8a18-bfa4e650ed46,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Faculty of Economics and Management Sciences,official_site_listed
+0f9eeb5b-4f75-59da-acd1-6dc90aa8c774,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Faculty of Languages and Literature,official_site_listed
+aa90522a-cdef-5c1e-a6c7-60f7bbd54072,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Faculty of Law,official_site_listed
+8ace25e9-7516-5629-a25a-90d719f4b000,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Faculty of Sciences,official_site_listed
+c9dbb62b-117f-5686-a7aa-03fce196eba2,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Faculty of Social Sciences,official_site_listed
+55987acf-302f-5b79-9f85-b1ecd86fb332,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Faculty of Social Sciences & Humanities,official_site_listed
+5129bee4-8472-5a7d-a767-9753622f2222,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Faculty of Sciences,official_site_listed
+1e878ec5-e66a-50da-8c83-bfcca729b354,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Faculty of Agriculture,official_site_listed
+8e52acfa-1e7f-58a7-aba5-909a5f6323d4,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Faculty of Engineering & Technology,official_site_listed
+d7200639-017f-5143-b226-1f76ca3e1b95,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Faculty of Computing & Information Technology,official_site_listed
+b556f795-4298-5542-a039-d0e33758cbe7,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Faculty of Sciences,official_site_listed
+3c426aee-9dfa-5aa3-8a82-28e8e277102c,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Faculty of Humanities & Social Sciences,official_site_listed
+32798a30-e0c0-5da0-8a82-601a9d688c3f,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Faculty of Business & Management Sciences,official_site_listed
+d64580d2-e240-5493-b835-b37d7cfd5e3b,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Faculty of Medicine & Allied Health Sciences,official_site_listed
+3fe08976-3abd-59b8-adb7-d7c5d4788ada,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Faculty of Pharmacy,official_site_listed
+20c69ec3-01ed-5f93-8ca3-be6d94291570,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Faculty of Law,official_site_listed
+dd8849ad-dc1a-5ffb-a9d7-109fed5f0ba2,2b52eb91-5b05-5f36-bc27-ce44f03e427e,University of Layyah,Faculty of Computing & Engineering,official_site_listed
+eabdadaa-47fd-5234-90ec-890b85cc3ce7,2b52eb91-5b05-5f36-bc27-ce44f03e427e,University of Layyah,Faculty of Veterinary and Animal Sciences,official_site_listed
+2182ea5c-92f3-5fed-94ab-4ef9721498d3,2b52eb91-5b05-5f36-bc27-ce44f03e427e,University of Layyah,Faculty of Agricultural Sciences and Technology,official_site_listed
+a3f5bcd4-7a70-5318-9e6e-eaf392b6399a,2b52eb91-5b05-5f36-bc27-ce44f03e427e,University of Layyah,"Faculty of Management, Humanities & Social Sciences",official_site_listed
+f2cf1105-0935-5990-8f82-0f9c6b2ff5a9,2b52eb91-5b05-5f36-bc27-ce44f03e427e,University of Layyah,Faculty of Natural Sciences,official_site_listed
+b89d6454-46bf-5b5f-84c8-7b13eacbc70b,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Faculty of Basic Sciences,official_site_listed
+ccff09d5-d30c-5d76-8d80-a317aa80433a,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Faculty of Medicine & Allied Specialties,official_site_listed
+0f5708bf-84aa-5c2b-bd24-d44225d5116b,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Faculty of Surgery & Allied Specialties,official_site_listed
+1483d5c2-2f81-5a51-b844-3ab45cc632c7,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Faculty of Public Health & Preventive Medicine,official_site_listed
+d5becde1-2bb7-548a-9aba-07cd7d09e393,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Faculty of Allied Health Sciences,official_site_listed
+6ed92424-3e13-5e08-b13e-1e8ccde9fc8f,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Faculty of Dentistry,official_site_listed
+255e8efd-3881-5190-8d32-1e88b4a529d3,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Faculty of Nursing,official_site_listed
