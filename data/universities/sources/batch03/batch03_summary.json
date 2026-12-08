@@ -1,0 +1,31 @@
+{
+  "project": "DAIRA",
+  "phase": "Phase 1 — institutional website-first research",
+  "batch": "Batch 03",
+  "geography": "Punjab",
+  "source_list_range": "21–30",
+  "generated_date": "2026-11-05",
+  "scope_note": "Partial research seed package; not a complete institutional catalogue and not a regulatory recognition/accreditation determination.",
+  "processed_institutions": 10,
+  "identity_researched": 10,
+  "homepage_access_or_official_page_evidence": 10,
+  "campus_location_records": 13,
+  "faculty_records": 29,
+  "department_records": 111,
+  "program_records": 80,
+  "admission_records": 10,
+  "fee_records": 8,
+  "scholarship_records": 25,
+  "contact_records": 11,
+  "source_records": 32,
+  "verification_log_records": 42,
+  "important_caveats": [
+    "Direct fetch of University of Mianwali homepage returned 403 in this run; official degree-programme and faculty pages were discoverable/indexed.",
+    "University of Chakwal and University of Layyah website counts vary between indexed page versions; counts are not treated as stable verified totals.",
+    "Ghazi University programme listings contain mixed programme levels and some repeated or legacy entries; rows need normalization.",
+    "University of Health Sciences pages distinguish on-campus UHS programmes from programmes offered by affiliated institutions; do not merge these without a delivery-provider relationship.",
+    "Emerson University fee rows are only selected categories extracted from the official 2026–27 fee table; not the full fee schedule.",
+    "Nishtar Medical University source homepage contains an unrelated injected outbound link; treat page content cautiously and recheck critical records.",
+    "No HEC, accreditation council, regulator directory, or external scholarship-provider portal was used as research evidence in this batch."
+  ]
+}
