@@ -1,0 +1,29 @@
+# Netlify applies the first matching rule. A rewrite (status 200) never hides a real file, so every prerendered page and asset
+# is served as itself. Generated 301s from the seo_redirects table are added above this block at build time (scripts/prerender.mjs).
+
+# "/" is the prerendered home page, written to index.html by scripts/prerender.mjs. The neutral app shell is app-shell.html.
+/.well-known/*          /.well-known/:splat  200
+
+# Screens that only exist inside the single-page app (sign-in, dashboards, live event pages). They are not in the sitemap and
+# are noindex, so serving the app shell for them is correct.
+/app                    /app-shell.html   200
+/app/*                  /app-shell.html   200
+/login                  /app-shell.html   200
+/login/*                /app-shell.html   200
+/register               /app-shell.html   200
+/forgot-password        /app-shell.html   200
+/reset-password         /app-shell.html   200
+/verify                 /app-shell.html   200
+/sign-out               /app-shell.html   200
+/session-expired        /app-shell.html   200
+/suspended              /app-shell.html   200
+/unauthorized           /app-shell.html   200
+/events                 /app-shell.html   200
+/events/*               /app-shell.html   200
+/verify-certificate     /app-shell.html   200
+/verify-certificate/*   /app-shell.html   200
+
+# Everything else is a genuine "not found": real 404 status, so Google never sees an empty 200 page (a "soft 404").
+# A university, program, resource or blog post published after the last build gets its page at the next deploy
+# (see "Publishing new content" in docs/SEO_RECOVERY.md).
+/*                      /404.html     404
