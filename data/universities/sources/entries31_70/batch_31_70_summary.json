@@ -1,0 +1,29 @@
+{
+  "project": "DAIRA",
+  "phase": "Phase 1 — institutional website-first research",
+  "source_list_range": "31–70",
+  "generated_date": "2026-11-05",
+  "processed_supplied_entries": 40,
+  "Punjab_entries": 23,
+  "Islamabad_Capital_Territory_entries": 17,
+  "identity_reviewed_partial": 40,
+  "institutional_sources": 60,
+  "campus_location_seeds": 37,
+  "programme_records": 97,
+  "admission_records": 21,
+  "fee_records": 16,
+  "scholarship_records": 21,
+  "contact_records": 4,
+  "faculty_records": 0,
+  "department_records": 0,
+  "limitations": [
+    "This is a partial research batch, not a complete institutional catalogue.",
+    "Faculty and department datasets are intentionally empty pending institution-by-institution extraction; no unsupported department counts have been fabricated.",
+    "Campus rows are provisional location seeds; official classification as campus, sub-campus, college or study centre needs verification.",
+    "Only selected programme, fee, admission and scholarship records are extracted; blank values remain unknown.",
+    "Entry 65 National University of Technology was blocked by robots.txt in automated search and needs manual access review.",
+    "Several supplied institutional homepages are present as pending source records where no deeper page was validated in this run.",
+    "Scholarship records are not marked open unless a current official institutional notice supports it; external scholarship-provider portals were not used.",
+    "No HEC/regulator/accreditation directory was used to establish recognition or accreditation."
+  ]
+}
