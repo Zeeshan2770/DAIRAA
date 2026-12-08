@@ -1,0 +1,112 @@
+﻿department_id,institution_id,institution_name,department_name,source_status
+7ad7ccb9-49e7-5f1f-b813-25a621392199,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Computer Science,official_site_listed_or_pending
+558e337f-3b84-56ca-ace3-022a8a3c1873,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Business Administration,official_site_listed_or_pending
+134e285f-d912-5d69-af8a-f594751a68f6,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Commerce,official_site_listed_or_pending
+053f8bf5-96e7-56c6-8577-223874698bfd,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Economics,official_site_listed_or_pending
+05daf5ce-e940-51bc-9263-5e2cd2e32c7d,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,English,official_site_listed_or_pending
+10278cf2-2fec-5a77-8aa9-28d4d2f9d2ad,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Law,official_site_listed_or_pending
+e45c81e8-e0b3-53c3-a53a-24ac7454b91e,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Chemistry,official_site_listed_or_pending
+2f572381-9a71-5075-8db2-4dcc1a6816da,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Mathematics,official_site_listed_or_pending
+e6862c67-ebfe-5e16-856d-f7a3efb0ea6c,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Physics,official_site_listed_or_pending
+d1722e01-c177-5e98-89da-33228b040e95,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,Applied Psychology,official_site_listed_or_pending
+043fb68f-fbc9-5fbb-96c6-98957526a7f7,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Arabic & Islamic Studies,official_site_listed_or_pending
+97c42081-ce85-5d6d-90fa-6096d776e5eb,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Business Administration,official_site_listed_or_pending
+ac4f55a0-d7cd-5c9c-be0a-8dba31bcb763,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Commerce,official_site_listed_or_pending
+98cb99b0-2c1e-51ae-a823-2dfb8ec9d7d0,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Economics,official_site_listed_or_pending
+42f87098-dda1-585c-804a-4cae9d6a63b0,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Education,official_site_listed_or_pending
+ed840405-2a9d-5cf1-8c9f-55cec1240f54,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,English,official_site_listed_or_pending
+1d364075-2510-5e69-aa20-402aef1d5036,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Psychology,official_site_listed_or_pending
+ca159d35-d83e-5fd5-a1dc-d0358f515cc7,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Urdu,official_site_listed_or_pending
+b0327cc4-18e4-5774-b658-ffdd0516ebbe,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Biotechnology,official_site_listed_or_pending
+b6641838-f45a-527a-be62-98d3e1c3ca38,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Botany,official_site_listed_or_pending
+e2418b0e-9cea-5841-a508-8d5ab7e90aee,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Chemistry,official_site_listed_or_pending
+6010d672-b6e4-5ea5-835b-098e0f60a7f9,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Computer Science & Information Technology,official_site_listed_or_pending
+130b2fdc-0f25-51af-bdf5-4a715ebe6b58,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Mathematics,official_site_listed_or_pending
+fd31ddf0-73ce-5670-8a89-027e5738ed43,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Physics,official_site_listed_or_pending
+a1e7f16c-9fc3-598b-9d37-0e8c203c2d79,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Statistics & Data Science,official_site_listed_or_pending
+d49b9fc1-f373-5943-805c-0495f7e53d02,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,Zoology,official_site_listed_or_pending
+1309b6de-8258-513c-99f2-8e501c181dd7,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Food Science & Technology,official_site_listed_or_pending
+94ed1c22-df14-53c8-a7a1-2716749b23e6,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Electronics Engineering,official_site_listed_or_pending
+cbf537e3-f0a1-599f-897f-c83f5eaa1e9d,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Mechatronics Engineering,official_site_listed_or_pending
+a7facf4c-e2f6-586d-a2ee-c66ca1f3f860,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Petroleum & Gas Engineering,official_site_listed_or_pending
+d4b7654b-2214-5753-ba98-ddc3abd8bed0,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Computer Science & Information Technology,official_site_listed_or_pending
+8ef60193-5a7c-5028-8b25-5252a1db2cb2,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Botany,official_site_listed_or_pending
+83fc5cae-60eb-5df0-8d89-d81785013131,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Chemistry,official_site_listed_or_pending
+333a456d-974b-50f1-97c8-ac4aa039d54c,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Mathematics,official_site_listed_or_pending
+6240cd35-bc07-52cb-bce5-3195720385db,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Physics,official_site_listed_or_pending
+fd55762c-b820-58a4-80c9-751f59c031e9,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Zoology,official_site_listed_or_pending
+3017b223-2b53-5dab-96e3-9b022391e68f,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Economics,official_site_listed_or_pending
+969ce81f-54f4-52ed-8393-cb254547dbc3,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,English,official_site_listed_or_pending
+7ecd239d-370f-5f01-a33d-79a786e0c93a,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,International Relations,official_site_listed_or_pending
+44546917-10d3-5f27-bab6-55692b34e686,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Islamic Studies,official_site_listed_or_pending
+81df5c97-18f9-515a-8724-13e95dc022d7,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Psychology,official_site_listed_or_pending
+9673c2db-28c0-56fd-9bde-eb734fa5025d,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Sociology,official_site_listed_or_pending
+4c221217-eaac-59ab-aeac-0d396ace7eb0,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Urdu,official_site_listed_or_pending
+b778c01f-c24a-5213-9ee6-b4ffda0b0432,2b52eb91-5b05-5f36-bc27-ce44f03e427e,University of Layyah,Department list pending full extraction,official_site_listed_or_pending
+36e3a864-6441-5d39-b6b2-ecabeb38426f,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Agronomy,official_site_listed_or_pending
+797d616f-9cfc-58ba-9095-f8d8affa5e52,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Horticulture,official_site_listed_or_pending
+672d9157-8355-5460-94dd-f448083c8d2b,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Plant Breeding and Genetics,official_site_listed_or_pending
+68f195e2-ff53-5113-b7be-50f867e4db95,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Plant Protection,official_site_listed_or_pending
+873ce9d6-f0a7-5987-8c92-2d2d2690c2ca,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Soil and Environmental Sciences,official_site_listed_or_pending
+533ebf20-0ec0-569b-8037-a8044c7591a5,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Chemistry,official_site_listed_or_pending
+58c59806-6f25-5cb7-9854-b496df89b848,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Computer Science & IT,official_site_listed_or_pending
+ce0aa803-0a56-5c07-a8d1-33c404391edf,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Mathematics,official_site_listed_or_pending
+d3565198-3244-5ec4-8972-b9cf4be6f901,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Physics,official_site_listed_or_pending
+50c2c6be-3652-5359-9fe0-a16b57df4b40,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Statistics,official_site_listed_or_pending
+170ab8ec-fcb8-5697-bfe7-a34f1bee6404,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Zoology,official_site_listed_or_pending
+d37e63fe-b076-5e79-82f3-e9369dbe0b21,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Botany,official_site_listed_or_pending
+653ee115-3ff3-5ac8-8dfc-3f59e526569d,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,English,official_site_listed_or_pending
+5a5cb52b-4c1a-5e35-b35b-e720e5d518b0,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Islamic Studies,official_site_listed_or_pending
+adfbcac5-9dae-5eef-ab85-582e209fd779,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,History & Political Science,official_site_listed_or_pending
+a94e9f8c-010d-5a7c-9935-99d1597e4508,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Urdu,official_site_listed_or_pending
+9b7d6f35-def2-5407-a18e-93cd88d2a81a,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Business Administration,official_site_listed_or_pending
+b898456d-805c-5ee4-8247-71e056d4f7bb,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Economics,official_site_listed_or_pending
+152b2c8d-7e19-506a-80ce-8e32c2e5ffe5,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Education,official_site_listed_or_pending
+0f1f1886-64df-54f7-ab60-1d1e71257a51,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Sociology,official_site_listed_or_pending
+1daa8077-eaa9-5e9e-94fe-af477d5ebcda,c7c777b7-bc6f-5ee6-b3ea-f9b1d3cfed77,Ghazi University,Animal Sciences,official_site_listed_or_pending
+b701fb98-b0b6-5b8e-adf8-62e954c604e5,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Anatomy,official_site_listed_or_pending
+bcea8a3e-97b4-53fc-98f7-66cf00c2b4d1,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Physiology,official_site_listed_or_pending
+59cde5ce-2793-53b4-b423-0a54c6972afe,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Biochemistry,official_site_listed_or_pending
+1b3f80fe-065c-5b06-9a1e-ad5bd49f3f7a,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Pharmacology,official_site_listed_or_pending
+20dc1512-9726-5828-8c20-551cec07c2ae,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Pathology,official_site_listed_or_pending
+794c2f9f-ee71-5b76-9b3b-82600cae8a33,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Community Medicine,official_site_listed_or_pending
+dab5f76b-c616-587b-8333-0878536695d5,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Surgery,official_site_listed_or_pending
+2c05cafd-4565-5208-99db-72f92b820a16,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,ENT,official_site_listed_or_pending
+cc5fef3d-36cf-50bb-83b3-440318975864,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Ophthalmology,official_site_listed_or_pending
+09d7b7e5-3d4b-5921-8c1b-1577c77bf56d,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Anesthesia,official_site_listed_or_pending
+52718947-1dda-51af-8133-4a90262ce791,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Radiology,official_site_listed_or_pending
+118e6f27-f296-5b64-8868-45f92421d056,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Paeds Medicine,official_site_listed_or_pending
+9f63dcc3-498e-573f-a6db-3a8a9dc154f2,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Nephrology,official_site_listed_or_pending
+e4645ab1-ef23-5547-8c1a-7732d6d8660f,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Forensic Medicine,official_site_listed_or_pending
+d3286cbe-2c56-5ffc-8cfc-577b3471ebdf,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Chest Diseases,official_site_listed_or_pending
+4a0249ed-db62-5588-bd80-68a08b67f99c,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Medicine,official_site_listed_or_pending
+e2586914-2208-50c6-8cd0-b47267a9dc8e,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,Gynae & Obs,official_site_listed_or_pending
+5a65fe8f-6865-5113-8cfd-15ed70ee846e,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Anatomy,official_site_listed_or_pending
+f8e8b3b8-cd40-5169-9543-2f7e58a3c7fc,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Biochemistry,official_site_listed_or_pending
+fd9ca3b2-743c-5bdd-8f66-1e58b4e9551f,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Community Medicine,official_site_listed_or_pending
+0afbb78f-d0e8-5e5b-a2c2-5d88d17b0b48,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Forensic Medicine,official_site_listed_or_pending
+2423dade-9fb7-5c4c-a9e5-5e77f3eeb28d,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Pathology,official_site_listed_or_pending
+a8a6d646-b1b2-5f37-9e4e-7b69a5fe7bec,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Physiology,official_site_listed_or_pending
+8c8157e1-a77e-5d29-b750-9ab811eac79e,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Pharmacology,official_site_listed_or_pending
+d6f81630-adcf-5ecd-bc63-e8acea7882a5,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Cardiology,official_site_listed_or_pending
+3a6ef309-18f9-5c8f-b3ce-48f63d8892d4,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Rheumatology,official_site_listed_or_pending
+ae9fe6a1-7b54-500a-a25f-d9cc470fd521,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,TB & Chest Medicine,official_site_listed_or_pending
+63fe6e61-bbb9-562b-a2b1-7b7ee85d1797,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Dermatology,official_site_listed_or_pending
+5d778b8f-bdc3-54bc-a2d2-4c2e00fc9f7a,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Neurology,official_site_listed_or_pending
+fa850733-79c9-52dc-9dd6-91e3ba05086b,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Nephrology,official_site_listed_or_pending
+cf0f8cf5-992d-5373-8572-7fb66fbefd12,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Psychiatry,official_site_listed_or_pending
+d02c7422-6d65-5ba4-bfd9-6c9c2d3d8095,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Radiotherapy & Oncology,official_site_listed_or_pending
+f466d130-013b-58f8-88b3-0a77e131e50f,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Anaesthesia,official_site_listed_or_pending
+2b269aa4-b646-5d41-9a99-12322ed8e11c,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,ENT,official_site_listed_or_pending
+9f93fb01-72ee-5701-ac38-af01a20714bf,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Plastic Surgery,official_site_listed_or_pending
+4661dc7b-1310-5d09-a398-3d74455795da,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Orthopaedics,official_site_listed_or_pending
+834b436e-0c5b-544b-a1b5-b9c037db2cfe,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Ophthalmology,official_site_listed_or_pending
+01f9c0eb-10a4-52c7-9d13-d78052de765b,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Urology,official_site_listed_or_pending
+e0473dd0-fe64-5f19-b833-c25813ea7f88,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Neurosurgery,official_site_listed_or_pending
+497df125-67a7-598d-bca8-2071a764e276,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,Basic Medical Sciences,official_site_listed_or_pending
+9ee66794-c3dd-5d75-ae7c-4e22c834dfce,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,Nursing,official_site_listed_or_pending
+6edd0861-a675-5511-8b65-326f5ec1c85b,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,Allied Health Sciences,official_site_listed_or_pending
+eb7a3097-181c-510f-8c83-7a624af424d2,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,Medical Education,official_site_listed_or_pending
+ff7b7904-3be6-555d-ac4c-e8116bc38602,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,Human Genetics,official_site_listed_or_pending
+f0d06a3e-c67b-5276-b7d0-3dff3392ad73,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,Behavioural Sciences,official_site_listed_or_pending
+5d39c045-8bdb-5715-86e1-d512e8192278,d978c0c0-a1e1-5435-9709-4dca73dcdf66,Rawalpindi Medical University,Department-level catalogue pending extraction,official_site_listed_or_pending
