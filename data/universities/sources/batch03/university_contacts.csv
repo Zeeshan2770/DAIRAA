@@ -1,0 +1,12 @@
+﻿contact_id,institution_id,institution_name,email,phone,contact_purpose
+034829fe-618e-5352-b75b-c97c4e074f53,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,info@uosahiwal.edu.pk,+92-40-9200431,University general contact
+c0ea0fea-1eb7-5f72-bb3d-2e6463c4f327,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,admission@uosahiwal.edu.pk,,Admission help desk
+4c077baa-94ea-5b21-9f11-2925ad7b8dd7,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,dsa@uosahiwal.edu.pk,,Student affairs / enrolled students
+de1b2147-7986-59ba-9b8e-024ed6d8f94d,2b52eb91-5b05-5f36-bc27-ce44f03e427e,University of Layyah,info@ul.edu.pk,+92-606-920247,University general contact
+c4947de7-d561-5a6e-8629-4b1ba71818b1,2b52eb91-5b05-5f36-bc27-ce44f03e427e,University of Layyah,scholarships@ul.edu.pk,+92-606-920240,Scholarships office
+ae6548d5-a74e-5511-8b0b-1cbd5b3110ae,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,dean.sciences@umw.edu.pk,0459-920270 Ext 134,Faculty of Sciences contact
+ed7493e7-adeb-529a-9870-a39ea96143f6,92cd61ad-80b7-57b5-9723-8af51772ecd0,Emerson University Multan,,,Contact page requires separate extraction
+d503f735-3281-5d93-81f1-f1cd708d95dc,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,nishtarmed@gmail.com,+92-61-9200231-35,Email/phone shown on legacy contact listing; current contact page should be rechecked before use
+1d1db97d-21d8-5cbf-83b2-72c77f2d61bc,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,info@kemu.edu.pk,+92-42-99211145-54,Official site contact
+56aeda4f-1115-56a7-b28a-d9b3673bab50,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,info@uhs.edu.pk,111-33-33-66,Official site helpline/email; email obfuscated on source page
+8687a3ec-b5fe-5219-8c73-36b660e37d07,d978c0c0-a1e1-5435-9709-4dca73dcdf66,Rawalpindi Medical University,,,Contact details require separate extraction
