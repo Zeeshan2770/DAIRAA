@@ -1,0 +1,4 @@
+﻿fee_record_id,institution_id,institution_name,fee_source_title,source_url,fee_amount,currency,fee_period,research_note,verification_status
+cc18d7f8-304b-5d46-badb-8fb5aef4ffb4,242015c0-c6c5-5f28-a718-7334b431fc56,National College of Arts,Undergraduate programme fee structure,https://www.nca.edu.pk/all-news,,PKR,,Published fee page linked; amount extraction pending,AWAITING_EXTRACTION
+cbc60559-7acd-5af4-ba0f-25329c2c2900,242015c0-c6c5-5f28-a718-7334b431fc56,National College of Arts,Graduate programme fee structure,https://www.nca.edu.pk/all-news,,PKR,,Published fee page linked; amount extraction pending,AWAITING_EXTRACTION
+e37d1d55-bf41-5455-a805-fe8613d4060a,0db4444f-384d-5006-8867-fbeba3d5d513,Information Technology University,Official fee structure,https://itu.edu.pk/admissions/,,PKR,,Fee structure linked from admissions page; values not extracted,AWAITING_EXTRACTION
