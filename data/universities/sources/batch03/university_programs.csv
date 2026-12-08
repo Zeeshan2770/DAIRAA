@@ -1,0 +1,81 @@
+﻿program_id,institution_id,institution_name,program_name,duration_as_published,delivery_mode,admission_cycle,source_status
+be242258-e051-512f-a1b3-881feb37bc07,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,BS Computer Science,4 years,,,official_site_listed_partial
+321d3483-6167-5c75-b99c-542649569b12,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,BS Information Technology,duration not captured,,,official_site_listed_partial
+6f947c47-a2f1-5357-bfe7-d51a72217fe1,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,BS Software Engineering,duration not captured,,,official_site_listed_partial
+eecac7e7-a122-56c5-a74e-c965f78fe9b4,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,BBA,4 years,,,official_site_listed_partial
+1b4c7bd4-4988-54f9-9ce2-fcf981002c34,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,BS Commerce,4 years,,,official_site_listed_partial
+28296be9-9bc0-51b2-8b5d-3235f0c26b1f,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,BS Accounting & Finance,4 years,,,official_site_listed_partial
+92f3b372-aa6a-585f-972a-d8d9d2286bb3,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,BS Economics,4 years,,,official_site_listed_partial
+f58fa193-be5a-5240-be56-d14f7a2948a8,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,BS English,4 years,,,official_site_listed_partial
+0281c668-a9fa-5b1b-bb74-ab85c2cb0729,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,LLB,5 years,,,official_site_listed_partial
+07c9f221-9dbd-50d1-a5da-0691c7d8fa82,b61bd611-1fd6-5d02-ac17-45d69832dd12,University of Sahiwal,BS Applied Psychology,4 years,,,official_site_listed_partial
+ab872959-fa9f-5a1d-83a4-89ded0fd7110,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Islamic Studies,4 years,,,official_site_listed_partial
+de4843ce-be62-52cf-9d78-f4a375dc92da,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BBA (Hons),duration not captured,,,official_site_listed_partial
+d1d2174e-5260-5ec4-b1f1-cbf4fc4f14f8,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,B.Com (Hons),duration not captured,,,official_site_listed_partial
+1dba2e15-4c79-564e-8bb9-be3e0637d218,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Economics,4 years,,,official_site_listed_partial
+19cc4a5d-55d3-57f4-bbe0-2b591e3aa951,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Education,4 years,,,official_site_listed_partial
+aa82a265-ea80-5076-a123-ab28adbb28e2,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,B.Ed,1.5 years,,,official_site_listed_partial
+52856b5b-445d-553e-bf93-0343623d3f2b,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS English,4 years,,,official_site_listed_partial
+e26d3d90-6f19-5e0a-a169-09826268ef15,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Psychology,4 years,,,official_site_listed_partial
+c89b28cb-b492-5318-a0a5-bc3a1a816b36,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Urdu,4 years,,,official_site_listed_partial
+6f76d19a-0e6c-5890-bab5-7d65dee3a431,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Biotechnology,4 years,,,official_site_listed_partial
+7370dc3c-3a26-560e-955a-b0a214c81864,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Botany,4 years,,,official_site_listed_partial
+86a3f791-2bf6-5c42-871b-b73179a88e98,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Chemistry,4 years,,,official_site_listed_partial
+93849a37-62c3-53bf-9200-347534e6553e,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Computer Science,4 years,,,official_site_listed_partial
+241997aa-10cb-5fd8-9b3e-40297f1d18a7,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Information Technology,4 years,,,official_site_listed_partial
+31420dca-60ef-52ff-9538-44d88a193c66,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Software Engineering,4 years,,,official_site_listed_partial
+a78aeb22-f9cf-558a-99c6-6e422214e16c,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Mathematics,4 years,,,official_site_listed_partial
+449092b5-23cf-5c61-9902-be94350a4a1a,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Physics,4 years,,,official_site_listed_partial
+b02cdcb8-22dd-59e0-804f-98f5cc2df0f0,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Statistics,4 years,,,official_site_listed_partial
+8537a338-32d2-5ff5-ab38-cc9d1b81f84d,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Data Science,4 years,,,official_site_listed_partial
+946fe1fd-fb6f-51b7-a185-78af36317e8c,5e2381a7-b0c9-548c-b91f-28bac3f3eabf,University of Mianwali,BS Zoology,4 years,,,official_site_listed_partial
+d19da6bc-d22c-5ee0-8d2a-70ce1609f0d2,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS Food Science & Technology,duration not captured,,,official_site_listed_partial
+15e5b1b1-c734-56f8-b570-4d65fb66938f,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BSc Electronics Engineering,duration not captured,,,official_site_listed_partial
+a8b994ef-ca82-5f49-a6ec-f56c491163b3,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BSc Mechatronics Engineering,duration not captured,,,official_site_listed_partial
+ee4972bb-bf13-598b-9415-33893378f1a9,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BSc Petroleum & Gas Engineering,duration not captured,,,official_site_listed_partial
+5109e23c-a19a-5a8a-a020-9ad8fe0416c5,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS Information Technology,duration not captured,,,official_site_listed_partial
+669cf554-6a94-5bd3-9a84-04efe01eae32,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS Computer Science,duration not captured,,,official_site_listed_partial
+15ce6eb2-a725-5796-8793-3086f09f82af,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS Botany,duration not captured,,,official_site_listed_partial
+9c22c401-c43a-5c0a-b1fc-a997ecfedd58,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS Chemistry,duration not captured,,,official_site_listed_partial
+71af2979-92b4-5e67-8d5e-0ac50e88c277,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS Mathematics,duration not captured,,,official_site_listed_partial
+995426bb-d773-5810-b47b-006ff19c40c0,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS Physics,duration not captured,,,official_site_listed_partial
+c59410b6-3322-5d09-b010-e4cc3e4d7a94,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS Zoology,duration not captured,,,official_site_listed_partial
+3a83ac73-2500-586b-8b31-c8e75e850582,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS Economics,duration not captured,,,official_site_listed_partial
+495d15e0-3e68-5a73-ad6d-1fffbfac8b97,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS English,duration not captured,,,official_site_listed_partial
+e4c2b459-5c69-50ad-b504-ecc3e7806827,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS International Relations,duration not captured,,,official_site_listed_partial
+f3cc8eab-f874-5ebb-a0d5-97ff8771ac7b,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS Islamic Studies,duration not captured,,,official_site_listed_partial
+f57d18fb-2964-5312-acdb-d0983df6f2dc,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS Psychology,duration not captured,,,official_site_listed_partial
+3916da8d-7d18-5852-9318-e7bcd6ec15af,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS Sociology,duration not captured,,,official_site_listed_partial
+c7a4f70d-d14e-52e7-9add-e5a7165ff8f2,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BS Urdu,duration not captured,,,official_site_listed_partial
+68ee12d2-aaf9-5dac-98f1-adea52827f7a,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,BBA,duration not captured,,,official_site_listed_partial
+c75dad07-5daa-5d5d-96ef-4711ea6d10f2,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Human Nutrition and Dietetics,duration not captured,,,official_site_listed_partial
+df817298-4e0e-55c7-b0f8-10354913fcca,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,Pharm-D,5 years,,,official_site_listed_partial
+8b8a1e4a-1299-5f5c-8175-dafa4c0670f4,474d83ea-081a-5133-b4c6-c7d4b2501c89,University of Chakwal,LLB,4 years,,,official_site_listed_partial
+1626aacd-1382-5ba2-9187-5742c329e60c,92cd61ad-80b7-57b5-9723-8af51772ecd0,Emerson University Multan,Associate Degree Program,2 years,,,official_site_listed_partial
+bcc7c91f-6297-5530-ac98-8639039d92b0,92cd61ad-80b7-57b5-9723-8af51772ecd0,Emerson University Multan,BS,4 years,,,official_site_listed_partial
+25c9d43d-22bb-59a2-a415-d33b4e9dba51,92cd61ad-80b7-57b5-9723-8af51772ecd0,Emerson University Multan,BS 5th Semester,2.5 years,,,official_site_listed_partial
+e0434065-79f9-5ed6-9c9c-62ffbf2c2e8c,92cd61ad-80b7-57b5-9723-8af51772ecd0,Emerson University Multan,MS/MPhil,programme-specific,,,official_site_listed_partial
+ffc7d31e-59cd-568a-b892-76686c6d25f5,92cd61ad-80b7-57b5-9723-8af51772ecd0,Emerson University Multan,PhD,programme-specific,,,official_site_listed_partial
+81bbd82c-d524-51b6-83d0-837d4c838e62,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,DPT,5 years; UHS on-campus listing,,,official_site_listed_partial
+1aa8da2c-66b9-560e-99e7-aab5ccc72e62,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,BS Public Health,duration not captured; UHS on-campus listing,,,official_site_listed_partial
+6ccfa2d7-1a38-5999-a28a-f58a8f2b12e4,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,BS Transfusion Medicine,duration not captured; UHS on-campus listing,,,official_site_listed_partial
+df998bce-6647-5a5c-b2ef-42fa881ea70a,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,BS Biomedical Sciences,duration not captured; UHS on-campus listing,,,official_site_listed_partial
+46616475-8057-5bd5-b06a-a4ff8a536e0f,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,BS Genetics & Molecular Biology,duration not captured; UHS on-campus listing,,,official_site_listed_partial
+1edbef84-33a8-566c-91d6-0e2958ef251e,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,MBBS,5 years; affiliated-institution listing,,,official_site_listed_partial
+11181797-a650-5db0-a11d-b0e1de6843e5,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,BDS,4 years; affiliated-institution listing,,,official_site_listed_partial
+f1952945-a9a0-5b52-bd02-4dd7d5d65589,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,Pharm-D,5 years; affiliated-institution listing,,,official_site_listed_partial
+eb5377cf-2eb4-59e0-a5f4-151a863a1b7c,25963672-b509-5c40-b1d7-aafb6bf85a07,University of Health Sciences Lahore,BS Nursing Generic,4 years; affiliated-institution listing,,,official_site_listed_partial
+55c4c895-2772-59d8-b7ce-023672368d3d,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,MBBS,5 years,,,official_site_listed_partial
+2865038a-5b12-5476-86f8-7f9793914d52,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,Doctor of Physiotherapy (DPT),5 years,,,official_site_listed_partial
+a67752d0-d08c-518a-a272-5286c9121ad8,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,BSc Vision Sciences (Optometry),4 years,,,official_site_listed_partial
+efe58966-3781-523c-85f1-b642c778ca39,419f8127-bb2b-5460-afdc-48d7fe954d0a,King Edward Medical University,BSc Orthotics & Prosthetics,4 years,,,official_site_listed_partial
+e4f15fc1-08c0-5048-b47b-8795596d845b,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,MBBS,duration not captured,,,official_site_listed_partial
+68dccb5d-bf98-5305-b32d-c3cc962de240,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,BDS,duration not captured,,,official_site_listed_partial
+f7c6e817-3689-50cf-a7bc-0860e6d3e32d,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,BS Nursing Generic,4 years,,,official_site_listed_partial
+d48c7b80-41f4-59de-9573-ba86579c12d3,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,BS Anesthesia Technology,duration not captured,,,official_site_listed_partial
+7eb91c1b-4e23-5ced-b0a1-71df9f909a46,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,BS Human Nutrition and Dietetics,duration not captured,,,official_site_listed_partial
+ea3f3f50-766a-5ed1-bfd0-ace6569181ad,d83b3125-e88a-5562-908b-4978c9594d36,Nishtar Medical University,BS Medical Laboratory Technology,duration not captured,,,official_site_listed_partial
+b0c8f0d6-b9f4-513d-aa7b-3bc841d1af32,d978c0c0-a1e1-5435-9709-4dca73dcdf66,Rawalpindi Medical University,MBBS,duration not captured,,,official_site_listed_partial
+362dae6d-7a30-5f31-9b4e-e20040c6ad0b,d978c0c0-a1e1-5435-9709-4dca73dcdf66,Rawalpindi Medical University,BDS,duration not captured,,,official_site_listed_partial
+e2a3860d-1b57-5497-89f7-8c3caca54576,d978c0c0-a1e1-5435-9709-4dca73dcdf66,Rawalpindi Medical University,PhD Public Health,Fall 2026-27 notice,,,official_site_listed_partial
+8d981ba7-5908-596f-8fee-9be3d72a9f6d,d978c0c0-a1e1-5435-9709-4dca73dcdf66,Rawalpindi Medical University,MS Nursing,2 years,,,official_site_listed_partial
