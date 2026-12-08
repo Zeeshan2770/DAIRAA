@@ -1,0 +1,4 @@
+﻿contact_id,institution_id,institution_name,office,contact_person,phone,email,source_url,verification_status
+b98882ec-5879-529d-9c1c-9a1a0b0a87d3,488a2d6a-1fe8-57f5-9254-745f062032e6,Government College University Lahore,Student Financial Aid Office,Muhammad Qaiser Khan,042-99213515; UAN 111-000-010 Ext. 216,sfao@gcu.edu.pk,https://gcu.edu.pk/financial-aid.php,PARTIALLY_VERIFIED
+93509bfb-ea68-57e8-8148-d31001662864,488a2d6a-1fe8-57f5-9254-745f062032e6,Government College University Lahore,General Contact,,+92 42 111 000 010; +92 42 99213341,info@gcu.edu.pk,https://gcu.edu.pk/admissions.php?pg=offered-programs,PARTIALLY_VERIFIED
+c6be4451-c672-569d-b1c2-ce27ad30e389,d008fffc-3c49-5a1d-adef-8b437be8b714,Bahauddin Zakariya University,General Contact,,+92 61 9210071,,https://bzu.edu.pk/,PARTIALLY_VERIFIED
