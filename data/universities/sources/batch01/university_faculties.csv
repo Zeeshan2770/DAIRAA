@@ -1,0 +1,19 @@
+﻿faculty_id,institution_id,institution_name,faculty_or_school_name,verification_status
+ce4bbadf-3825-58ec-9ab8-a8e481d6ed4b,8ae5e7d4-4137-513f-a081-dcecc4f3e69f,Lahore University of Management Sciences,Suleman Dawood School of Business,PARTIALLY_VERIFIED
+f741603f-0c36-5ea6-a585-61a546699b80,8ae5e7d4-4137-513f-a081-dcecc4f3e69f,Lahore University of Management Sciences,Mushtaq Ahmad Gurmani School of Humanities and Social Sciences,PARTIALLY_VERIFIED
+56b6660c-3554-5b18-a573-3270473eb9d4,8ae5e7d4-4137-513f-a081-dcecc4f3e69f,Lahore University of Management Sciences,Syed Babar Ali School of Science and Engineering,PARTIALLY_VERIFIED
+5b69a73c-60d1-56d1-bcd3-67a0339fc0c3,8ae5e7d4-4137-513f-a081-dcecc4f3e69f,Lahore University of Management Sciences,Shaikh Ahmad Hassan School of Law,PARTIALLY_VERIFIED
+9ae30b66-fb39-5730-b199-c0668d0ecb52,8ae5e7d4-4137-513f-a081-dcecc4f3e69f,Lahore University of Management Sciences,Syed Ahsan Ali and Syed Maratib Ali School of Education,PARTIALLY_VERIFIED
+aa2b5c29-c5e9-5c3e-8560-041b2c436fd9,5eb815d9-62cd-5806-b8ec-05cc6c164963,University of Engineering and Technology Taxila,Basic Sciences & Humanities,PARTIALLY_VERIFIED
+a1f59418-bbc8-5c8b-842b-e28441ad9779,5eb815d9-62cd-5806-b8ec-05cc6c164963,University of Engineering and Technology Taxila,Civil & Environmental Engineering,PARTIALLY_VERIFIED
+ad7777c9-d8a0-5288-a93e-7d56137c6509,5eb815d9-62cd-5806-b8ec-05cc6c164963,University of Engineering and Technology Taxila,Electronics & Electrical Engineering,PARTIALLY_VERIFIED
+1e76f03d-fe1b-54d1-a8fe-a7c3eaaf25cc,5eb815d9-62cd-5806-b8ec-05cc6c164963,University of Engineering and Technology Taxila,Mechanical & Aeronautical Engineering,PARTIALLY_VERIFIED
+26a2985c-4e52-5d8a-951b-87e180dd27d9,5eb815d9-62cd-5806-b8ec-05cc6c164963,University of Engineering and Technology Taxila,Telecom & Information Engineering,PARTIALLY_VERIFIED
+e7de02be-a984-55ce-affb-b9fbea0fc219,5eb815d9-62cd-5806-b8ec-05cc6c164963,University of Engineering and Technology Taxila,Industrial Engineering,PARTIALLY_VERIFIED
+1c33676c-dd97-571a-a4f1-b3705b92b6fa,fdfc2094-0d46-5c43-8e14-5c1367701193,University of Sargodha,Faculty of Agriculture,PARTIALLY_VERIFIED
+74fe8f10-6b45-5b7b-8c1b-56af8faa58ca,fdfc2094-0d46-5c43-8e14-5c1367701193,University of Sargodha,Faculty of Medical and Health Sciences,PARTIALLY_VERIFIED
+660e4ddf-e9f5-53de-91e2-3d6e59069ee4,fdfc2094-0d46-5c43-8e14-5c1367701193,University of Sargodha,Faculty of Arts & Humanities,PARTIALLY_VERIFIED
+61dc8a85-f55d-5ae6-a522-6faf97f03190,fdfc2094-0d46-5c43-8e14-5c1367701193,University of Sargodha,Faculty of Pharmacy,PARTIALLY_VERIFIED
+be4e1c98-d215-57d7-897d-1d54b7f31dbf,fdfc2094-0d46-5c43-8e14-5c1367701193,University of Sargodha,Faculty of Social Sciences,PARTIALLY_VERIFIED
+7f79bb17-769c-541d-a932-d8d5a6640391,fdfc2094-0d46-5c43-8e14-5c1367701193,University of Sargodha,Faculty of Engineering and Technology,PARTIALLY_VERIFIED
+550d24ef-73da-5a25-9bbf-a944c61fc6c5,fdfc2094-0d46-5c43-8e14-5c1367701193,University of Sargodha,Faculty of Computing and Information Technology,PARTIALLY_VERIFIED
